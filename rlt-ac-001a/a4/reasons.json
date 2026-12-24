@@ -1,0 +1,5 @@
+{"schema": "rlt-ac-001a/a4-reasons/1",
+ "missing_dependency": "(?i)unknown (constant|identifier|declaration|module)|not found|undeclared|must be declared|missing|dangling",
+ "lean_kernel": {"N01X": "type mismatch", "N02X": "type mismatch", "N03X": "type mismatch", "N04X": "type mismatch",
+  "N05X": "application type mismatch", "N06X": "type mismatch", "N07X": "type mismatch", "N08X": "type mismatch",
+  "N09X": "(?i)not a proposition", "N10X": "(?i)recursor|rec"}}

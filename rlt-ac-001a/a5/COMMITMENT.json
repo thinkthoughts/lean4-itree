@@ -1,0 +1,8 @@
+{
+ "schema": "rlt-ac-001a/a5-commitment/1",
+ "key_commitment_sha256": "07ead24b11e86f836c603e27f552684b290486fc7f3ba94d8d90dd4fe6ec71b8",
+ "key_rule": "sha256(salt_hex || LF || bytes of key.json)",
+ "sealed_manifest_commitment_sha256": "54f4c6e729e99dc7ffc8b6930222c1ab75d79902f6baf88dd35778bd980bdbd1",
+ "manifest_rule": "sha256(salt_hex || LF || sha256sum listing of every sealed file, sorted by path)",
+ "items": 16
+}

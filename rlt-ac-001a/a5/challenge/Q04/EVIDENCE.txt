@@ -1,0 +1,8 @@
+file: Item.lean
+sha256: 7e761106f2837cdb05e82a405c5745b00bb66a7db0414bd8c7ed9a82350191d6
+checker: Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu)
+command: lean Item.lean
+exit status: 0
+messages: none
+axiom report:
+  'Tree.target' does not depend on any axioms

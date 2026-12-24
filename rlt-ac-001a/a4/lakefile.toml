@@ -1,0 +1,4 @@
+name = "ctl"
+[[lean_lib]]
+name = "Ctl"
+globs = ["Ctl.+"]

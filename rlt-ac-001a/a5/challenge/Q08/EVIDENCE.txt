@@ -1,0 +1,8 @@
+file: Item.lean
+sha256: 0ff805276df23182b5b1279558ab9cdbda907c0c71ab9bf970a697b9400d3953
+checker: Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu)
+command: lean Item.lean
+exit status: 0
+messages: none
+axiom report:
+  'target' depends on axioms: [propext, Classical.choice, Quot.sound]

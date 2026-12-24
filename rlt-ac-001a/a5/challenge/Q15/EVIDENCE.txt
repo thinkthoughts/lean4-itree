@@ -1,0 +1,8 @@
+file: Item.lean
+sha256: 48eaab171c0bcbd601d89a8e2d72674ebb3de3924a1d369fc7b2c8d1c0cdc44a
+checker: Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu)
+command: lean Item.lean
+exit status: 0
+messages: none
+axiom report:
+  'target' does not depend on any axioms

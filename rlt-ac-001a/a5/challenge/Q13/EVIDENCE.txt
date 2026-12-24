@@ -1,0 +1,8 @@
+file: Item.lean
+sha256: 21f2989694e205c09d23423c2ad297566a00315dce53a6dba62837e31239eb56
+checker: Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu)
+command: lean Item.lean
+exit status: 0
+messages: none
+axiom report:
+  'Tree.target' depends on axioms: [propext, Quot.sound]

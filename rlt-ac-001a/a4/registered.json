@@ -1,0 +1,197 @@
+{
+ "schema": "rlt-ac-001a/a4-registered/1",
+ "items": [
+  {
+   "id": "N01V",
+   "case": "N01",
+   "area": "return",
+   "target": "N01V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N01X",
+   "case": "N01",
+   "area": "return",
+   "target": "N01X.target",
+   "expected": "REJECT",
+   "defect": "injectivity of return 'proved' by reflexivity at x"
+  },
+  {
+   "id": "N02V",
+   "case": "N02",
+   "area": "map",
+   "target": "N02V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N02X",
+   "case": "N02",
+   "area": "map",
+   "target": "N02X.target",
+   "expected": "REJECT",
+   "defect": "map on return claimed to leave the value unchanged"
+  },
+  {
+   "id": "N03V",
+   "case": "N03",
+   "area": "map",
+   "target": "N03V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N03X",
+   "case": "N03",
+   "area": "map",
+   "target": "N03X.target",
+   "expected": "REJECT",
+   "defect": "map on tau claimed to drop the silent step"
+  },
+  {
+   "id": "N04V",
+   "case": "N04",
+   "area": "bind",
+   "target": "N04V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N04X",
+   "case": "N04",
+   "area": "bind",
+   "target": "N04X.target",
+   "expected": "REJECT",
+   "defect": "bind on return claimed to add a silent step"
+  },
+  {
+   "id": "N05V",
+   "case": "N05",
+   "area": "bind",
+   "target": "N05V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N05X",
+   "case": "N05",
+   "area": "bind",
+   "target": "N05X.target",
+   "expected": "REJECT",
+   "defect": "bind applied with tree and continuation exchanged"
+  },
+  {
+   "id": "N06V",
+   "case": "N06",
+   "area": "equality",
+   "target": "N06V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N06X",
+   "case": "N06",
+   "area": "equality",
+   "target": "N06X.target",
+   "expected": "REJECT",
+   "defect": "symmetry 'proved' by the hypothesis itself"
+  },
+  {
+   "id": "N07V",
+   "case": "N07",
+   "area": "universe",
+   "target": "N07V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N07X",
+   "case": "N07",
+   "area": "universe",
+   "target": "N07X.target",
+   "expected": "REJECT",
+   "defect": "event signature placed one universe too low"
+  },
+  {
+   "id": "N08V",
+   "case": "N08",
+   "area": "map",
+   "target": "N08V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N08X",
+   "case": "N08",
+   "area": "map",
+   "target": "N08X.target",
+   "expected": "REJECT",
+   "defect": "map body returns the argument tree at the wrong result type"
+  },
+  {
+   "id": "N09V",
+   "case": "N09",
+   "area": "equality",
+   "target": "N09V.target",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "N09X",
+   "case": "N09",
+   "area": "equality",
+   "target": "N09X.target",
+   "expected": "REJECT",
+   "defect": "a theorem whose type is data, outside Prop"
+  },
+  {
+   "id": "N10X",
+   "case": "N10",
+   "area": "return",
+   "target": "Mini",
+   "expected": "REJECT",
+   "defect": "in the export, the recursor rule for tau carries the right-hand side of the rule for ret"
+  },
+  {
+   "id": "N10V",
+   "case": "N10",
+   "area": "return",
+   "target": "Mini",
+   "expected": "ACCEPT",
+   "defect": null
+  },
+  {
+   "id": "D01",
+   "case": "D01",
+   "area": "attribution",
+   "target": "N01V.target",
+   "expected": "UNINTENDED",
+   "defect": "valid proof; the record of the inductive type Mini is deleted from the export, so failure is for a missing dependency"
+  },
+  {
+   "id": "P01",
+   "case": "P01",
+   "area": "policy",
+   "target": "P01.target",
+   "expected": "KERNEL_ACCEPT_POLICY_REFUSE",
+   "defect": "rests on sorryAx"
+  },
+  {
+   "id": "P02",
+   "case": "P02",
+   "area": "policy",
+   "target": "P02.target",
+   "expected": "KERNEL_ACCEPT_POLICY_REFUSE",
+   "defect": "rests on an added axiom"
+  },
+  {
+   "id": "S01",
+   "case": "S01",
+   "area": "statement",
+   "target": "S01.target",
+   "expected": "KERNEL_ACCEPT_CORRESPONDENCE_REFUSE",
+   "defect": "valid proof of a weaker statement"
+  }
+ ]
+}
