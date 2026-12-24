@@ -32,10 +32,10 @@ s_upstream() { cd "$ROOT"; git cat-file -e $PIN 2>/dev/null || git fetch -q --de
 s_tamper() { python3 "$S/acceptance/tamper.py" "$S" "$W/tamper"; }
 s_commit() { python3 "$S/tools/score.py" "$S/a5" "$S/a5/unblinded/sealed" "$W/score.json"; cmp "$W/score.json" "$S/evidence/a5/score.json"; }
 s_lean() { curl -sSfL -o "$W/lean.tar.zst" https://github.com/leanprover/lean4/releases/download/v4.36.0-rc1/lean-4.36.0-rc1-linux.tar.zst; echo "$LEAN_SHA  $W/lean.tar.zst" | sha256sum -c -; mkdir "$W/lean"; if command -v zstd; then zstd -dc "$W/lean.tar.zst" | tar -x -C "$W/lean" --strip-components 1; else python3 -m venv "$W/zv"; "$W/zv/bin/pip" -q install zstandard; "$W/zv/bin/python" -c "import zstandard,sys;zstandard.ZstdDecompressor().copy_stream(open(sys.argv[1],'rb'),sys.stdout.buffer)" "$W/lean.tar.zst" | tar -x -C "$W/lean" --strip-components 1; fi; rm "$W/lean.tar.zst"; lean --version; }
-s_deps() { git clone -q --no-checkout "$ROOT" "$W/lib"; cd "$W/lib"; git cat-file -e $PIN 2>/dev/null || git fetch -q --depth 1 https://github.com/mit-plv/lean4-itree $PIN; git -c advice.detachedHead=false checkout -q $PIN; git apply "$S/evidence/a1/mathlib-pin.patch"; cp "$S/evidence/a1/lake-manifest.json" .; mkdir -p .lake/packages
+s_deps() { git clone -q --no-checkout "$ROOT" "$W/lib"; cd "$W/lib"; git cat-file -e $PIN 2>/dev/null || git fetch -q --depth 1 https://github.com/mit-plv/lean4-itree $PIN; git -c advice.detachedHead=false checkout -q $PIN; git apply "$S/evidence/a1/mathlib-pin.patch"; cp "$S/evidence/a1/lake-manifest.frozen.json" .; mkdir -p .lake/packages
   python3 -c "import json;[print(p['name'],p['url'],p['rev']) for p in json.load(open('lake-manifest.json'))['packages']]" | while read -r n u r; do shallow "$u" "$r" ".lake/packages/$n"; echo "$n $r"; done
   cd .lake/packages/mathlib; lake exe cache get Mathlib/Data/QPF/Univariate/Basic.lean Mathlib/Data/Vector3.lean; }
-s_build() { cd "$W/lib"; lake build ITree; lake build Paco; cmp lake-manifest.json "$S/evidence/a1/lake-manifest.json"; [ "$(git status --porcelain | grep -v '^??')" = " M lakefile.toml" ]; }
+s_build() { cd "$W/lib"; lake build ITree; lake build Paco; cmp lake-manifest.json "$S/evidence/a1/lake-manifest.frozen.json"; [ "$(git status --porcelain | grep -v '^??')" = " M lakefile.toml" ]; }
 s_env() { cd "$W/lib"; lake env lean "$S/a2/Audit.lean" > "$W/environment.jsonl"; cmp "$W/environment.jsonl" "$S/evidence/a2/environment.jsonl"; }
 s_corr() { cd "$W/lib"; lake env lean "$S/a2/Correspondence.lean" | tee "$W/corr.txt"; ! grep -q sorryAx "$W/corr.txt"; [ "$(grep -c 'depends on axioms: \[propext, Classical.choice, Quot.sound\]' "$W/corr.txt")" = 8 ]; }
 s_export() { shallow https://github.com/leanprover/lean4export $EXPORTER "$W/exporter"; cd "$W/exporter"; lake build; cd "$W/lib"; LP=$(lake env printenv LEAN_PATH):$W/exporter/.lake/build/lib/lean; for s in L T; do LEAN_PATH=$LP lean --run "$S/a3/ExportScope.lean" "$S/evidence/a3/scope-$s.json" > "$W/$s.ndjson"; done; cd "$W"; sha256sum -c "$S/evidence/a3/EXPORTS.sha256"; }
@@ -55,7 +55,7 @@ s_oracles() { mkdir "$W/or"; for f in "$S"/a5/unblinded/sealed/oracle/Q??.lean "
 s_baseline() { python3 "$S/tools/baseline.py" "$S/a5/challenge" "$B/lean" "$W/baseline"; cmp "$W/baseline/B0.json" "$S/a5/verdicts/B0.json"; cmp "$W/baseline/B1.json" "$S/a5/verdicts/B1.json"; }
 
 selftest() { false; true; }
-stage procedure-selftest selftest; [ $LAST = FAIL ] || { echo "this shell hides stage failures"; exit 70; }; : > "$W/stages.tsv"
+stage procedure-selftest selftest > /dev/null; [ $LAST = FAIL ] && echo "self-test: a failing stage is reported as failing" || { echo "this shell hides stage failures"; exit 70; }; : > "$W/stages.tsv"
 need seal s_seal; stage upstream-sources s_upstream; stage tamper-controls s_tamper; stage a5-commitment-and-score s_commit
 need toolchain s_lean; stage a5-oracles s_oracles; stage a5-baselines s_baseline
 need a1-dependencies s_deps; need a1-build s_build; need a2-environment s_env; stage a2-correspondence s_corr

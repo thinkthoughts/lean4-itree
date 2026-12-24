@@ -63,7 +63,8 @@ Unknown: how far each checker drew on the reference kernel's source, and the exa
 11. **Executables.** OxiLean and Nanoda were built here from the accepted sources. Their digests differ from those accepted on the VPS under O1.
 12. **Timing of scripts.** A4 expectations were registered before the runs. The scripts that run and evaluate A4 were written afterwards and apply those expectations literally.
 13. **Toolchain digest.** Pinned from our own download; no second source confirmed it.
-14. **Motivating essay.** We could not open it from here and rely on the registration's citation.
+14. **First rehearsal failed.** The upstream `.gitignore` excludes `lake-manifest.json`, so the frozen manifest was missing from the first sealed candidate, `df6cea9212ec`, and the seal stage stopped the run. The file is now `lake-manifest.frozen.json`.
+15. **Motivating essay.** We could not open it from here and rely on the registration's citation.
 
 ## Proposals for the RLT-RV backlog (no ID assigned)
 
