@@ -1,0 +1,12 @@
+OxiLean backend: NOT_ESTABLISHED
+  ✓ backend_identity: oxilean-verify 0.1.7 at 3da2217d5472811c…
+  ✓ export_identity: export match their registered SHA-256
+  ✓ export_readable: 298 records, 389 declarations; format 3.1.0, Lean 4.36.0-rc1
+  ✓ backend_execution: exit 0 within 600 s
+  ✓ backend_report: 298 verified · 0 unsupported · 0 rejected; one verdict per record, in order
+  ✓ P01.target:target_present: thm at record 'P01.target'
+  ✓ P01.target:target_verified: verified by the backend
+  ✓ P01.target:dependency_closure: all 269 records of the closure verified
+  ✗ P01.target:axiom_policy: rests on sorryAx (an admitted proof)
+  ? P01.target:statement_correspondence: no registered statement (give a challenge export or statement_closure_sha256)
+  report sha256 a1d6b1393f781752e50b7a4b99f1653e334a3096a5b001954116d7c8fa964fe9

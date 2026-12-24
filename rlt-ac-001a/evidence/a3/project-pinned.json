@@ -1,0 +1,287 @@
+{
+ "schema": "rlt-ac-001a/project-matrix/1",
+ "scopes": {
+  "L": {
+   "export_sha256": "d35cb874ae1ce9632e6db943a01feb2b1bb5889e8c4b38cc2484f5b3f1347ec4",
+   "records": 934,
+   "row_classes": {
+    "agree_pass": 934
+   },
+   "project_constants": 311,
+   "project_closure_outcomes": {
+    "oxilean": {
+     "PASS": 303
+    },
+    "nanoda": {
+     "PASS": 303
+    }
+   },
+   "project_constants_outside_export": [
+    {
+     "name": "ITree.tauN._unsafe_rec",
+     "unsafe": false,
+     "partial": true
+    },
+    {
+     "name": "ITree.IEq._unsafe_rec",
+     "unsafe": false,
+     "partial": true
+    },
+    {
+     "name": "VoidE.ctorIdx._impl",
+     "unsafe": true,
+     "partial": false
+    },
+    {
+     "name": "IterState.ctorIdx._impl",
+     "unsafe": true,
+     "partial": false
+    },
+    {
+     "name": "SumE.ctorIdx._impl",
+     "unsafe": true,
+     "partial": false
+    },
+    {
+     "name": "ITree.shape.ctorIdx._impl",
+     "unsafe": true,
+     "partial": false
+    },
+    {
+     "name": "ITree.State.ctorIdx._impl",
+     "unsafe": true,
+     "partial": false
+    },
+    {
+     "name": "ITree.IterMode.ctorIdx._impl",
+     "unsafe": true,
+     "partial": false
+    }
+   ],
+   "project_not_pass": [],
+   "record_outcomes": [
+    [
+     "nanoda",
+     "PASS",
+     null,
+     "",
+     934
+    ],
+    [
+     "oxilean",
+     "PASS",
+     null,
+     "",
+     934
+    ]
+   ]
+  },
+  "T": {
+   "export_sha256": "6b4b660914ea16848fffb61b5532bee88df913927cd6bff7ef84f0f974630579",
+   "records": 12115,
+   "row_classes": {
+    "agree_pass": 10735,
+    "coverage_difference": 1380
+   },
+   "project_constants": 130,
+   "project_closure_outcomes": {
+    "oxilean": {
+     "UNSUPPORTED": 13,
+     "PASS": 117
+    },
+    "nanoda": {
+     "PASS": 130
+    }
+   },
+   "project_constants_outside_export": [],
+   "project_not_pass": [
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPmon_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPtop_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPcofix_wrap_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPrw___1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "Lean.MVarId.intro_fact_with_new_goal",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "Lean.MVarId.intro_fact",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPcases_doAt__1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticDestruct_last_and_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPinit_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPcases_prepareAt__1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPinitAt__1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPsplit_prepare_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    },
+    {
+     "name": "_aux_Paco_PacoDefs___elabRules_tacticPcofix_intro_acc_1",
+     "module": "Paco.PacoDefs",
+     "kind": "def",
+     "engine": "oxilean",
+     "local": "UNSUPPORTED",
+     "closure": {
+      "outcome": "UNSUPPORTED",
+      "subkind": "dependency"
+     },
+     "diagnostic": "dependency on an unsupported declaration"
+    }
+   ],
+   "record_outcomes": [
+    [
+     "nanoda",
+     "PASS",
+     null,
+     "",
+     12115
+    ],
+    [
+     "oxilean",
+     "PASS",
+     null,
+     "",
+     10735
+    ],
+    [
+     "oxilean",
+     "UNSUPPORTED",
+     "dependency",
+     "dependency on an unsupported declaration",
+     1375
+    ],
+    [
+     "oxilean",
+     "UNSUPPORTED",
+     "feature",
+     "nested inductives",
+     5
+    ]
+   ]
+  }
+ }
+}

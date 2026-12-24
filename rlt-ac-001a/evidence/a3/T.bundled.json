@@ -1,0 +1,92 @@
+{
+ "checkers": {
+  "con-leche": {
+   "argv": [
+    "con-leche",
+    "--jobs=2",
+    "EXPORT"
+   ],
+   "executable_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+   "exit": 0,
+   "family": "con-leche",
+   "implementation": "Lean",
+   "output": "con-leche: 11 inductive blocks modelled in-process: Lean.Syntax, Lean.PersistentArrayNode, Lean.PersistentHashMap.Node, Lean.Json, Lean.PrefixTreeNode, Lean.MessageData, Lean.Elab.InfoTree, Lean.Language.SnapshotTree, Lean.Elab.Tactic.TacticParsedSnapshot, Lean.Meta.DiscrTree.Trie, Lean.Data.Trie (453 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: accepted 12111 declarations (--verified)\n",
+   "status": "PASS",
+   "wall_s": 17.29
+  },
+  "con-ron": {
+   "argv": [
+    "con-ron",
+    "--jobs=2",
+    "EXPORT"
+   ],
+   "executable_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+   "exit": 0,
+   "family": "con-leche",
+   "implementation": "Rust port of con-leche",
+   "output": "con-ron: 11 inductive blocks modelled in-process: Lean.Syntax, Lean.PersistentArrayNode, Lean.PersistentHashMap.Node, Lean.Json, Lean.PrefixTreeNode, Lean.MessageData, Lean.Elab.InfoTree, Lean.Language.SnapshotTree, Lean.Elab.Tactic.TacticParsedSnapshot, Lean.Meta.DiscrTree.Trie, Lean.Data.Trie (453 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: accepted 12111 declarations (--verified)\n",
+   "status": "PASS",
+   "wall_s": 22.4
+  },
+  "lean-kernel": {
+   "argv": [
+    "leanchecker",
+    "--from-export",
+    "EXPORT"
+   ],
+   "executable_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+   "exit": 0,
+   "family": "lean-cpp",
+   "implementation": "C++ kernel, Lean parser",
+   "output": "Lean default kernel accepts the solution\n",
+   "status": "PASS",
+   "wall_s": 12.36
+  },
+  "lean-kernel-hardened": {
+   "argv": [
+    "leanchecker-paranoid",
+    "--from-export",
+    "EXPORT"
+   ],
+   "executable_sha256": "a53ba2f4ce2445d77ef7b1434df8aca1d63c6320ea13a0399135ba709c091917",
+   "exit": 0,
+   "family": "lean-cpp",
+   "implementation": "same kernel source, hardened allocator",
+   "output": "Lean default kernel accepts the solution\n",
+   "status": "PASS",
+   "wall_s": 14.4
+  },
+  "lean4lean": {
+   "argv": [
+    "lean4lean",
+    "--import",
+    "EXPORT"
+   ],
+   "executable_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+   "exit": 0,
+   "family": "lean4lean",
+   "implementation": "Lean",
+   "output": "[anonymous]:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append._proof_1_1: lean4lean took 1294\nchecked 12112 declarations\n",
+   "status": "PASS",
+   "wall_s": 25.29
+  },
+  "nanoda-bundled": {
+   "argv": [
+    "nanoda_bin",
+    "CONFIG"
+   ],
+   "executable_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+   "exit": 0,
+   "family": "nanoda",
+   "implementation": "Rust",
+   "output": "Checked 13884 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+   "status": "PASS",
+   "wall_s": 7.3
+  }
+ },
+ "export": "T.ndjson",
+ "export_bytes": 66477953,
+ "export_sha256": "6b4b660914ea16848fffb61b5532bee88df913927cd6bff7ef84f0f974630579",
+ "schema": "rlt-ac-001a/checker-run/1",
+ "timeout_s": 900
+}

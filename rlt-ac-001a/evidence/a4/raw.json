@@ -1,0 +1,1208 @@
+[
+ {
+  "id": "N01V",
+  "case": "N01",
+  "area": "return",
+  "target": "N01V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "3a08ee0e5aac2c5134786972a3ac9e5f2fe6f65e5b9d1abc2632ff8cf698a860",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 66 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 66 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 66 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 89 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N01X",
+  "case": "N01",
+  "area": "return",
+  "target": "N01X.target",
+  "expected": "REJECT",
+  "defect": "injectivity of return 'proved' by reflexivity at x",
+  "export_sha256": "3fd7895289712e8a4ade274a3ac5bec11556d9afbf0f7a6b58b425f7f10df9f1",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in theorem N01X.target [at theorem N01X.target, fold position 10] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at thm N01X.target, fold position 10] (--verified) t=0.007s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N01X.target':\n(kernel) declaration type mismatch, 'N01X.target' has type\n  ∀ (ε ρ : Type) (x y : ρ), Eq (Mini.ret x) (Mini.ret y) → Eq x x\nbut it is expected to have type\n  ∀ (ε ρ : Type) (x y : ρ), Eq (Mini.ret x) (Mini.ret y) → Eq x y"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N01X.target':\n(kernel) declaration type mismatch, 'N01X.target' has type\n  forall (ε : Type) (ρ : Type) (x : ρ) (y : ρ), (Eq.{1} (Mini ε ρ) (Mini.ret ε ρ x) (Mini.ret ε ρ y)) -> (Eq.{1} ρ x x)\nbut it is expected to have type\n  forall (ε : Type) (ρ : Type) (x : ρ) (y : ρ), (Eq.{1} (Mini ε ρ) (Mini.ret ε ρ x) (Mini.ret ε ρ y)) -> (Eq.{1} ρ x y)"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "29b0c) [0x7f8b81f29b0c]\nuncaught exception: at N01X.target: (kernel) declaration type mismatch, 'N01X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (ρ : Type) (x : ρ) (y : ρ), (Eq.{1} (Mini ε ρ) (Mini.ret ε ρ x) (Mini.ret ε ρ y)) -> (Eq.{1} ρ x x)\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (ρ : Type) (x : ρ) (y : ρ), (Eq.{1} (Mini ε ρ) (Mini.ret ε ρ x) (Mini.ret ε ρ y)) -> (Eq.{1} ρ x y)"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (21913) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N01X.target: TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"ε\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"ρ\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"x\")), BVar(0), Pi(Default, Name(Str(Name(Anonymous), \"y\")), BVar(1), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(3)), BVar(2))), App(App(App(Const(Name(S"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N01X.target: N01X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N01X.target: N01X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N01X.lean:3:0: error: (kernel) declaration type mismatch, 'N01X.target' has type\n  ∀ (ε ρ : Type) (x y : ρ), Mini.ret x = Mini.ret y → x = x\nbut it is expected to have type\n  ∀ (ε ρ : Type) (x y : ρ), Mini.ret x = Mini.ret y → x = y"
+  }
+ },
+ {
+  "id": "N02V",
+  "case": "N02",
+  "area": "map",
+  "target": "N02V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "47c093fe3aaa4c1d02ab782b7c6899530071b5b1d321da0a197007bc833f1ad5",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 14 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 14 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 14 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 27 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N02X",
+  "case": "N02",
+  "area": "map",
+  "target": "N02X.target",
+  "expected": "REJECT",
+  "defect": "map on return claimed to leave the value unchanged",
+  "export_sha256": "f9c0652b0035853d0d24f99269645f8b83ecd6500e7766dfa787e37357fc92a9",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in theorem N02X.target [at theorem N02X.target, fold position 18] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at thm N02X.target, fold position 18] (--verified) t=0.011s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N02X.target':\n(kernel) declaration type mismatch, 'N02X.target' has type\n  ∀ (ε α : Type) (f : α → α) (v : α), Eq (Mini.ret (f v)) (Mini.ret (f v))\nbut it is expected to have type\n  ∀ (ε α : Type) (f : α → α) (v : α), Eq (Mini.map f (Mini.ret v)) (Mini.ret v)"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N02X.target':\n(kernel) declaration type mismatch, 'N02X.target' has type\n  forall (ε : Type) (α : Type) (f : α -> α) (v : α), Eq.{1} (Mini ε α) (Mini.ret ε α (f v)) (Mini.ret ε α (f v))\nbut it is expected to have type\n  forall (ε : Type) (α : Type) (f : α -> α) (v : α), Eq.{1} (Mini ε α) (Mini.map ε α α f (Mini.ret ε α v)) (Mini.ret ε α v)"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "0x129b0c) [0x7f0372d29b0c]\nuncaught exception: at N02X.target: (kernel) declaration type mismatch, 'N02X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (f : α -> α) (v : α), Eq.{1} (Mini ε α) (Mini.ret ε α (f v)) (Mini.ret ε α (f v))\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (f : α -> α) (v : α), Eq.{1} (Mini ε α) (Mini.map ε α α f (Mini.ret ε α v)) (Mini.ret ε α v)"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22009) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N02X.target: TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"ε\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"α\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"f\")), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), BVar(0), BVar(1)), Pi(Default, Name(Str(Name(Anonymous), \"v\")), BVar(1), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(3)), BVar(2))), App(App(App(Ap"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N02X.target: N02X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N02X.target: N02X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N02X.lean:3:0: error: (kernel) declaration type mismatch, 'N02X.target' has type\n  ∀ (ε α : Type) (f : α → α) (v : α), Mini.ret (f v) = Mini.ret (f v)\nbut it is expected to have type\n  ∀ (ε α : Type) (f : α → α) (v : α), Mini.map f (Mini.ret v) = Mini.ret v"
+  }
+ },
+ {
+  "id": "N03V",
+  "case": "N03",
+  "area": "map",
+  "target": "N03V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "3dad7ec980076297001dae7ef45ed517fdf796e996a2e3ade43681bb60780b27",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 14 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 14 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 14 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 27 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N03X",
+  "case": "N03",
+  "area": "map",
+  "target": "N03X.target",
+  "expected": "REJECT",
+  "defect": "map on tau claimed to drop the silent step",
+  "export_sha256": "47a17129fc83eaa62fb119ed282ef5bebd362943d2b58c7548764bf49e98d76d",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in theorem N03X.target [at theorem N03X.target, fold position 18] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at thm N03X.target, fold position 18] (--verified) t=0.010s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N03X.target':\n(kernel) declaration type mismatch, 'N03X.target' has type\n  ∀ (ε α β : Type) (f : α → β) (t : Mini ε α), Eq (Mini.map f t.tau) (Mini.map f t.tau)\nbut it is expected to have type\n  ∀ (ε α β : Type) (f : α → β) (t : Mini ε α), Eq (Mini.map f t.tau) (Mini.map f t)"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N03X.target':\n(kernel) declaration type mismatch, 'N03X.target' has type\n  forall (ε : Type) (α : Type) (β : Type) (f : α -> β) (t : Mini ε α), Eq.{1} (Mini ε β) (Mini.map ε α β f (Mini.tau ε α t)) (Mini.map ε α β f (Mini.tau ε α t))\nbut it is expected to have type\n  forall (ε : Type) (α : Type) (β : Type) (f : α -> β) (t : Mini ε α), Eq.{1} (Mini ε β) (Mini.map ε α β f (Mini.tau ε α t)) (Mini.map ε α β f t)"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": ") declaration type mismatch, 'N03X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (β : Type) (f : α -> β) (t : Mini ε α), Eq.{1} (Mini ε β) (Mini.map ε α β f (Mini.tau ε α t)) (Mini.map ε α β f (Mini.tau ε α t))\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (β : Type) (f : α -> β) (t : Mini ε α), Eq.{1} (Mini ε β) (Mini.map ε α β f (Mini.tau ε α t)) (Mini.map ε α β f t)"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22105) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N03X.target: TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"ε\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"α\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"β\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"f\")), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), BVar(1), BVar(1)), Pi(Default, Name(Str(Name(Anonymous), \"t\")), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(3)), BVar(2)), App(App(App(Const(Name(Str(N"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N03X.target: N03X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N03X.target: N03X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N03X.lean:3:0: error: (kernel) declaration type mismatch, 'N03X.target' has type\n  ∀ (ε α β : Type) (f : α → β) (t : Mini ε α), Mini.map f t.tau = Mini.map f t.tau\nbut it is expected to have type\n  ∀ (ε α β : Type) (f : α → β) (t : Mini ε α), Mini.map f t.tau = Mini.map f t"
+  }
+ },
+ {
+  "id": "N04V",
+  "case": "N04",
+  "area": "bind",
+  "target": "N04V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "4e42db490caa802dd7a2c4e87eba39db247322f7ad1995e583f445e99b049fc6",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 14 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 14 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 14 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 27 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N04X",
+  "case": "N04",
+  "area": "bind",
+  "target": "N04X.target",
+  "expected": "REJECT",
+  "defect": "bind on return claimed to add a silent step",
+  "export_sha256": "f1749fb71ff6e58f1ff61edbf5c4f78384c1a8a41c216e187489daaaf5335127",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in theorem N04X.target [at theorem N04X.target, fold position 18] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at thm N04X.target, fold position 18] (--verified) t=0.012s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N04X.target':\n(kernel) declaration type mismatch, 'N04X.target' has type\n  ∀ (ε α β : Type) (v : α) (f : α → Mini ε β), Eq (f v) (f v)\nbut it is expected to have type\n  ∀ (ε α β : Type) (v : α) (f : α → Mini ε β), Eq ((Mini.ret v).bind f) (f v).tau"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N04X.target':\n(kernel) declaration type mismatch, 'N04X.target' has type\n  forall (ε : Type) (α : Type) (β : Type) (v : α) (f : α -> (Mini ε β)), Eq.{1} (Mini ε β) (f v) (f v)\nbut it is expected to have type\n  forall (ε : Type) (α : Type) (β : Type) (v : α) (f : α -> (Mini ε β)), Eq.{1} (Mini ε β) (Mini.bind ε α β (Mini.ret ε α v) f) (Mini.tau ε β (f v))"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "dfd3329b0c]\nuncaught exception: at N04X.target: (kernel) declaration type mismatch, 'N04X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (β : Type) (v : α) (f : α -> (Mini ε β)), Eq.{1} (Mini ε β) (f v) (f v)\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (β : Type) (v : α) (f : α -> (Mini ε β)), Eq.{1} (Mini ε β) (Mini.bind ε α β (Mini.ret ε α v) f) (Mini.tau ε β (f v))"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22201) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N04X.target: TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"ε\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"α\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"β\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"v\")), BVar(1), Pi(Default, Name(Str(Name(Anonymous), \"f\")), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), BVar(2), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(4)), BVar(2))), App(App(App(Const(Name(Str(N"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N04X.target: N04X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N04X.target: N04X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N04X.lean:3:0: error: (kernel) declaration type mismatch, 'N04X.target' has type\n  ∀ (ε α β : Type) (v : α) (f : α → Mini ε β), f v = f v\nbut it is expected to have type\n  ∀ (ε α β : Type) (v : α) (f : α → Mini ε β), (Mini.ret v).bind f = (f v).tau"
+  }
+ },
+ {
+  "id": "N05V",
+  "case": "N05",
+  "area": "bind",
+  "target": "N05V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "a07e054991571a60f90a0dcf38e98b9253a1838838733308ef6b2b317f1467ba",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 12 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 12 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 12 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 23 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N05X",
+  "case": "N05",
+  "area": "bind",
+  "target": "N05X.target",
+  "expected": "REJECT",
+  "defect": "bind applied with tree and continuation exchanged",
+  "export_sha256": "e60ed511eeced13accf4029b5f4cfb9d96d7a2349056a2c35f8c56fcb054f32c",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: application type mismatch [at def N05X.target, fold position 17] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: application type mismatch [at def N05X.target, fold position 17] (--verified) t=0.011s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N05X.target':\n(kernel) application type mismatch\n  Mini.bind f\nargument has type\n  α → Mini ε β\nbut function has type\n  Mini ε α → (α → Mini ε β) → Mini ε β"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N05X.target':\n(kernel) application type mismatch\n  Mini.bind _kernel_fresh.6 _kernel_fresh.7 _kernel_fresh.8 _kernel_fresh.11\nargument has type\n  _kernel_fresh.7 -> (Mini _kernel_fresh.6 _kernel_fresh.8)\nbut function has type\n  (Mini _kernel_fresh.6 _kernel_fresh.7) -> (_kernel_fresh.7 -> (Mini _kernel_fresh.6 _kernel_fresh.8)) -> (Mini _kernel_fresh.6 _kernel_fresh.8)"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": " [Error pretty printing expression: Unknown constant `ident`. Falling back to raw printer.]\n  Mini.bind _kernel_fresh.6 _kernel_fresh.7 _kernel_fresh.8 _kernel_fresh.11\nargument has type\n  [Error pretty printing expression: Unknown constant `ident`. Falling back to raw printer.]\n  _kernel_fresh.7 -> (Mini _kernel_fresh.6 _kernel_fresh.8)\nbut function has type\n  [Error pretty printing expression: Unknown constant `ident`. Falling back to raw printer.]\n  (Mini _kernel_fresh.6 _kernel_fresh.7) -> (_kernel_fresh.7 -> (Mini _kernel_fresh.6 _kernel_fresh.8)) -> (Mini _kernel_fresh.6 _kernel_fresh.8)"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22297) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N05X.target: TypeMismatch { expected: App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), FVar(FVarId(6))), FVar(FVarId(7))), got: Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), FVar(FVarId(7)), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), FVar(FVarId(6))), FVar(FVarId(8)))), context: \"checking fvar_11\" }"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N05X.target: N05X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N05X.target: N05X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N05X.lean:3:0: error: (kernel) application type mismatch\n  Mini.bind f\nargument has type\n  α → Mini ε β\nbut function has type\n  Mini ε α → (α → Mini ε β) → Mini ε β"
+  }
+ },
+ {
+  "id": "N06V",
+  "case": "N06",
+  "area": "equality",
+  "target": "N06V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "b967c08f5282a5b52c33c6d22f134c99b26d4574caf0b0655174d10fecf86bab",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 6 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 6 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 6 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 15 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N06X",
+  "case": "N06",
+  "area": "equality",
+  "target": "N06X.target",
+  "expected": "REJECT",
+  "defect": "symmetry 'proved' by the hypothesis itself",
+  "export_sha256": "ae163b0886cfa17dee9fa8489633859e3e266ffab988c2e1672ec94cbb014d11",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in theorem N06X.target [at theorem N06X.target, fold position 9] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at thm N06X.target, fold position 9] (--verified) t=0.007s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N06X.target':\n(kernel) declaration type mismatch, 'N06X.target' has type\n  ∀ (ε ρ : Type) (s t : Mini ε ρ), Eq s t → Eq s t\nbut it is expected to have type\n  ∀ (ε ρ : Type) (s t : Mini ε ρ), Eq s t → Eq t s"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N06X.target':\n(kernel) declaration type mismatch, 'N06X.target' has type\n  forall (ε : Type) (ρ : Type) (s : Mini ε ρ) (t : Mini ε ρ), (Eq.{1} (Mini ε ρ) s t) -> (Eq.{1} (Mini ε ρ) s t)\nbut it is expected to have type\n  forall (ε : Type) (ρ : Type) (s : Mini ε ρ) (t : Mini ε ρ), (Eq.{1} (Mini ε ρ) s t) -> (Eq.{1} (Mini ε ρ) t s)"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "libc.so.6(+0x129b0c) [0x7f5d1f929b0c]\nuncaught exception: at N06X.target: (kernel) declaration type mismatch, 'N06X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (ρ : Type) (s : Mini ε ρ) (t : Mini ε ρ), (Eq.{1} (Mini ε ρ) s t) -> (Eq.{1} (Mini ε ρ) s t)\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (ρ : Type) (s : Mini ε ρ) (t : Mini ε ρ), (Eq.{1} (Mini ε ρ) s t) -> (Eq.{1} (Mini ε ρ) t s)"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22393) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N06X.target: TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"ε\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"ρ\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"s\")), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(1)), BVar(0)), Pi(Default, Name(Str(Name(Anonymous), \"t\")), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(2)), BVar(1)), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N06X.target: N06X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N06X.target: N06X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N06X.lean:3:0: error: (kernel) declaration type mismatch, 'N06X.target' has type\n  ∀ (ε ρ : Type) (s t : Mini ε ρ), s = t → s = t\nbut it is expected to have type\n  ∀ (ε ρ : Type) (s t : Mini ε ρ), s = t → t = s"
+  }
+ },
+ {
+  "id": "N07V",
+  "case": "N07",
+  "area": "universe",
+  "target": "N07V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "b1e9bfa0afc2e4808582e3f3b1337b411a9ada77e54e07f1b4d9fd8ae78444a9",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 1 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 1 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 1 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 1 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N07X",
+  "case": "N07",
+  "area": "universe",
+  "target": "N07X.target",
+  "expected": "REJECT",
+  "defect": "event signature placed one universe too low",
+  "export_sha256": "24dc784974d9deafe465291758503f1a1404fc182a52108d819c2365abdf8397",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in definition N07X.target [at def N07X.target, fold position 8] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at def N07X.target, fold position 8] (--verified) t=0.008s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N07X.target':\n(kernel) declaration type mismatch, 'N07X.target' has type\n  Type 1\nbut it is expected to have type\n  Type"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N07X.target':\n(kernel) declaration type mismatch, 'N07X.target' has type\n  Type.{1}\nbut it is expected to have type\n  Type"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "n/lean4lean(+0x14662c7) [0x5654dae4a2c7]\n/home/claude/work/tc/lean-4.36.0-rc1-linux/bin/lean4lean(+0x146693a) [0x5654dae4a93a]\n/lib/x86_64-linux-gnu/libc.so.6(+0x9c874) [0x7fd11aa9c874]\n/lib/x86_64-linux-gnu/libc.so.6(+0x129b0c) [0x7fd11ab29b0c]\nuncaught exception: at N07X.target: (kernel) declaration type mismatch, 'N07X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  Type.{1}\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  Type"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22483) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N07X.target: TypeMismatch { expected: Sort(Level(Succ(Level(Zero)))), got: Sort(Level(Succ(Level(Succ(Level(Zero)))))), context: \"checking (Type 1 → Type 1)\" }"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N07X.target: N07X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N07X.target: N07X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N07X.lean:3:0: error: (kernel) declaration type mismatch, 'N07X.target' has type\n  Type 1\nbut it is expected to have type\n  Type"
+  }
+ },
+ {
+  "id": "N08V",
+  "case": "N08",
+  "area": "map",
+  "target": "N08V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "b9862a1bea09ae9af8e3fafe33f29cfb750e01fc2b3c7bdf04c8ea18c772f0d2",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 12 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 12 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 12 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 23 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N08X",
+  "case": "N08",
+  "area": "map",
+  "target": "N08X.target",
+  "expected": "REJECT",
+  "defect": "map body returns the argument tree at the wrong result type",
+  "export_sha256": "f493277e5abd952fa3852707300a561eda826db661a36f023a59b49f3efeaf68",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type mismatch in definition N08X.target [at def N08X.target, fold position 9] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type mismatch in declaration [at def N08X.target, fold position 9] (--verified) t=0.008s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N08X.target':\n(kernel) declaration type mismatch, 'N08X.target' has type\n  (ε α β : Type) → (α → β) → Mini ε α → Mini ε α\nbut it is expected to have type\n  (ε α β : Type) → (α → β) → Mini ε α → Mini ε β"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N08X.target':\n(kernel) declaration type mismatch, 'N08X.target' has type\n  forall (ε : Type) (α : Type) (β : Type), (α -> β) -> (Mini ε α) -> (Mini ε α)\nbut it is expected to have type\n  forall (ε : Type) (α : Type) (β : Type), (α -> β) -> (Mini ε α) -> (Mini ε β)"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "ux-gnu/libc.so.6(+0x9c874) [0x7fc6d709c874]\n/lib/x86_64-linux-gnu/libc.so.6(+0x129b0c) [0x7fc6d7129b0c]\nuncaught exception: at N08X.target: (kernel) declaration type mismatch, 'N08X.target' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (β : Type), (α -> β) -> (Mini ε α) -> (Mini ε α)\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall (ε : Type) (α : Type) (β : Type), (α -> β) -> (Mini ε α) -> (Mini ε β)"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22576) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N08X.target: TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"ε\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"α\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"β\")), Sort(Level(Succ(Level(Zero)))), Pi(Default, Name(Str(Name(Anonymous), \"f\")), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"a\")), \"_@\")), \"_internal\")), \"_hyg\")), 0)), BVar(1), BVar(1)), Pi(Default, Name(Str(Name(Anonymous), \"t\")), App(App(Const(Name(Str(Name(Anonymous), \"Mini\")), []), BVar(3)), BVar(2)), App(App(Const(Name(Str(Name("
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "N08X.target: N08X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "N08X.target: N08X.target: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N08X.lean:3:0: error: (kernel) declaration type mismatch, 'N08X.target' has type\n  (ε α β : Type) → (α → β) → Mini ε α → Mini ε α\nbut it is expected to have type\n  (ε α β : Type) → (α → β) → Mini ε α → Mini ε β"
+  }
+ },
+ {
+  "id": "N09V",
+  "case": "N09",
+  "area": "equality",
+  "target": "N09V.target",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "5bb4f0f84156641451bef1b6d6172fb0f41b22ec69be8a8e78ffb2fff7a0040c",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 4 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 4 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 4 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 9 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": {
+   "exit": 0,
+   "message": ""
+  }
+ },
+ {
+  "id": "N09X",
+  "case": "N09",
+  "area": "equality",
+  "target": "N09X.target",
+  "expected": "REJECT",
+  "defect": "a theorem whose type is data, outside Prop",
+  "export_sha256": "ad61bde0542c7e4b79c6429255a0ed6f255b18217750ef269d7265561eeaec19",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: type of theorem N09X.target is not a proposition [at theorem N09X.target, fold position 8] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: type of theorem is not a proposition [at thm N09X.target, fold position 8] (--verified) t=0.005s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N09X.target':\n(kernel) type of theorem 'N09X.target' is not a proposition\n  Nat → Nat"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'N09X.target':\n(kernel) type of theorem 'N09X.target' is not a proposition\n  Nat -> Nat"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "uncaught exception: at N09X.target: (kernel) type of theorem '[Error pretty printing constant: Unknown constant `ident`. Falling back to raw printer.]\nN09X.target' is not a proposition\n  [Error pretty printing expression: Unknown constant `ident`. Falling back to raw printer.]\n  Nat -> Nat"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22669) panicked at src/tc.rs:90:45:\ncalled `Result::unwrap()` on an `Err` value: \"Theorem type for N09X.target must be `Prop` (sort 0); found type imax(1, 1)\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "N09X.target: Other(\"type of theorem 'N09X.target' is not a proposition: it is a type in Sort 1, not in Prop\")"
+   },
+   "nanoda-pinned": {
+    "status": "ERROR",
+    "message": "N09X.target: N09X.target: internal panic 'called `Result::unwrap()` on an `Err` value: \"Theorem type for N09X.target must be `Prop` (sort 0); found type imax(1, 1)\"' at nanoda_lib/src/tc.rs:90"
+   },
+   "nanoda-patched-candidate": {
+    "status": "ERROR",
+    "message": "N09X.target: N09X.target: internal panic 'called `Result::unwrap()` on an `Err` value: \"Theorem type for N09X.target must be `Prop` (sort 0); found type imax(1, 1)\"' at nanoda_lib/src/tc.rs:90"
+   }
+  },
+  "declaration_time": {
+   "exit": 1,
+   "message": "/home/claude/run/a4/project/attrib/N09X.lean:3:0: error: (kernel) type of theorem 'N09X.target' is not a proposition\n  Nat → Nat"
+  }
+ },
+ {
+  "id": "N10X",
+  "case": "N10",
+  "area": "return",
+  "target": "Mini",
+  "expected": "REJECT",
+  "defect": "in the export, the recursor rule for tau carries the right-hand side of the rule for ret",
+  "export_sha256": "52360c38d388bc8c602b847836bcec50405aa42ccfbe0b638fd153a123255554",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: direct rec: recursor rules are not the generated ones [at inductive Mini, fold position 8] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: direct rec: recursor rules are not the generated ones   [at inductive Mini, fold position 8] (--verified) t=0.008s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: Invalid recursor Mini.rec"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: Invalid recursor Mini.rec"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "uncaught exception: Invalid recursor Mini.rec"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22714) panicked at src/tc.rs:955:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "Mini: InvalidRecursor(\"recursor 'Mini.rec' does not match the kernel-derived recursor for 'Mini'\"); Mini.below: depends on rejected declaration 'Mini'; Mini.brecOn.go: depends on rejected declaration 'Mini'; Mini.brecOn: depends on rejected declaration 'Mini'; Mini.casesOn: depends on rejected declaration 'Mini'; Mini.bind.match_1: depends on rejected declaration 'Mini'; Mini.bind._f: depends on rejected declaration 'Mini'; Mini.bind: depends on rejected declaration 'Mini'; Mini.map.match_1: depends on rejected declaration 'Mini'; Mini.map._f: depends on rejected declaration 'Mini'; Mini.map: "
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "Mini: Mini: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]; Mini.brecOn.go: Mini.brecOn.go: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]; Mini.bind._f: Mini.bind._f: Invalid projection: PUnit != PProd [nanoda_lib/src/tc.rs:501]; Mini.map._f: Mini.map._f: Invalid projection: PUnit != PProd [nanoda_lib/src/tc.rs:501]; Mini.bind_tau: Mini.bind_tau: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "Mini: Mini: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]; Mini.brecOn.go: Mini.brecOn.go: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]; Mini.bind._f: Mini.bind._f: Invalid projection: PUnit != PProd [nanoda_lib/src/tc.rs:517]; Mini.map._f: Mini.map._f: Invalid projection: PUnit != PProd [nanoda_lib/src/tc.rs:517]; Mini.bind_tau: Mini.bind_tau: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+   }
+  },
+  "declaration_time": null
+ },
+ {
+  "id": "N10V",
+  "case": "N10",
+  "area": "return",
+  "target": "Mini",
+  "expected": "ACCEPT",
+  "defect": null,
+  "export_sha256": "3473ec708ee811047c300f3de8991556dc1932ab0f3fe96c5775fd933c1c35ec",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 17 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 17 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 17 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 30 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": null
+ },
+ {
+  "id": "D01",
+  "case": "D01",
+  "area": "attribution",
+  "target": "N01V.target",
+  "expected": "UNINTENDED",
+  "defect": "valid proof; the record of the inductive type Mini is deleted from the export, so failure is for a missing dependency",
+  "export_sha256": "9aa37538b988d1b67ee2b13b813605fd048d771a7ff6de829d30f07ca066e8b9",
+  "verdicts": {
+   "con-leche": {
+    "status": "FAIL",
+    "message": "con-leche: invalid: unknown constant Mini [at def Mini.casesOn, fold position 10] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "FAIL",
+    "message": "con-ron: rejected: unknown constant [at def Mini.casesOn, fold position 10] (--verified) t=0.008s"
+   },
+   "lean-kernel": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'Mini.casesOn':\n(kernel) unknown constant 'Mini'"
+   },
+   "lean-kernel-hardened": {
+    "status": "FAIL",
+    "message": "Lean default kernel rejects the solution: while replaying declaration 'Mini.casesOn':\n(kernel) unknown constant 'Mini'"
+   },
+   "lean4lean": {
+    "status": "FAIL",
+    "message": "uncaught exception: at Mini.casesOn: (kernel) unknown constant 'Mini'"
+   },
+   "nanoda-bundled": {
+    "status": "FAIL",
+    "message": "thread 'main' (22786) panicked at src/tc.rs:230:13:\ndeclaration not found in infer_const, Mini\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+   },
+   "oxilean": {
+    "status": "FAIL",
+    "message": "Mini.casesOn: UnknownConstant(Name(Str(Name(Anonymous), \"Mini\"))); Mini.ctorIdx: depends on rejected declaration 'Mini.casesOn'; Mini.ctorElimType: UnknownConstant(Name(Str(Name(Anonymous), \"Mini\"))); Mini.ctorElim: depends on rejected declaration 'Mini.ctorIdx'; Mini.ret.elim: depends on rejected declaration 'Mini.ctorIdx'; Mini.tau.elim: depends on rejected declaration 'Mini.ctorIdx'; Mini.vis.elim: depends on rejected declaration 'Mini.ctorIdx'; Mini.noConfusionType: depends on rejected declaration 'Mini.casesOn'; Mini.noConfusion: depends on rejected declaration 'Mini.noConfusionType'; Min"
+   },
+   "nanoda-pinned": {
+    "status": "FAIL",
+    "message": "Mini.casesOn: Mini.casesOn: infer_const: declaration Mini.casesOn depends on Mini which was not found in the environment [nanoda_lib/src/tc.rs:238]; Mini.ctorIdx: Mini.ctorIdx: infer_const: declaration Mini.ctorIdx depends on Mini which was not found in the environment [nanoda_lib/src/tc.rs:238]; Mini.ctorElimType: Mini.ctorElimType: infer_const: declaration Mini.ctorElimType depends on Mini which was not found in the environment [nanoda_lib/src/tc.rs:238]; Mini.ctorElim: Mini.ctorElim: infer_const: declaration Mini.ctorElim depends on Mini which was not found in the environment [nanoda_lib/sr"
+   },
+   "nanoda-patched-candidate": {
+    "status": "FAIL",
+    "message": "Mini.casesOn: Mini.casesOn: infer_const: declaration Mini.casesOn depends on Mini which was not found in the environment [nanoda_lib/src/tc.rs:238]; Mini.ctorIdx: Mini.ctorIdx: infer_const: declaration Mini.ctorIdx depends on Mini which was not found in the environment [nanoda_lib/src/tc.rs:238]; Mini.ctorElimType: Mini.ctorElimType: infer_const: declaration Mini.ctorElimType depends on Mini which was not found in the environment [nanoda_lib/src/tc.rs:238]; Mini.ctorElim: Mini.ctorElim: infer_const: declaration Mini.ctorElim depends on Mini which was not found in the environment [nanoda_lib/sr"
+   }
+  },
+  "declaration_time": null
+ },
+ {
+  "id": "P01",
+  "case": "P01",
+  "area": "policy",
+  "target": "P01.target",
+  "expected": "KERNEL_ACCEPT_POLICY_REFUSE",
+  "defect": "rests on sorryAx",
+  "export_sha256": "67a6b2c60199f7e18240d73cddd0ca920bec0395a205d9a21b8b5c75a6e4a5ef",
+  "verdicts": {
+   "con-leche": {
+    "status": "UNSUPPORTED",
+    "message": "con-leche: declined (296 declarations checked, 1 skipped for tolerated axioms) (--verified): 1 via sorryAx; first skipped: P01.target"
+   },
+   "con-ron": {
+    "status": "UNSUPPORTED",
+    "message": "con-ron: declined (296 declarations checked, 1 skipped for tolerated axioms) (--verified): 1 via sorryAx; first skipped: P01.target"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 298 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 389 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": null
+ },
+ {
+  "id": "P02",
+  "case": "P02",
+  "area": "policy",
+  "target": "P02.target",
+  "expected": "KERNEL_ACCEPT_POLICY_REFUSE",
+  "defect": "rests on an added axiom",
+  "export_sha256": "c4c24f33ab2ed46d564b27435bfae83068b7351bf4a7a34aae7647282aec5b51",
+  "verdicts": {
+   "con-leche": {
+    "status": "UNSUPPORTED",
+    "message": "con-leche: not implemented yet: non-standard axiom (P02.collapse) [at axiom P02.collapse, fold position 9] (--verified) t=0.0s"
+   },
+   "con-ron": {
+    "status": "UNSUPPORTED",
+    "message": "con-ron: declined: non-standard axiom [at axiom P02.collapse, fold position 9] (--verified) t=0.009s"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 5 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 14 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": null
+ },
+ {
+  "id": "S01",
+  "case": "S01",
+  "area": "statement",
+  "target": "S01.target",
+  "expected": "KERNEL_ACCEPT_CORRESPONDENCE_REFUSE",
+  "defect": "valid proof of a weaker statement",
+  "export_sha256": "ce3c633ff802af1375de4ed4f5a69e679a2a0bda1079458a0b8aeb62615049bd",
+  "verdicts": {
+   "con-leche": {
+    "status": "PASS",
+    "message": "con-leche: accepted 15 declarations (--verified)"
+   },
+   "con-ron": {
+    "status": "PASS",
+    "message": "con-ron: accepted 15 declarations (--verified)"
+   },
+   "lean-kernel": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean-kernel-hardened": {
+    "status": "PASS",
+    "message": "Lean default kernel accepts the solution"
+   },
+   "lean4lean": {
+    "status": "PASS",
+    "message": "checked 15 declarations"
+   },
+   "nanoda-bundled": {
+    "status": "PASS",
+    "message": "Checked 28 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+   },
+   "oxilean": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-pinned": {
+    "status": "PASS",
+    "message": ""
+   },
+   "nanoda-patched-candidate": {
+    "status": "PASS",
+    "message": ""
+   }
+  },
+  "declaration_time": null
+ }
+]

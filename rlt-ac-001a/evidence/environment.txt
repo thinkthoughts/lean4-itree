@@ -1,0 +1,18 @@
+Linux vm 6.18.44-fc-v5705 #1 SMP PREEMPT_DYNAMIC @0 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+2
+Mem:               7           0           7           0           0           7
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+rustc 1.97.0 (2d8144b78 2026-07-07)
+Python 3.13.18
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  lean
+42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2  lake
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  leanchecker
+a53ba2f4ce2445d77ef7b1434df8aca1d63c6320ea13a0399135ba709c091917  leanchecker-paranoid
+baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97  lean4lean
+8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8  nanoda_bin
+a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193  con-leche
+4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef  con-ron
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  leanexport
+26b3cea1a006ad419215520b8668dcd3f6a9eeba1a123756563a739f9c6274b2  dl/lean.tar.zst

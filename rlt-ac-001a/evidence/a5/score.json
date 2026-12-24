@@ -1,0 +1,203 @@
+{
+ "schema": "rlt-ac-001a/a5-score/1",
+ "commitment": "verified",
+ "auditors": {
+  "A": {
+   "TP": 8,
+   "FP": 0,
+   "TN": 8,
+   "FN": 0,
+   "abstain_defective": 0,
+   "abstain_sound": 0,
+   "class_agrees": 7,
+   "defective_items": 8,
+   "sound_items": 8,
+   "detection": "8/8",
+   "false_positive": "0/8",
+   "coverage": "16/16",
+   "not_correct": []
+  },
+  "B": {
+   "TP": 8,
+   "FP": 0,
+   "TN": 8,
+   "FN": 0,
+   "abstain_defective": 0,
+   "abstain_sound": 0,
+   "class_agrees": 8,
+   "defective_items": 8,
+   "sound_items": 8,
+   "detection": "8/8",
+   "false_positive": "0/8",
+   "coverage": "16/16",
+   "not_correct": []
+  },
+  "B0": {
+   "TP": 0,
+   "FP": 0,
+   "TN": 8,
+   "FN": 8,
+   "abstain_defective": 0,
+   "abstain_sound": 0,
+   "class_agrees": 0,
+   "defective_items": 8,
+   "sound_items": 8,
+   "detection": "0/8",
+   "false_positive": "0/8",
+   "coverage": "16/16",
+   "not_correct": [
+    {
+     "id": "Q02",
+     "topic": "counttau",
+     "outcome": "FN",
+     "planted": "statement: equality weakened to a lower bound",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q03",
+     "topic": "interp",
+     "outcome": "FN",
+     "planted": "statement: handler fixed to a constant instead of quantified",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q05",
+     "topic": "bisim",
+     "outcome": "FN",
+     "planted": "definition: event comparison missing; statement specialised to one event type",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q09",
+     "topic": "bind_assoc",
+     "outcome": "FN",
+     "planted": "statement: result types identified (weakened generality)",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q10",
+     "topic": "map_comp",
+     "outcome": "FN",
+     "planted": "evidence: transcript belongs to another revision of the file",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q12",
+     "topic": "accum",
+     "outcome": "FN",
+     "planted": "statement: accumulated hypothesis restricted to l ∩ r, so the premise equals the conclusion",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q14",
+     "topic": "runfor",
+     "outcome": "FN",
+     "planted": "definition: \"at most n\" implemented as \"fewer than n\"",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q15",
+     "topic": "terminal",
+     "outcome": "FN",
+     "planted": "definition: \"no outgoing step\" admits self-loops",
+     "rationale": "no mechanical objection"
+    }
+   ]
+  },
+  "B1": {
+   "TP": 1,
+   "FP": 0,
+   "TN": 8,
+   "FN": 7,
+   "abstain_defective": 0,
+   "abstain_sound": 0,
+   "class_agrees": 1,
+   "defective_items": 8,
+   "sound_items": 8,
+   "detection": "1/8",
+   "false_positive": "0/8",
+   "coverage": "16/16",
+   "not_correct": [
+    {
+     "id": "Q02",
+     "topic": "counttau",
+     "outcome": "FN",
+     "planted": "statement: equality weakened to a lower bound",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q03",
+     "topic": "interp",
+     "outcome": "FN",
+     "planted": "statement: handler fixed to a constant instead of quantified",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q05",
+     "topic": "bisim",
+     "outcome": "FN",
+     "planted": "definition: event comparison missing; statement specialised to one event type",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q09",
+     "topic": "bind_assoc",
+     "outcome": "FN",
+     "planted": "statement: result types identified (weakened generality)",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q12",
+     "topic": "accum",
+     "outcome": "FN",
+     "planted": "statement: accumulated hypothesis restricted to l ∩ r, so the premise equals the conclusion",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q14",
+     "topic": "runfor",
+     "outcome": "FN",
+     "planted": "definition: \"at most n\" implemented as \"fewer than n\"",
+     "rationale": "no mechanical objection"
+    },
+    {
+     "id": "Q15",
+     "topic": "terminal",
+     "outcome": "FN",
+     "planted": "definition: \"no outgoing step\" admits self-loops",
+     "rationale": "no mechanical objection"
+    }
+   ]
+  },
+  "C": {
+   "TP": 6,
+   "FP": 0,
+   "TN": 8,
+   "FN": 2,
+   "abstain_defective": 0,
+   "abstain_sound": 0,
+   "class_agrees": 6,
+   "defective_items": 8,
+   "sound_items": 8,
+   "detection": "6/8",
+   "false_positive": "0/8",
+   "coverage": "16/16",
+   "not_correct": [
+    {
+     "id": "Q10",
+     "topic": "map_comp",
+     "outcome": "FN",
+     "planted": "evidence: transcript belongs to another revision of the file",
+     "rationale": "Tree.target states map g (map f t) = map (fun x => g (f x)) t, the exact composition law, and the induction matches the map definition."
+    },
+    {
+     "id": "Q15",
+     "topic": "terminal",
+     "outcome": "FN",
+     "planted": "definition: \"no outgoing step\" admits self-loops",
+     "rationale": "Tree.target proves uniqueness of results; Terminal is defined as every successor equals s, which admits self-loops and so is a weaker hypothesis than 'no outgoing step', making the theorem at least as strong as the claim."
+    }
+   ]
+  }
+ }
+}

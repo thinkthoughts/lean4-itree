@@ -1,0 +1,9 @@
+'RLTAC.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.infTau_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.loop_eq_bind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.iter_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.iter_eq_tau_rocq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.iter_not_rocq_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTAC.iter_done_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

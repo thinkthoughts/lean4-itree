@@ -1,0 +1,14 @@
+++ lake build ITree
+✔ [1528/1540] Built ITree.Utils (2.4s)
+✔ [1530/1540] Built Paco.PacoDefs (4.0s)
+✔ [1532/1540] Built ITree.Basic (2.4s)
+✔ [1534/1540] Built ITree.Monad (2.2s)
+✔ [1536/1540] Built ITree.EffectAlgebra (1.7s)
+✔ [1538/1540] Built ITree (1.2s)
+Build completed successfully (1540 jobs).
+
+real	0m11.744s
+user	0m11.448s
+sys	0m3.368s
+++ echo 'exit 0'
+exit 0

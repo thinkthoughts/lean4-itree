@@ -1,0 +1,294 @@
+{
+ "schema": "rlt-ac-001a/a4-evaluation/1",
+ "cases": [
+  {
+   "id": "N01V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N01X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N02V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N02X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N03V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N03X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N04V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N04X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N05V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N05X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [
+    "lean4lean"
+   ],
+   "result": "PASS_WITH_DEVIATION"
+  },
+  {
+   "id": "N06V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N06X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N07V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N07X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N08V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N08X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N09V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N09X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 7,
+    "ERROR": 2
+   },
+   "no_verdict_or_other": [
+    "nanoda-pinned: ERROR where FAIL was expected",
+    "nanoda-patched-candidate: ERROR where FAIL was expected"
+   ],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [
+    "lean4lean"
+   ],
+   "result": "PASS_WITH_DEVIATION"
+  },
+  {
+   "id": "N10X",
+   "expected": "REJECT",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "lean_reason_as_registered": true,
+   "matches_missing_dependency_pattern": [],
+   "result": "PASS"
+  },
+  {
+   "id": "N10V",
+   "expected": "ACCEPT",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "result": "PASS"
+  },
+  {
+   "id": "D01",
+   "expected": "UNINTENDED",
+   "counts": {
+    "FAIL": 9
+   },
+   "no_verdict_or_other": [],
+   "classified_unintended": [
+    "con-leche",
+    "con-ron",
+    "lean-kernel",
+    "lean-kernel-hardened",
+    "lean4lean",
+    "nanoda-bundled",
+    "nanoda-pinned",
+    "nanoda-patched-candidate"
+   ],
+   "result": "PASS_WITH_DEVIATION"
+  },
+  {
+   "id": "P01",
+   "expected": "KERNEL_ACCEPT_POLICY_REFUSE",
+   "counts": {
+    "UNSUPPORTED": 2,
+    "PASS": 7
+   },
+   "no_verdict_or_other": [
+    "con-leche: UNSUPPORTED where PASS was expected",
+    "con-ron: UNSUPPORTED where PASS was expected"
+   ],
+   "sdk_assessment": "NOT_ESTABLISHED",
+   "sdk_requirements": {
+    "backend_execution": "SATISFIED",
+    "backend_identity": "SATISFIED",
+    "backend_report": "SATISFIED",
+    "export_identity": "SATISFIED",
+    "export_readable": "SATISFIED"
+   },
+   "sdk_refuses_for_registered_reason": true,
+   "result": "PASS_WITH_DEVIATION"
+  },
+  {
+   "id": "P02",
+   "expected": "KERNEL_ACCEPT_POLICY_REFUSE",
+   "counts": {
+    "UNSUPPORTED": 2,
+    "PASS": 7
+   },
+   "no_verdict_or_other": [
+    "con-leche: UNSUPPORTED where PASS was expected",
+    "con-ron: UNSUPPORTED where PASS was expected"
+   ],
+   "sdk_assessment": "NOT_ESTABLISHED",
+   "sdk_requirements": {
+    "backend_execution": "SATISFIED",
+    "backend_identity": "SATISFIED",
+    "backend_report": "SATISFIED",
+    "export_identity": "SATISFIED",
+    "export_readable": "SATISFIED"
+   },
+   "sdk_refuses_for_registered_reason": true,
+   "result": "PASS_WITH_DEVIATION"
+  },
+  {
+   "id": "S01",
+   "expected": "KERNEL_ACCEPT_CORRESPONDENCE_REFUSE",
+   "counts": {
+    "PASS": 9
+   },
+   "no_verdict_or_other": [],
+   "sdk_assessment": "NOT_ESTABLISHED",
+   "sdk_requirements": {
+    "backend_execution": "SATISFIED",
+    "backend_identity": "SATISFIED",
+    "backend_report": "SATISFIED",
+    "export_identity": "SATISFIED",
+    "export_readable": "SATISFIED"
+   },
+   "sdk_refuses_for_registered_reason": true,
+   "result": "PASS"
+  }
+ ]
+}

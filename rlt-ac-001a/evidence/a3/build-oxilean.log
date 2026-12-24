@@ -1,0 +1,11 @@
+== build (release, --locked)
+executable 3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f
+== TCB gates
+gate-zero-deps 0
+gate-allow-list 0
+gate-forbid-unsafe 0
+gate-determinism 0
+
+real	0m51.578s
+user	0m53.215s
+sys	0m1.739s

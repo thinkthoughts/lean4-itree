@@ -1,0 +1,157 @@
+{
+ "assessment": "NOT_ESTABLISHED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "1bd9809561f5443fd482b5a9ba8d172d61cca4ca87f2b183dd6a666c49725996",
+ "declarations": {
+  "records": 15,
+  "totals": {
+   "VERIFIED": 28
+  }
+ },
+ "declarations_in_closure": {
+  "S01.target": {}
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": null,
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "--compare",
+   "<challenge>",
+   "--theorems",
+   "S01.target",
+   "--axioms",
+   "propext,Classical.choice,Quot.sound",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "27194b009c83535157a7b2203cdcfac2c33f9becef80cdeb119bdcf0e735ae4e",
+ "request_sha256": "13969e151e76d34cb020838213a3776b8f4ae7ac40ac8881483ca9052c07c29d",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 3 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at 3da2217d5472811c…",
+   "executable_sha256": "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f",
+   "provenance_sha256": "e3217d950955239ebe4e3021ec8e25cce1ec8462b61734c55fb808b21138ccb8",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "15 verified · 0 unsupported · 0 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export and challenge match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "15 records, 28 declarations; format 3.1.0, Lean 4.36.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 3,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 27280,
+  "timed_out": false,
+  "wall_s": 0.024
+ },
+ "targets": {
+  "S01.target": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "axioms none within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 28,
+    "detail": "all 15 records of the closure verified",
+    "records": 15,
+    "status": "SATISFIED"
+   },
+   "statement_correspondence": {
+    "backend_established": false,
+    "backend_statement": "differs",
+    "challenge_records_differing": [
+     "Add",
+     "Add.add",
+     "Add.mk",
+     "Add.rec",
+     "And",
+     "And.casesOn",
+     "And.intro",
+     "And.left",
+     "And.rec",
+     "And.right",
+     "Array",
+     "Array.empty",
+     "Array.emptyWithCapacity",
+     "Array.mk",
+     "Array.push",
+     "Array.rec",
+     "Array.toList",
+     "BitVec",
+     "BitVec.ofFin",
+     "BitVec.ofNat"
+    ],
+    "challenge_statement_closure_sha256": "ebe8a9896184f8a3b2bec5c25ee3c693087c664b39149b078ec7d295a0044d5d",
+    "detail": "statement differs from the challenge (RLT and backend agree)",
+    "rlt_statement_closure_sha256": "eeae8567b58440b00daf70a2f4f2f3635d1d3c87e587098b0df3c54b996ca06c",
+    "rlt_statement_identical": false,
+    "status": "FAILED"
+   },
+   "target_present": {
+    "detail": "thm at record 'S01.target'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "verified by the backend",
+    "status": "SATISFIED"
+   }
+  }
+ }
+}

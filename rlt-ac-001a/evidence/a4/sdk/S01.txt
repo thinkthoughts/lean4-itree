@@ -1,0 +1,12 @@
+OxiLean backend: NOT_ESTABLISHED
+  ✓ backend_identity: oxilean-verify 0.1.7 at 3da2217d5472811c…
+  ✓ export_identity: export and challenge match their registered SHA-256
+  ✓ export_readable: 15 records, 28 declarations; format 3.1.0, Lean 4.36.0-rc1
+  ✓ backend_execution: exit 3 within 600 s
+  ✓ backend_report: 15 verified · 0 unsupported · 0 rejected; one verdict per record, in order
+  ✓ S01.target:target_present: thm at record 'S01.target'
+  ✓ S01.target:target_verified: verified by the backend
+  ✓ S01.target:dependency_closure: all 15 records of the closure verified
+  ✓ S01.target:axiom_policy: axioms none within the permitted set
+  ✗ S01.target:statement_correspondence: statement differs from the challenge (RLT and backend agree)
+  report sha256 27194b009c83535157a7b2203cdcfac2c33f9becef80cdeb119bdcf0e735ae4e

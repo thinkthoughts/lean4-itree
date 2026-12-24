@@ -1,0 +1,24 @@
+leanchecker module mode, exit codes
+itree  [ITree.Basic] exit 0
+itree  [ITree.EffectAlgebra] exit 0
+itree  [ITree.Monad] exit 0
+itree  [ITree.Utils] exit 0
+itree  [Paco.PacoDefs] exit 0
+itree  [Paco.Paco] exit 0
+itree  [ITree] exit 139
+itree  [Paco] exit 139
+itree  [ITree.Basic ITree.Monad] exit 0
+control project without Mathlib [Ctl.Mini] exit 0
+control project without Mathlib [Ctl.Raw] exit 0
+control project without Mathlib [Ctl.Mini Ctl.Raw] exit 0
+control project without Mathlib [Ctl.Mini Ctl.N01V] exit 0
+toolchain only [Init.Prelude] exit 0
+toolchain only [Init.Core] exit 0
+toolchain only [Init.Prelude Init.Core] exit 0
+crash 0/10  [ITree.Monad]
+crash 10/10  [ITree.Basic ITree.Monad]
+crash 10/10  [ITree]
+crash 10/10  [Paco]
+crash 0/10  [Mathlib.Data.QPF.Univariate.Basic]
+crash 10/10  [Mathlib.Data.QPF.Univariate.Basic Mathlib.Data.Vector3]
+crash 10/10  [Mathlib.Data.Vector3 Mathlib.Data.PFunctor.Univariate.M Mathlib.Data.PFunctor.Univariate.Basic]

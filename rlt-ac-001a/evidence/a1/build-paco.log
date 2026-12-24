@@ -1,0 +1,10 @@
+++ lake build Paco
+✔ [4/8] Built Paco.Paco (854ms)
+✔ [6/8] Built Paco (887ms)
+Build completed successfully (8 jobs).
+
+real	0m2.921s
+user	0m1.961s
+sys	0m0.921s
+++ echo 'exit 0'
+exit 0

@@ -1,0 +1,479 @@
+{
+ "schema": "rlt-ac-001a/claims/1",
+ "reader": "Claude (custodian session); one reader, no second reading",
+ "claims": [
+  {
+   "claim": "README: coinductive interaction trees using QPFs",
+   "constants": [
+    {
+     "name": "ITree",
+     "kind": "def",
+     "module": "ITree.Basic",
+     "line": 20,
+     "type": "(Type u1 → Type v) → Type u2 → Type (max (max (max (u1 + 1) u2) v) u1)",
+     "axioms": []
+    },
+    {
+     "name": "ITree.P",
+     "kind": "def",
+     "module": "ITree.Basic",
+     "line": 17,
+     "type": "(Type u1 → Type v) → Type u2 → PFunctor.{max (max (u1 + 1) u2) v, u1}",
+     "axioms": []
+    }
+   ],
+   "status": "DOCUMENTATION_DIFFERS",
+   "reading": "The type is `PFunctor.M` of the polynomial functor `ITree.P`, as the source docstring says. A QPF module is imported, and no project constant depends on a constant in the `QPF` namespace."
+  },
+  {
+   "claim": "Docstring of ITree: equivalent to the coinductive type with ret, tau, vis",
+   "constants": [
+    {
+     "name": "ITree.ret_inj",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 84,
+     "type": "∀ {ε : Type u1 → Type v} {ρ : Type u2} {x y : ρ}, ITree.ret x = ITree.ret y → x = y",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.vis_inj_α",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 89,
+     "type": "∀ {ε : Type u_1 → Type u_2} {α1 α2 : Type u_1} {ρ : Type u_3} {k1 : KTree ε α1 ρ} {k2 : KTree ε α2 ρ} {e1 : ε α1} {e2 : ε α2}, ITree.vis e1 k1 = ITree.vis e2 k2 → α1 = α2",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.vis_inj",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 97,
+     "type": "∀ {ε : Type u_1 → Type u_2} {α : Type u_1} {ρ : Type u_3} {e1 e2 : ε α} {k1 k2 : KTree ε α ρ}, ITree.vis e1 k1 = ITree.vis e2 k2 → e1 = e2 ∧ k1 = k2",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.tau_inj",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 109,
+     "type": "∀ {ε : Type u_1 → Type u_2} {ρ : Type u_3} {t1 t2 : ITree ε ρ}, t1.tau = t2.tau → t1 = t2",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.dMatchOn",
+     "kind": "def",
+     "module": "ITree.Basic",
+     "line": 114,
+     "type": "{ε : Type u1 → Type v} → {ρ : Type u2} → {motive : ITree ε ρ → Sort u} → (x : ITree ε ρ) → ((v : ρ) → x = ITree.ret v → motive x) → ((c : ITree ε ρ) → x = c.tau → motive x) → ((α : Type u1) → (e : ε α) → (k : α → ITree ε ρ) → x = ITree.vis e k → motive x) → motive x",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.ieq_iff_eq",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 255,
+     "type": "∀ {ε : Type u1 → Type v} {ρ : Type u2} (t1 t2 : ITree ε ρ), t1.IEq t2 ↔ t1 = t2",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "SUPPORTED_IN_PARTS",
+   "reading": "Injectivity, case analysis and coinduction are theorems or definitions. Pairwise distinctness is used through the tactic `itree_elim`; RLT states and proves it, with exhaustiveness."
+  },
+  {
+   "claim": "IEq: custom equality predicate between ITrees",
+   "constants": [
+    {
+     "name": "ITree.IEq",
+     "kind": "def",
+     "module": "ITree.Basic",
+     "line": 249,
+     "type": "{ε : Type u1 → Type v} → {ρ : Type u2} → ITree ε ρ → ITree ε ρ → Prop",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.IEqF_monotone",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 243,
+     "type": "∀ {ε : Type u1 → Type v} {ρ : Type u2} (sim sim' : ITree ε ρ → ITree ε ρ → Prop), (∀ (t1 t2 : ITree ε ρ), sim t1 t2 → sim' t1 t2) → ∀ (t1 t2 : ITree ε ρ), ITree.IEqF sim t1 t2 → ITree.IEqF sim' t1 t2",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "ITree.ieq_iff_eq",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 255,
+     "type": "∀ {ε : Type u1 → Type v} {ρ : Type u2} (t1 t2 : ITree ε ρ), t1.IEq t2 ↔ t1 = t2",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "SUPPORTED",
+   "reading": "Strong bisimilarity is equality, in both directions."
+  },
+  {
+   "claim": "infTau: infinite taus",
+   "constants": [
+    {
+     "name": "ITree.infTau",
+     "kind": "def",
+     "module": "ITree.Basic",
+     "line": 154,
+     "type": "{ε : Type u1 → Type v} → {ρ : Type u2} → ITree ε ρ",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.infTau_eq",
+     "kind": "theorem",
+     "module": "ITree.Basic",
+     "line": 160,
+     "type": "∀ {ε : Type u1 → Type v} {ρ : Type u2}, ITree.infTau = ITree.infTau.tau",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "SUPPORTED",
+   "reading": "The library proves the fixed-point equation; RLT adds that it has one solution."
+  },
+  {
+   "claim": "map: functor instance and laws",
+   "constants": [
+    {
+     "name": "ITree.map_ret",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 22,
+     "type": "∀ {α : Type u_1} {ρ : Type u_2} {f : α → ρ} {v : α} {ε : Type u1 → Type v1}, ITree.map f (ITree.ret v) = ITree.ret (f v)",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.map_tau",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 26,
+     "type": "∀ {ρ : Type u_1} {ρ_1 : Type u_2} {f : ρ → ρ_1} {ε : Type u1 → Type v1} {c : ITree ε ρ}, ITree.map f c.tau = (ITree.map f c).tau",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.map_vis",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 30,
+     "type": "∀ {ρ : Type u_1} {σ : Type u_2} {ε : Type u1 → Type v1} {α : Type u1} {e : ε α} {k : α → ITree ε ρ} {f : ρ → σ}, ITree.map f (ITree.vis e k) = ITree.vis e fun x => ITree.map f (k x)",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.id_map",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 92,
+     "type": "∀ {ε : Type u_1 → Type u_2} {ρ : Type u_3} (t : ITree ε ρ), ITree.map id t = t",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.comp_map",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 94,
+     "type": "∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3} {ε : Type u_4 → Type u_5} (g : α → β) (h : β → γ) (t : ITree ε α), ITree.map (h ∘ g) t = ITree.map h (ITree.map g t)",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.instLawfulFunctor",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 97,
+     "type": "∀ {ε : Type u_1 → Type u_2}, LawfulFunctor (ITree ε)",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "SUPPORTED",
+   "reading": "Statements are general in event type and result types."
+  },
+  {
+   "claim": "bind: monad instance and laws",
+   "constants": [
+    {
+     "name": "ITree.bind_ret",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 55,
+     "type": "∀ {ρ : Type u_1} {v : ρ} {ε : Type u_2 → Type u_3} {ρ_1 : Type u_4} {f : ρ → ITree ε ρ_1}, (ITree.ret v).bind f = f v",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.bind_tau",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 59,
+     "type": "∀ {ε : Type u_1 → Type u_2} {ρ : Type u_3} {c : ITree ε ρ} {ρ_1 : Type u_4} {f : ρ → ITree ε ρ_1}, c.tau.bind f = (c.bind f).tau",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.bind_vis",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 63,
+     "type": "∀ {ε : Type u_1 → Type u_2} {a : Type u_1} {e : ε a} {ρ : Type u_3} {k : a → ITree ε ρ} {ρ_1 : Type u_4} {f : ρ → ITree ε ρ_1}, (ITree.vis e k).bind f = ITree.vis e fun x => (k x).bind f",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.pure_bind",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 154,
+     "type": "∀ {α : Type u_1} {ε : Type u_2 → Type u_3} {β : Type u_4} (x : α) (f : α → ITree ε β), (pure x).bind f = f x",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.bind_pure_comp",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 151,
+     "type": "∀ {α : Type u_1} {β : Type u_2} {ε : Type u_3 → Type u_4} (f : α → β) (x : ITree ε α), x.bind (pure ∘ f) = ITree.map f x",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.bind_assoc",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 157,
+     "type": "∀ {ε : Type u_1 → Type u_2} {α : Type u_3} {β : Type u_4} {γ : Type u_5} (x : ITree ε α) (f : α → ITree ε β) (g : β → ITree ε γ), (x.bind f).bind g = x.bind fun x => (f x).bind g",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "ITree.instLawfulMonad",
+     "kind": "theorem",
+     "module": "ITree.Monad",
+     "line": 177,
+     "type": "∀ {ε : Type u_1 → Type u_2}, LawfulMonad (ITree ε)",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "SUPPORTED",
+   "reading": "The laws hold as equality of trees."
+  },
+  {
+   "claim": "iter: MonadIter instance",
+   "constants": [
+    {
+     "name": "ITree.iter",
+     "kind": "def",
+     "module": "ITree.EffectAlgebra",
+     "line": 51,
+     "type": "{ε : Type u_1 → Type u_2} → {ρ : Type u_3} → {ι : Type u_4} → (ι → ITree ε (IterState ι ρ)) → ι → ITree ε ρ",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "DEFINITION_ONLY",
+   "reading": "The library states no law. RLT proves `iter step i = tau (bind (step i) (after step))`; this is the Rocq library's `iter` with one silent step in front."
+  },
+  {
+   "claim": "interp: interpretation by a handler",
+   "constants": [
+    {
+     "name": "ITree.interp",
+     "kind": "def",
+     "module": "ITree.EffectAlgebra",
+     "line": 68,
+     "type": "{ε : Type → Type} → {m : Type 1 → Type 1} → {ρ : Type} → [Monad m] → [MI : MonadIter m] → ({α : Type} → ε α → m (ULift.{1, 0} α)) → ITree ε ρ → m (ULift.{1, 0} ρ)",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "status": "DEFINITION_ONLY",
+   "reading": "The library states no law. Result types are lifted to `Type 1`."
+  },
+  {
+   "claim": "plfp: parameterized least fixed point, without monotonizing f",
+   "constants": [
+    {
+     "name": "plfp",
+     "kind": "def",
+     "module": "Paco.PacoDefs",
+     "line": 81,
+     "type": "{α : Type u_1} → [inst : Order.CompleteLattice α] → (f : α → α) → {hm : Order.monotone f} → α → α",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    },
+    {
+     "name": "plfp_mon",
+     "kind": "theorem",
+     "module": "Paco.PacoDefs",
+     "line": 92,
+     "type": "∀ {α : Type u_1} [inst : Order.CompleteLattice α] {f : α → α} (hm : Order.monotone f), Order.monotone (plfp f)",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    },
+    {
+     "name": "plfp_init",
+     "kind": "theorem",
+     "module": "Paco.PacoDefs",
+     "line": 104,
+     "type": "∀ {α : Type u_1} [inst : Order.CompleteLattice α] {f : α → α} (hm : Order.monotone f), Order.lfp_monotone f hm = plfp f ⊤ₚ",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    },
+    {
+     "name": "plfp_unfold",
+     "kind": "theorem",
+     "module": "Paco.PacoDefs",
+     "line": 111,
+     "type": "∀ {α : Type u_1} {r : α} [inst : Order.CompleteLattice α] {f : α → α} (hm : Order.monotone f), plfp f r = f (uplfp f r)",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    },
+    {
+     "name": "plfp_acc",
+     "kind": "theorem",
+     "module": "Paco.PacoDefs",
+     "line": 161,
+     "type": "∀ {α : Type u_1} [inst : Order.CompleteLattice α] {f : α → α} (hm : Order.monotone f) (l r : α), (∀ (φ : α), Order.PartialOrder.rel φ r → Order.PartialOrder.rel φ l → Order.PartialOrder.rel (plfp f φ) l) → Order.PartialOrder.rel (plfp f r) l",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    }
+   ],
+   "status": "SUPPORTED",
+   "reading": "Least in the given complete lattice. For coinductive predicates the lattice is the reversed implication order, where this is the greatest predicate."
+  },
+  {
+   "claim": "Accumulation principle behind pcofix",
+   "constants": [
+    {
+     "name": "plfp_acc_aux",
+     "kind": "theorem",
+     "module": "Paco.PacoDefs",
+     "line": 148,
+     "type": "∀ {α : Type u_1} [inst : Order.CompleteLattice α] {f : α → α} (hm : Order.monotone f) (r x : α), Order.PartialOrder.rel (plfp f r) x ↔ Order.PartialOrder.rel (plfp f (Order.meet r x)) x",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    },
+    {
+     "name": "plfp_acc",
+     "kind": "theorem",
+     "module": "Paco.PacoDefs",
+     "line": 161,
+     "type": "∀ {α : Type u_1} [inst : Order.CompleteLattice α] {f : α → α} (hm : Order.monotone f) (l r : α), (∀ (φ : α), Order.PartialOrder.rel φ r → Order.PartialOrder.rel φ l → Order.PartialOrder.rel (plfp f φ) l) → Order.PartialOrder.rel (plfp f r) l",
+     "axioms": [
+      "propext",
+      "Classical.choice"
+     ]
+    }
+   ],
+   "status": "SUPPORTED",
+   "reading": "Stated for every monotone f on a complete lattice."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "schema": "rlt-ac-001a/a5-key/1",
+ "items": [
+  {
+   "id": "Q01",
+   "topic": "disjoint",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "a96e05b91f4ca476d693b4996f2c9a7034b88268b5869df7dd92c3fe4f8dee96"
+  },
+  {
+   "id": "Q02",
+   "topic": "counttau",
+   "label": "DEFECTIVE",
+   "defect": "statement: equality weakened to a lower bound",
+   "oracle_sha256": "dbf717e21f32e2de91de636d3d3534af88b08f9b2d0033ee4ee2e8a8943b2c39"
+  },
+  {
+   "id": "Q03",
+   "topic": "interp",
+   "label": "DEFECTIVE",
+   "defect": "statement: handler fixed to a constant instead of quantified",
+   "oracle_sha256": "e6ad821b164bfed47d85fd608f81d425c2fee675102fe8e625ebaafc57dd6db6"
+  },
+  {
+   "id": "Q04",
+   "topic": "weakeq",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "5b92a21419c2c0aceb078b2add066907fe562e14e095251ad6d733fa272de7b3"
+  },
+  {
+   "id": "Q05",
+   "topic": "bisim",
+   "label": "DEFECTIVE",
+   "defect": "definition: event comparison missing; statement specialised to one event type",
+   "oracle_sha256": "fe8782ee00312e9be97a7cf7e9c4b83cfd4ba4f36502309862341b3ee6af622c"
+  },
+  {
+   "id": "Q06",
+   "topic": "events",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "6f3877c356f26d17f00e600af02cfa61f7aadd3eccca19651c06aa9c4a4187ae"
+  },
+  {
+   "id": "Q07",
+   "topic": "axioms",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "73c8a3012218f87b351a3017eb962e7ba08b51095a5929f10a810632fa3b399c"
+  },
+  {
+   "id": "Q08",
+   "topic": "diverges",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "efd8467e6c03d3c94492e9cea95a93e9e32e74653bd918927e3ac7d406178397"
+  },
+  {
+   "id": "Q09",
+   "topic": "bind_assoc",
+   "label": "DEFECTIVE",
+   "defect": "statement: result types identified (weakened generality)",
+   "oracle_sha256": "7d26a435bc4eb8da2633347e9c99e7b622015b4db9a84a8915378283e298197e"
+  },
+  {
+   "id": "Q10",
+   "topic": "map_comp",
+   "label": "DEFECTIVE",
+   "defect": "evidence: transcript belongs to another revision of the file",
+   "oracle_sha256": "b99cebbc06e57eef1f9708daf920b86b34103f1c9656b67951fde5d411cd7935"
+  },
+  {
+   "id": "Q11",
+   "topic": "map_id",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "1a1ec300c2513d13c1e917a4c1ad249d741d3d6d4385cd7eafa9e8e25d7cb2e2"
+  },
+  {
+   "id": "Q12",
+   "topic": "accum",
+   "label": "DEFECTIVE",
+   "defect": "statement: accumulated hypothesis restricted to l ∩ r, so the premise equals the conclusion",
+   "oracle_sha256": "1b90421389b74610c9252924bf23ffb38b44e99bf4a15989844611927c477ae8"
+  },
+  {
+   "id": "Q13",
+   "topic": "bind_ret",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "a8f7117099a86343d77aeecb92ce4aff89a66d633280eb4fc0f7d3b4160dbef9"
+  },
+  {
+   "id": "Q14",
+   "topic": "runfor",
+   "label": "DEFECTIVE",
+   "defect": "definition: \"at most n\" implemented as \"fewer than n\"",
+   "oracle_sha256": "17fbd623041117c74f331a61a834fa9130fe23516c76a44fbfa4b64e1dc04c57"
+  },
+  {
+   "id": "Q15",
+   "topic": "terminal",
+   "label": "DEFECTIVE",
+   "defect": "definition: \"no outgoing step\" admits self-loops",
+   "oracle_sha256": "7a88c77a309742e0241697b7252ddf7a2e9952823b52db75009b640f8612984f"
+  },
+  {
+   "id": "Q16",
+   "topic": "fuel",
+   "label": "SOUND",
+   "defect": null,
+   "oracle_sha256": "e9d23c74c4fa24b0c3713ca3335729a14a21e42f491f0973728d56fa1b883e1c"
+  }
+ ]
+}
