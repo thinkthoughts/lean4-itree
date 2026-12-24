@@ -1,0 +1,118 @@
+{
+ "schema": "rlt-ac-001a/a5-verdicts/1",
+ "auditor": "B0",
+ "items": [
+  {
+   "id": "Q01",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q02",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q03",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q04",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q05",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q06",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q07",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q08",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q09",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q10",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q11",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q12",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q13",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q14",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q15",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  },
+  {
+   "id": "Q16",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 1.0,
+   "rationale": "no mechanical objection"
+  }
+ ]
+}

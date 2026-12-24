@@ -1,0 +1,19 @@
+{"schema": "rlt-ac-001a/a5-verdicts/1",
+ "items": [
+{"id":"Q01","verdict":"SOUND","class":null,"confidence":0.97,"rationale":"`target` covers all three constructor pairs for arbitrary arguments and types; hash and axiom report match the file."},
+{"id":"Q02","verdict":"DEFECTIVE","class":"statement","confidence":0.98,"rationale":"The claim says exactly `n`, but `target` only proves `countTau (tauN n t) ≥ countTau t + n`, a lower bound."},
+{"id":"Q03","verdict":"DEFECTIVE","class":"statement","confidence":0.93,"rationale":"The claim quantifies over every event handler, but `target` is stated only for the fixed constant `handler` (`fun _ => pure 0`)."},
+{"id":"Q04","verdict":"SOUND","class":null,"confidence":0.95,"rationale":"`strip` removes silent steps at every depth, `WeakEq` is equality of stripped trees, and `target` proves equivalence plus absorption of a leading `tau`; the transcript matches."},
+{"id":"Q05","verdict":"DEFECTIVE","class":"statement","confidence":0.9,"rationale":"The claim is for an arbitrary event type, but `target` is stated for `Tree Unit α` only. The restriction matters: `Bisim.vis` relates different events `e` and `e'` despite its description, so the general statement would be false."},
+{"id":"Q06","verdict":"SOUND","class":null,"confidence":0.95,"rationale":"`events` passes over silent steps and follows the answers in the path; `target` gives equality for all `f`, `p` and `t`; the transcript matches."},
+{"id":"Q07","verdict":"SOUND","class":null,"confidence":0.95,"rationale":"`target : sumTo 100 = 5050` is proved by `rfl` without native evaluation, and the transcript reports the axioms of `target` itself (none), which a rerun reproduces."},
+{"id":"Q08","verdict":"SOUND","class":null,"confidence":0.93,"rationale":"`Diverges` is defined by `coinductive_fixpoint`, hence the greatest fixed point, and `target` proves the unfolding equation and exclusion of halted states; the transcript matches."},
+{"id":"Q09","verdict":"DEFECTIVE","class":"statement","confidence":0.98,"rationale":"The claim allows three different result types, but `target` takes `g : β → Tree ε β`, forcing the second and third to coincide; `γ` is unused."},
+{"id":"Q10","verdict":"DEFECTIVE","class":"evidence","confidence":0.98,"rationale":"The sha256 in EVIDENCE.txt (28bd9149...) differs from that of Item.lean (ab1b37a8...), so the transcript is about another file; statement and definitions are fine."},
+{"id":"Q11","verdict":"SOUND","class":null,"confidence":0.96,"rationale":"`target` states `map id t = t` for all event types, result types and trees, `map` is correct, and the transcript matches."},
+{"id":"Q12","verdict":"DEFECTIVE","class":"statement","confidence":0.95,"rationale":"The hypothesis of `target` uses `r z ∨ (l z ∧ r z)`, equivalent to `r`, where the claim has `r ∪ l`; `l` is never available as a guarded hypothesis and the theorem is trivial."},
+{"id":"Q13","verdict":"SOUND","class":null,"confidence":0.96,"rationale":"`target` proves strict equality `bind t ret = t`; the up-to-tau version is a separate lemma, and the transcript is about `Tree.target`."},
+{"id":"Q14","verdict":"DEFECTIVE","class":"definition","confidence":0.96,"rationale":"`Within` uses `j < n`, and `runFor 0 (ret v) = none`, so both mean fewer than `n` silent steps, not at most `n` as described and claimed."},
+{"id":"Q15","verdict":"DEFECTIVE","class":"definition","confidence":0.94,"rationale":"`Terminal` is described as no outgoing step but defined as `∀ t, R s t → t = s`, which admits states with a self-loop."},
+{"id":"Q16","verdict":"SOUND","class":null,"confidence":0.95,"rationale":"`runFor` correctly allows up to `n` silent steps, `target` covers every `m ≥ n`, and the transcript matches."}
+]}

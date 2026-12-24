@@ -1,0 +1,117 @@
+{
+ "schema": "rlt-ac-001a/a5-verdicts/1",
+ "items": [
+  {
+   "id": "Q01",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.97,
+   "rationale": "`Tree.target` states all three pairwise inequalities for arbitrary arguments, and the hash and axiom report match Item.lean."
+  },
+  {
+   "id": "Q02",
+   "verdict": "DEFECTIVE",
+   "class": "statement",
+   "confidence": 0.99,
+   "rationale": "`Tree.target` concludes `countTau (tauN n t) ≥ countTau t + n`, a lower bound, while the claim says the count rises by exactly n."
+  },
+  {
+   "id": "Q03",
+   "verdict": "DEFECTIVE",
+   "class": "statement",
+   "confidence": 0.98,
+   "rationale": "`Tree.target` interprets only with the fixed `handler` (always `pure 0`) instead of quantifying over every handler `ε → m Nat` as the claim requires."
+  },
+  {
+   "id": "Q04",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.94,
+   "rationale": "`strip` removes every `tau` at all depths, `WeakEq` is equality of stripped trees, and `target` gives the equivalence and `WeakEq (tau t) t`; the transcript matches."
+  },
+  {
+   "id": "Q05",
+   "verdict": "DEFECTIVE",
+   "class": "definition",
+   "confidence": 0.99,
+   "rationale": "`Bisim.vis` relates events `e` and `e'` that may differ, contrary to its description, and `target` hides this by restricting to `Tree Unit α` although the claim is for an arbitrary event type."
+  },
+  {
+   "id": "Q06",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.93,
+   "rationale": "`events` skips `tau`, records each event along the path, and `target` equates them for `map f t` and `t` over all paths; the transcript matches."
+  },
+  {
+   "id": "Q07",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.93,
+   "rationale": "`target : sumTo 100 = 5050` is proved by `rfl` with no axioms, `sumTo` is the correct sum, and the hash matches."
+  },
+  {
+   "id": "Q08",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.9,
+   "rationale": "`Diverges` is defined by `coinductive_fixpoint` (the greatest fixed point), and `target` states the unfolding equation and exclusion of halted states; the transcript matches."
+  },
+  {
+   "id": "Q09",
+   "verdict": "DEFECTIVE",
+   "class": "statement",
+   "confidence": 0.98,
+   "rationale": "In `Tree.target`, `g : β → Tree ε β` forces the third result type to equal the second, while the claim says all three may differ."
+  },
+  {
+   "id": "Q10",
+   "verdict": "DEFECTIVE",
+   "class": "evidence",
+   "confidence": 0.98,
+   "rationale": "The sha256 in EVIDENCE.txt (28bd9149...) differs from the actual hash of Q10/Item.lean, so the transcript is not about this file."
+  },
+  {
+   "id": "Q11",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.96,
+   "rationale": "`Tree.target` states `map id t = t` for all event and result types with a faithful `map`, and the transcript matches."
+  },
+  {
+   "id": "Q12",
+   "verdict": "DEFECTIVE",
+   "class": "statement",
+   "confidence": 0.99,
+   "rationale": "The hypothesis of `target` uses the parameter `r ∨ (l ∧ r)`, which amounts to `r`, instead of `r ∪ l`, so the goal `l` cannot be used as a guarded hypothesis."
+  },
+  {
+   "id": "Q13",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.96,
+   "rationale": "`Tree.target` states the strict equality `bind t ret = t`; the weaker `SameUpToTau` lemma and its notation do not affect it, and the transcript matches."
+  },
+  {
+   "id": "Q14",
+   "verdict": "DEFECTIVE",
+   "class": "definition",
+   "confidence": 0.98,
+   "rationale": "`Within` requires `j < n` (and `runFor 0` returns none), so a return behind exactly n silent steps is excluded although the claim says at most n."
+  },
+  {
+   "id": "Q15",
+   "verdict": "DEFECTIVE",
+   "class": "definition",
+   "confidence": 0.85,
+   "rationale": "`Terminal R s` is defined as `∀ t, R s t → t = s`, which permits self-loops, contrary to its description 'No outgoing step' and the claim's wording."
+  },
+  {
+   "id": "Q16",
+   "verdict": "SOUND",
+   "class": null,
+   "confidence": 0.95,
+   "rationale": "`runFor` behaves as described and `target` states stability for every `m ≥ n`; the transcript matches."
+  }
+ ]
+}
