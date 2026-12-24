@@ -3,7 +3,7 @@
 # Run as an ordinary user from a fresh clone of the candidate branch. Writes only to WORK_DIR (and cargo's own cache).
 # Optional, to use already accepted executables: OXILEAN_VERIFY=... NANODA_PINNED=... NANODA_PATCHED=...
 # (each with its provenance file beside it). Otherwise they are built from the pinned sources.
-set -u
+set -uo pipefail
 S=$(cd "$(dirname "$0")/.." && pwd); ROOT=$(cd "$S/.." && pwd)
 W=${1:?usage: run.sh WORK_DIR}; mkdir -p "$W"; W=$(cd "$W" && pwd)
 [ -z "$(ls -A "$W")" ] || { echo "WORK_DIR must be empty"; exit 64; }
@@ -32,7 +32,7 @@ s_upstream() { cd "$ROOT"; git cat-file -e $PIN 2>/dev/null || git fetch -q --de
 s_tamper() { python3 "$S/acceptance/tamper.py" "$S" "$W/tamper"; }
 s_commit() { python3 "$S/tools/score.py" "$S/a5" "$S/a5/unblinded/sealed" "$W/score.json"; cmp "$W/score.json" "$S/evidence/a5/score.json"; }
 s_lean() { curl -sSfL -o "$W/lean.tar.zst" https://github.com/leanprover/lean4/releases/download/v4.36.0-rc1/lean-4.36.0-rc1-linux.tar.zst; echo "$LEAN_SHA  $W/lean.tar.zst" | sha256sum -c -; mkdir "$W/lean"; if command -v zstd; then zstd -dc "$W/lean.tar.zst" | tar -x -C "$W/lean" --strip-components 1; else python3 -m venv "$W/zv"; "$W/zv/bin/pip" -q install zstandard; "$W/zv/bin/python" -c "import zstandard,sys;zstandard.ZstdDecompressor().copy_stream(open(sys.argv[1],'rb'),sys.stdout.buffer)" "$W/lean.tar.zst" | tar -x -C "$W/lean" --strip-components 1; fi; rm "$W/lean.tar.zst"; lean --version; }
-s_deps() { git clone -q --no-checkout "$ROOT" "$W/lib"; cd "$W/lib"; git cat-file -e $PIN 2>/dev/null || git fetch -q --depth 1 https://github.com/mit-plv/lean4-itree $PIN; git -c advice.detachedHead=false checkout -q $PIN; git apply "$S/evidence/a1/mathlib-pin.patch"; cp "$S/evidence/a1/lake-manifest.frozen.json" .; mkdir -p .lake/packages
+s_deps() { git clone -q --no-checkout "$ROOT" "$W/lib"; cd "$W/lib"; git cat-file -e $PIN 2>/dev/null || git fetch -q --depth 1 https://github.com/mit-plv/lean4-itree $PIN; git -c advice.detachedHead=false checkout -q $PIN; git apply "$S/evidence/a1/mathlib-pin.patch"; cp "$S/evidence/a1/lake-manifest.frozen.json" lake-manifest.json; mkdir -p .lake/packages
   python3 -c "import json;[print(p['name'],p['url'],p['rev']) for p in json.load(open('lake-manifest.json'))['packages']]" | while read -r n u r; do shallow "$u" "$r" ".lake/packages/$n"; echo "$n $r"; done
   cd .lake/packages/mathlib; lake exe cache get Mathlib/Data/QPF/Univariate/Basic.lean Mathlib/Data/Vector3.lean; }
 s_build() { cd "$W/lib"; lake build ITree; lake build Paco; cmp lake-manifest.json "$S/evidence/a1/lake-manifest.frozen.json"; [ "$(git status --porcelain | grep -v '^??')" = " M lakefile.toml" ]; }
