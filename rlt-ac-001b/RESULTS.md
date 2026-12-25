@@ -10,7 +10,7 @@
 | B2 | mutants caught by their named control | **18 of 18** |
 | B3 | complete disposable round, reconciled twice | identical bytes, also through the command line |
 | B4 | Q15 | refused as defective, `ENTAILMENT_CONTRADICTS_LABEL`; admitted as borderline |
-| B5 | Lean checks proofs and refutations; witnesses run | 13 proofs or refutations and 2 witnesses confirmed |
+| B5 | Lean checks proofs and refutations; witnesses run | 15 files with proofs or refutations, and 2 witnesses, confirmed |
 | B6 | 001A tree and upstream sources | unchanged |
 | B7 | independent reproduction | **outstanding** |
 | B8 | scored round without approval | refused, `REGISTRATION_NOT_APPROVED` |
