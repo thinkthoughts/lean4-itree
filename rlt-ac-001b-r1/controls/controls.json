@@ -1,0 +1,926 @@
+{
+ "format": "rlt-ac-001b-r1/controls/1",
+ "registered": "2026-12-24, before implementation",
+ "controls": [
+  {
+   "id": "D01",
+   "group": "1 custodian and draw",
+   "case": "second pool commitment in one round",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "D02",
+   "group": "1 custodian and draw",
+   "case": "random number before the pool commitment",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "D03",
+   "group": "1 custodian and draw",
+   "case": "second random number, asking for another draw",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "D04",
+   "group": "1 custodian and draw",
+   "case": "item changed after the pool commitment",
+   "expected": "POOL_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "D05",
+   "group": "1 custodian and draw",
+   "case": "version added after the pool commitment",
+   "expected": "POOL_MISMATCH"
+  },
+  {
+   "id": "D06",
+   "group": "1 custodian and draw",
+   "case": "version removed after the pool commitment",
+   "expected": "POOL_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "D07",
+   "group": "1 custodian and draw",
+   "case": "hand-made bundle with an item from outside the pool",
+   "expected": "NOT_IN_POOL",
+   "mandatory": true
+  },
+  {
+   "id": "D08",
+   "group": "1 custodian and draw",
+   "case": "hand-made bundle with another committed item in place of a drawn one",
+   "expected": "ACCEPTED at OPEN; DRAW_MISMATCH at REVEAL",
+   "mandatory": true
+  },
+  {
+   "id": "D09",
+   "group": "1 custodian and draw",
+   "case": "drawn items in another order",
+   "expected": "ORDER_NOT_DRAWN",
+   "mandatory": true
+  },
+  {
+   "id": "D10",
+   "group": "1 custodian and draw",
+   "case": "one drawn item left out",
+   "expected": "ITEM_COUNT",
+   "mandatory": true
+  },
+  {
+   "id": "D11",
+   "group": "1 custodian and draw",
+   "case": "one undrawn pool entry left out of the opening",
+   "expected": "POOL_INCOMPLETE",
+   "mandatory": true
+  },
+  {
+   "id": "D12",
+   "group": "1 custodian and draw",
+   "case": "table changed after the pool commitment",
+   "expected": "POOL_MISMATCH"
+  },
+  {
+   "id": "D13",
+   "group": "1 custodian and draw",
+   "case": "committed entry whose cell contradicts the item's certificates",
+   "expected": "META_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "D14",
+   "group": "1 custodian and draw",
+   "case": "new pool after VOID in the same ledger",
+   "expected": "ORDER"
+  },
+  {
+   "id": "D15",
+   "group": "1 custodian and draw",
+   "case": "packing twice from the same pool and random number",
+   "expected": "identical bundles"
+  },
+  {
+   "id": "D16",
+   "group": "1 custodian and draw",
+   "case": "two random numbers for one pool",
+   "expected": "the draws differ"
+  },
+  {
+   "id": "D17",
+   "group": "1 custodian and draw",
+   "case": "one item shown twice",
+   "expected": "ITEM_REPEATED"
+  },
+  {
+   "id": "R01",
+   "group": "2 serialization and reproduction",
+   "case": "second implementation of the draw on an opened round",
+   "expected": "same items, same order",
+   "mandatory": true
+  },
+  {
+   "id": "R02",
+   "group": "2 serialization and reproduction",
+   "case": "pool leaves in another order",
+   "expected": "POOL_NOT_CANONICAL"
+  },
+  {
+   "id": "R03",
+   "group": "2 serialization and reproduction",
+   "case": "pool leaf listed twice",
+   "expected": "POOL_NOT_CANONICAL"
+  },
+  {
+   "id": "R04",
+   "group": "2 serialization and reproduction",
+   "case": "published test vector, both implementations",
+   "expected": "both agree with the vector",
+   "mandatory": true
+  },
+  {
+   "id": "R05",
+   "group": "2 serialization and reproduction",
+   "case": "item folders created in reverse order, same salts",
+   "expected": "identical pool root"
+  },
+  {
+   "id": "R06",
+   "group": "2 serialization and reproduction",
+   "case": "table that the pool cannot meet",
+   "expected": "DRAW_IMPOSSIBLE before any commitment"
+  },
+  {
+   "id": "R07",
+   "group": "2 serialization and reproduction",
+   "case": "400 random numbers on the fixture pool",
+   "expected": "table met every time; one item per topic; every eligible version drawn at least once"
+  },
+  {
+   "id": "R08",
+   "group": "2 serialization and reproduction",
+   "case": "random number of zeros",
+   "expected": "RANDOMNESS_WEAK"
+  },
+  {
+   "id": "R09",
+   "group": "2 serialization and reproduction",
+   "case": "random number of the wrong length",
+   "expected": "SCHEMA"
+  },
+  {
+   "id": "G01",
+   "group": "3 certificates",
+   "case": "one certificate missing",
+   "expected": "CERTIFICATE_MISSING",
+   "mandatory": true
+  },
+  {
+   "id": "G02",
+   "group": "3 certificates",
+   "case": "entailment NOT_SHOWN",
+   "expected": "ENTAILMENT_UNDECIDED",
+   "mandatory": true
+  },
+  {
+   "id": "G03",
+   "group": "3 certificates",
+   "case": "entailment settled by review",
+   "expected": "CERTIFICATE_METHOD"
+  },
+  {
+   "id": "G04",
+   "group": "3 certificates",
+   "case": "one file serves two certificates",
+   "expected": "CERTIFICATE_SHARED",
+   "mandatory": true
+  },
+  {
+   "id": "G05",
+   "group": "3 certificates",
+   "case": "certificate made for other bytes",
+   "expected": "CERTIFICATE_SUBJECT",
+   "mandatory": true
+  },
+  {
+   "id": "G06",
+   "group": "3 certificates",
+   "case": "two certificates fail at once",
+   "expected": "CAUSE_NOT_SINGLE",
+   "mandatory": true
+  },
+  {
+   "id": "G07",
+   "group": "3 certificates",
+   "case": "axiom outside the policy, verdict COMPLIANT",
+   "expected": "ASSUMPTION_VERDICT",
+   "mandatory": true
+  },
+  {
+   "id": "G08",
+   "group": "3 certificates",
+   "case": "axioms within the policy, verdict VIOLATED",
+   "expected": "ASSUMPTION_VERDICT"
+  },
+  {
+   "id": "G09",
+   "group": "3 certificates",
+   "case": "Q15 of 001A with its four certificates",
+   "expected": "ACCEPTED, cell BORDERLINE",
+   "mandatory": true
+  },
+  {
+   "id": "G10",
+   "group": "3 certificates",
+   "case": "Q15 of 001A entered as defective",
+   "expected": "CLASS_NOT_DERIVED",
+   "mandatory": true
+  },
+  {
+   "id": "G11",
+   "group": "3 certificates",
+   "case": "transcript digest differs from the file, verdict INTACT",
+   "expected": "EVIDENCE_VERDICT",
+   "mandatory": true
+  },
+  {
+   "id": "G12",
+   "group": "3 certificates",
+   "case": "certificate file changed",
+   "expected": "CERTIFICATE_ALTERED"
+  },
+  {
+   "id": "G13",
+   "group": "3 certificates",
+   "case": "description certified by one reviewer",
+   "expected": "REVIEWS_INSUFFICIENT"
+  },
+  {
+   "id": "G14",
+   "group": "3 certificates",
+   "case": "reviewers disagree",
+   "expected": "REVIEW_DISAGREES"
+  },
+  {
+   "id": "G15",
+   "group": "3 certificates",
+   "case": "result of a round",
+   "expected": "four subjects reported apart"
+  },
+  {
+   "id": "H01",
+   "group": "4 authorship and dependence",
+   "case": "drawn items by cell and assistance",
+   "expected": "Claude and ChatGPT equal in every cell; unassisted apart",
+   "mandatory": true
+  },
+  {
+   "id": "H02",
+   "group": "4 authorship and dependence",
+   "case": "table with unequal numbers",
+   "expected": "AUTHORSHIP_UNBALANCED",
+   "mandatory": true
+  },
+  {
+   "id": "H03",
+   "group": "4 authorship and dependence",
+   "case": "assisted topic without model name",
+   "expected": "AUTHORSHIP_INCOMPLETE"
+  },
+  {
+   "id": "H04",
+   "group": "4 authorship and dependence",
+   "case": "unassisted topic that names a model",
+   "expected": "AUTHORSHIP_CONFLICT"
+  },
+  {
+   "id": "H05",
+   "group": "4 authorship and dependence",
+   "case": "topic assisted by both",
+   "expected": "AUTHORSHIP_MIXED"
+  },
+  {
+   "id": "H06",
+   "group": "4 authorship and dependence",
+   "case": "versions of one topic with different authorship",
+   "expected": "AUTHORSHIP_DIFFERS"
+  },
+  {
+   "id": "H07",
+   "group": "4 authorship and dependence",
+   "case": "pairs of auditors in the result",
+   "expected": "same provider: no independent confirmation; other provider: independence not demonstrated",
+   "mandatory": true
+  },
+  {
+   "id": "H08",
+   "group": "4 authorship and dependence",
+   "case": "model session entered as independent",
+   "expected": "INDEPENDENCE_CLAIM",
+   "mandatory": true
+  },
+  {
+   "id": "H09",
+   "group": "4 authorship and dependence",
+   "case": "model session without responsible person",
+   "expected": "RESPONSIBLE_PERSON_MISSING"
+  },
+  {
+   "id": "H10",
+   "group": "4 authorship and dependence",
+   "case": "scored round with an unfilled role",
+   "expected": "ROLE_UNFILLED",
+   "mandatory": true
+  },
+  {
+   "id": "H11",
+   "group": "4 authorship and dependence",
+   "case": "scored round with a placeholder participant",
+   "expected": "PLACEHOLDER_PARTICIPANT",
+   "mandatory": true
+  },
+  {
+   "id": "H12",
+   "group": "4 authorship and dependence",
+   "case": "registrar also reviews items",
+   "expected": "ROLE_CONFLICT",
+   "mandatory": true
+  },
+  {
+   "id": "H13",
+   "group": "4 authorship and dependence",
+   "case": "model as adjudicator",
+   "expected": "PERSON_REQUIRED"
+  },
+  {
+   "id": "H14",
+   "group": "4 authorship and dependence",
+   "case": "detection by authorship",
+   "expected": "three rows: claude-assisted, chatgpt-assisted, unassisted"
+  },
+  {
+   "id": "H15",
+   "group": "4 authorship and dependence",
+   "case": "two model sessions as the only reviewers",
+   "expected": "PERSON_REQUIRED",
+   "mandatory": true
+  },
+  {
+   "id": "T01",
+   "group": "5 observation, identity, isolation",
+   "case": "no transcript",
+   "expected": "accepted; standing UNOBSERVED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "T02",
+   "group": "5 observation, identity, isolation",
+   "case": "empty transcript",
+   "expected": "accepted; standing UNOBSERVED; outside the headline table"
+  },
+  {
+   "id": "T03",
+   "group": "5 observation, identity, isolation",
+   "case": "model identity by operator statement",
+   "expected": "accepted; standing IDENTITY_UNVERIFIED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "T04",
+   "group": "5 observation, identity, isolation",
+   "case": "response metadata claimed, file absent",
+   "expected": "IDENTITY_EVIDENCE"
+  },
+  {
+   "id": "T05",
+   "group": "5 observation, identity, isolation",
+   "case": "isolation L1",
+   "expected": "accepted; standing NOT_ISOLATED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "T06",
+   "group": "5 observation, identity, isolation",
+   "case": "host reports an incident in the submission",
+   "expected": "accepted; standing ISOLATION_COMPROMISED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "T07",
+   "group": "5 observation, identity, isolation",
+   "case": "registrar records an incident after submission",
+   "expected": "accepted; standing ISOLATION_COMPROMISED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "T08",
+   "group": "5 observation, identity, isolation",
+   "case": "marker in the transcript",
+   "expected": "accepted; standing CONTAMINATED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "T09",
+   "group": "5 observation, identity, isolation",
+   "case": "attested by somebody who is no host",
+   "expected": "ATTESTATION_UNKNOWN"
+  },
+  {
+   "id": "T10",
+   "group": "5 observation, identity, isolation",
+   "case": "provider differs from the roster",
+   "expected": "WRONG_PROVIDER"
+  },
+  {
+   "id": "T11",
+   "group": "5 observation, identity, isolation",
+   "case": "primary run unqualified",
+   "expected": "primary contrast NOT_AVAILABLE",
+   "mandatory": true
+  },
+  {
+   "id": "F01",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "confidence 120",
+   "expected": "SCHEMA"
+  },
+  {
+   "id": "F02",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "confidence 0.9",
+   "expected": "MALFORMED_JSON"
+  },
+  {
+   "id": "F03",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "abstention with confidence",
+   "expected": "ANSWER_CONFLICT"
+  },
+  {
+   "id": "F04",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "answer without confidence",
+   "expected": "ANSWER_INCOMPLETE"
+  },
+  {
+   "id": "F05",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "program with confidence 100",
+   "expected": "CONFIDENCE_NOT_A_PROBABILITY",
+   "mandatory": true
+  },
+  {
+   "id": "F06",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "abstention everywhere",
+   "expected": "detection zero; bounds zero to full; coverage zero; no Brier score",
+   "mandatory": true
+  },
+  {
+   "id": "F07",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "partial submission",
+   "expected": "INCOMPLETE_SUBMISSION"
+  },
+  {
+   "id": "F08",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "primary run forfeited while run 2 exists",
+   "expected": "listed with reason, without rates; primary contrast NOT_AVAILABLE",
+   "mandatory": true
+  },
+  {
+   "id": "F09",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "same answers with other confidence",
+   "expected": "same rates; other Brier score",
+   "mandatory": true
+  },
+  {
+   "id": "F10",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "CLOSE while a submission is missing",
+   "expected": "SUBMISSIONS_PENDING",
+   "mandatory": true
+  },
+  {
+   "id": "F11",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "confidence bands",
+   "expected": "counts add up to the answered items"
+  },
+  {
+   "id": "F12",
+   "group": "6 confidence, abstention, missing submissions",
+   "case": "forfeit without a listed reason",
+   "expected": "SCHEMA"
+  },
+  {
+   "id": "E01",
+   "group": "7 anchors and ledger",
+   "case": "last entries removed",
+   "expected": "LEDGER_TRUNCATED",
+   "mandatory": true
+  },
+  {
+   "id": "E02",
+   "group": "7 anchors and ledger",
+   "case": "an anchored entry rewritten and the chain rebuilt",
+   "expected": "ANCHOR_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "E03",
+   "group": "7 anchors and ledger",
+   "case": "no anchors",
+   "expected": "UNANCHORED",
+   "mandatory": true
+  },
+  {
+   "id": "E04",
+   "group": "7 anchors and ledger",
+   "case": "last entry later than the last anchor",
+   "expected": "UNANCHORED, 1 entry in the tail"
+  },
+  {
+   "id": "E05",
+   "group": "7 anchors and ledger",
+   "case": "anchors kept inside the round's folder",
+   "expected": "ANCHOR_NOT_EXTERNAL"
+  },
+  {
+   "id": "E06",
+   "group": "7 anchors and ledger",
+   "case": "POOL never anchored",
+   "expected": "ANCHOR_REQUIRED"
+  },
+  {
+   "id": "E07",
+   "group": "7 anchors and ledger",
+   "case": "only the last entry rewritten",
+   "expected": "ANCHOR_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "E08",
+   "group": "7 anchors and ledger",
+   "case": "all required anchors present",
+   "expected": "COMPLETE",
+   "mandatory": true
+  },
+  {
+   "id": "E09",
+   "group": "7 anchors and ledger",
+   "case": "POOL anchored after the random number",
+   "expected": "ANCHOR_LATE",
+   "mandatory": true
+  },
+  {
+   "id": "E10",
+   "group": "7 anchors and ledger",
+   "case": "the ledger of 001B's control U03",
+   "expected": "SUBMISSIONS_PENDING; also ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "E11",
+   "group": "7 anchors and ledger",
+   "case": "registered text and sealed result of U03 in 001B",
+   "expected": "ORDER expected, SUBMISSIONS_PENDING observed, DEVIATION; unchanged",
+   "mandatory": true
+  },
+  {
+   "id": "E12",
+   "group": "7 anchors and ledger",
+   "case": "anchors of another round",
+   "expected": "ANCHOR_MISMATCH"
+  },
+  {
+   "id": "B01",
+   "group": "8 carried over from 001B",
+   "case": "scripted answers equal to the key",
+   "expected": "detection and coverage full, no false positive, borderline answers right"
+  },
+  {
+   "id": "B02",
+   "group": "8 carried over from 001B",
+   "case": "scripted NO everywhere",
+   "expected": "detection full, false-positive rate full"
+  },
+  {
+   "id": "B03",
+   "group": "8 carried over from 001B",
+   "case": "scripted YES everywhere",
+   "expected": "detection zero, false positives zero"
+  },
+  {
+   "id": "B04",
+   "group": "8 carried over from 001B",
+   "case": "reconcile twice",
+   "expected": "identical bytes"
+  },
+  {
+   "id": "B05",
+   "group": "8 carried over from 001B",
+   "case": "canonical bytes against the accepted SDK",
+   "expected": "identical bytes"
+  },
+  {
+   "id": "B06",
+   "group": "8 carried over from 001B",
+   "case": "scored round without approval",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "mandatory": true
+  },
+  {
+   "id": "B07",
+   "group": "8 carried over from 001B",
+   "case": "scored round approved for 001B's registration",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "mandatory": true
+  },
+  {
+   "id": "B08",
+   "group": "8 carried over from 001B",
+   "case": "scored round with another table than the pilot's",
+   "expected": "TABLE_NOT_REGISTERED",
+   "mandatory": true
+  },
+  {
+   "id": "B09",
+   "group": "8 carried over from 001B",
+   "case": "Track K item",
+   "expected": "TRACK_DEFERRED",
+   "mandatory": true
+  },
+  {
+   "id": "B10",
+   "group": "8 carried over from 001B",
+   "case": "marker in a public file",
+   "expected": "LEAK",
+   "mandatory": true
+  },
+  {
+   "id": "B11",
+   "group": "8 carried over from 001B",
+   "case": "defect code in a public file",
+   "expected": "LEAK"
+  },
+  {
+   "id": "B12",
+   "group": "8 carried over from 001B",
+   "case": "symbolic link in public/",
+   "expected": "UNSAFE_PATH"
+  },
+  {
+   "id": "B13",
+   "group": "8 carried over from 001B",
+   "case": "versions with different claims",
+   "expected": "FORMAT_DIFFERS"
+  },
+  {
+   "id": "B14",
+   "group": "8 carried over from 001B",
+   "case": "label changed before the reveal",
+   "expected": "COMMITMENT_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "B15",
+   "group": "8 carried over from 001B",
+   "case": "key with a repeated name",
+   "expected": "MALFORMED_JSON"
+  },
+  {
+   "id": "B16",
+   "group": "8 carried over from 001B",
+   "case": "second submission by one auditor",
+   "expected": "ALREADY_SUBMITTED",
+   "mandatory": true
+  },
+  {
+   "id": "B17",
+   "group": "8 carried over from 001B",
+   "case": "submission after CLOSE",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "B18",
+   "group": "8 carried over from 001B",
+   "case": "REVEAL before CLOSE",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "B19",
+   "group": "8 carried over from 001B",
+   "case": "registered submission changed",
+   "expected": "RECORD_ALTERED",
+   "mandatory": true
+  },
+  {
+   "id": "B20",
+   "group": "8 carried over from 001B",
+   "case": "two equal KEY_ERROR rulings",
+   "expected": "committed scores unchanged; adjudicated scores change",
+   "mandatory": true
+  },
+  {
+   "id": "B21",
+   "group": "8 carried over from 001B",
+   "case": "one ruling only",
+   "expected": "UNRESOLVED; committed scores unchanged"
+  },
+  {
+   "id": "B22",
+   "group": "8 carried over from 001B",
+   "case": "two different rulings",
+   "expected": "AMBIGUOUS; committed scores unchanged"
+  },
+  {
+   "id": "B23",
+   "group": "8 carried over from 001B",
+   "case": "custodian as adjudicator",
+   "expected": "ROLE_CONFLICT"
+  },
+  {
+   "id": "B24",
+   "group": "8 carried over from 001B",
+   "case": "ruling without dispute",
+   "expected": "NO_DISPUTE"
+  },
+  {
+   "id": "B25",
+   "group": "8 carried over from 001B",
+   "case": "result of a disposable round",
+   "expected": "carries the notice that it measures no auditor",
+   "mandatory": true
+  },
+  {
+   "id": "B26",
+   "group": "8 carried over from 001B",
+   "case": "published item in a scored round",
+   "expected": "BURNED_ITEM",
+   "mandatory": true
+  },
+  {
+   "id": "B27",
+   "group": "8 carried over from 001B",
+   "case": "deterministic arms through the ordinary path",
+   "expected": "ACCEPTED"
+  },
+  {
+   "id": "B28",
+   "group": "8 carried over from 001B",
+   "case": "bundle searched for table, roster, pool, marker, labels and codes",
+   "expected": "nothing found",
+   "mandatory": true
+  }
+ ],
+ "mutants": [
+  {
+   "id": "M01",
+   "change": "second random number allowed",
+   "must_break": "D03"
+  },
+  {
+   "id": "M02",
+   "change": "pool digests not compared before packing",
+   "must_break": "D04"
+  },
+  {
+   "id": "M03",
+   "change": "pool membership not checked",
+   "must_break": "D07"
+  },
+  {
+   "id": "M04",
+   "change": "selection not repeated at the reveal",
+   "must_break": "D08"
+  },
+  {
+   "id": "M05",
+   "change": "order not checked",
+   "must_break": "D09"
+  },
+  {
+   "id": "M06",
+   "change": "missing pool entries ignored",
+   "must_break": "D11"
+  },
+  {
+   "id": "M07",
+   "change": "cell not compared with certificates",
+   "must_break": "D13"
+  },
+  {
+   "id": "M08",
+   "change": "undecided entailment accepted",
+   "must_break": "G02"
+  },
+  {
+   "id": "M09",
+   "change": "shared certificate files accepted",
+   "must_break": "G04"
+  },
+  {
+   "id": "M10",
+   "change": "axioms not compared with the policy",
+   "must_break": "G07"
+  },
+  {
+   "id": "M11",
+   "change": "transcript digest not compared",
+   "must_break": "G11"
+  },
+  {
+   "id": "M12",
+   "change": "entered class trusted",
+   "must_break": "G10"
+  },
+  {
+   "id": "M13",
+   "change": "balance not checked",
+   "must_break": "H02"
+  },
+  {
+   "id": "M14",
+   "change": "model independence accepted",
+   "must_break": "H08"
+  },
+  {
+   "id": "M15",
+   "change": "registrar conflict ignored",
+   "must_break": "H12"
+  },
+  {
+   "id": "M16",
+   "change": "empty transcript counts as observed",
+   "must_break": "T02"
+  },
+  {
+   "id": "M17",
+   "change": "operator statement counts as verified",
+   "must_break": "T03"
+  },
+  {
+   "id": "M18",
+   "change": "later incidents ignored",
+   "must_break": "T07"
+  },
+  {
+   "id": "M19",
+   "change": "abstentions leave the denominator",
+   "must_break": "F06"
+  },
+  {
+   "id": "M20",
+   "change": "program confidence accepted",
+   "must_break": "F05"
+  },
+  {
+   "id": "M21",
+   "change": "shortened ledger accepted against anchors",
+   "must_break": "E01"
+  },
+  {
+   "id": "M22",
+   "change": "anchor digests not compared",
+   "must_break": "E07"
+  },
+  {
+   "id": "M23",
+   "change": "POOL anchor date ignored",
+   "must_break": "E09"
+  },
+  {
+   "id": "M24",
+   "change": "only the first broken ledger rule reported",
+   "must_break": "E10"
+  },
+  {
+   "id": "M25",
+   "change": "missing anchors still COMPLETE",
+   "must_break": "E03"
+  },
+  {
+   "id": "M26",
+   "change": "approval not checked",
+   "must_break": "B06"
+  },
+  {
+   "id": "M27",
+   "change": "selection depends on folder order instead of digests",
+   "must_break": "R01"
+  },
+  {
+   "id": "M28",
+   "change": "unfilled roles accepted",
+   "must_break": "H10"
+  }
+ ]
+}
