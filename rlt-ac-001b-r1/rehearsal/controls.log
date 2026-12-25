@@ -1,0 +1,3 @@
+{'PASS': 124, 'DEVIATION': 1, 'BLOCKED': 0}
+R07 | table met every time; one item per topic; every eligible version drawn at least once | True 18 of 26: never drawn [('T001', 'V1', 'SOUND'), ('T001', 'V2', 'S'), ('T006', 'V2', 'SOUND'), ('T006', 'V3', 'S'), ('T007', 'V1', 'SOUND'), ('T008', 'V2', 'SOUND'), ('T009', 'V1', 'SOUND'), ('T010', 'V2', 'SOUND')]
+125 results agree with the sealed evidence

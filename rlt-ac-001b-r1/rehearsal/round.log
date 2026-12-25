@@ -1,0 +1,105 @@
+{
+ "excluded": 1,
+ "pool_root": "3c80d57d7b3d466c4ad73e41c1de2188996201be6f45200d0a4b290f6c330611",
+ "undrawable": [
+  "T001/V1",
+  "T001/V2",
+  "T006/V2",
+  "T006/V3",
+  "T007/V1",
+  "T008/V2",
+  "T009/V1",
+  "T010/V2"
+ ],
+ "versions": 26
+}
+{
+ "event": "POOL",
+ "head": "ad072c147bb550ea81b03ec0a11409f1a7a809262fae24a4fc0a19d62eab03e9",
+ "seq": 1
+}
+refused: ORDER: the registrar has supplied no random number
+{
+ "event": "RANDOM",
+ "head": "d744e92a4d5440e206965019aad39d19aab25598e7284dc7c22b8619baa38d8b",
+ "seq": 2
+}
+refused: ORDER: RANDOM while RANDOM
+{
+ "bundle_sha256": "73cecd52d768aac01682447be76275181058de87d2ebf09c842a485fd2d81996",
+ "items": 12,
+ "root": "d7e5616beebaa30b0523c867ec4b9194c45133bff0ad24ae0b1df3fdf56873b1"
+}
+{
+ "event": "OPEN",
+ "head": "ec9cc31de4c40e4d049241695c5adaea24d730a8b09440443722ff1a07ad9b48",
+ "seq": 3
+}
+{
+ "event": "SUBMIT",
+ "head": "fe51a54c61bf8b979ac8fff531fc4a20b4d9667c54d1f679795ae7e08bfa51cc",
+ "seq": 4
+}
+{
+ "event": "SUBMIT",
+ "head": "f72ff4fe918b5a6b243f966451b46cdaa38a7b3395b401abf4da2ee3efd3058c",
+ "seq": 5
+}
+{
+ "event": "SUBMIT",
+ "head": "e537e1157bc21fab6d3cea03c02d31c7d2918e5a8ccccf8ebfc0785076a73d16",
+ "seq": 6
+}
+refused: SUBMISSIONS_PENDING: ['scripted-abstain', 'scripted-key', 'scripted-no', 'scripted-yes']
+{
+ "event": "FORFEIT",
+ "head": "f3b8d6ba56236ef2dbe16ee0480a442db191a5aa2293625755f5b098c247a493",
+ "seq": 7
+}
+{
+ "event": "FORFEIT",
+ "head": "ec60ea45c7a2f17994122783eb3664ef15fb01e24dcd06ed1932651d4d4164b2",
+ "seq": 8
+}
+{
+ "event": "FORFEIT",
+ "head": "e2a207a8cd5a3fc35c520a086bb09dac77688cbd0c9dc2cc57cb313bf7dee92b",
+ "seq": 9
+}
+{
+ "event": "FORFEIT",
+ "head": "33db202443b8bf500a0eb081d2d6690421a25d8aec79dc516617e9a03c4b634c",
+ "seq": 10
+}
+refused: ORDER: reveal while OPEN
+{
+ "event": "CLOSE",
+ "head": "ff5d05d22348110655d41acbf3842c5feaa97256d9e31fc5b73a5556572b51e1",
+ "seq": 11
+}
+{
+ "event": "REVEAL",
+ "head": "1373ab4c1f6cd789db7a012d3ecefefe716f9b37aae7957d9b5ad2544475c594",
+ "seq": 12
+}
+{
+ "status": "UNANCHORED",
+ "written": "early.json"
+}
+{
+ "entries": 12,
+ "head": "1373ab4c1f6cd789db7a012d3ecefefe716f9b37aae7957d9b5ad2544475c594",
+ "stage": "REVEALED",
+ "unanchored_tail": 0
+}
+draw reproduced: 12 of 26 versions, same items, same order
+{
+ "status": "COMPLETE",
+ "written": "one.json"
+}
+{
+ "status": "COMPLETE",
+ "written": "two.json"
+}
+refused: LEDGER_TRUNCATED: entry 12 was anchored, the ledger ends at 11
+round complete

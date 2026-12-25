@@ -1,0 +1,5 @@
+/home/rltvps/rr1/l.tar.zst: OK
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /home/rltvps/rr1/zv/bin/python3 -m pip install --upgrade pip
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)

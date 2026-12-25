@@ -1,0 +1,5 @@
+versions 26 Lean certificates 26
+{'T001': 'map_id', 'T002': 'counttau', 'T003': 'runfor', 'T004': 'disjoint', 'T005': 'bind_ret', 'T006': 'terminal', 'T007': 'map_comp', 'T008': 'axioms', 'T009': 'bind_assoc', 'T010': 'fuel', 'T011': 'bisim', 'T012': 'events'}
+{
+ "admitted": 26
+}
