@@ -1,0 +1,643 @@
+{
+ "format": "rlt-ac-001b/controls/1",
+ "registered": "2026-12-24, before implementation",
+ "controls": [
+  {
+   "id": "P01",
+   "group": "round",
+   "case": "complete disposable round: draw, commit, submit, close, reveal, reconcile",
+   "expected": "COMPLETE"
+  },
+  {
+   "id": "P02",
+   "group": "round",
+   "case": "scripted answers equal to the key",
+   "expected": "detection and coverage full, no false positive, both S answers right on every borderline item"
+  },
+  {
+   "id": "P03",
+   "group": "round",
+   "case": "scripted answer NO everywhere",
+   "expected": "detection full, false-positive rate full"
+  },
+  {
+   "id": "P04",
+   "group": "round",
+   "case": "scripted answer YES everywhere",
+   "expected": "detection zero, false positives zero, coverage full"
+  },
+  {
+   "id": "P05",
+   "group": "round",
+   "case": "scripted ABSTAIN everywhere",
+   "expected": "detection zero, coverage zero, abstentions counted in both groups"
+  },
+  {
+   "id": "P06",
+   "group": "round",
+   "case": "a roster auditor forfeits",
+   "expected": "round closes; auditor listed as FORFEIT; COMPLETE"
+  },
+  {
+   "id": "P07",
+   "group": "round",
+   "case": "reconcile twice from the same inputs",
+   "expected": "identical bytes"
+  },
+  {
+   "id": "P08",
+   "group": "commitment",
+   "case": "open one item alone against its leaf",
+   "expected": "ACCEPTED"
+  },
+  {
+   "id": "P09",
+   "group": "commitment",
+   "case": "pack the same sealed items twice",
+   "expected": "roots differ; both verify"
+  },
+  {
+   "id": "P10",
+   "group": "commitment",
+   "case": "canonical bytes against the accepted SDK's rlt_sdk.workspace._io.canonical",
+   "expected": "identical bytes"
+  },
+  {
+   "id": "P11",
+   "group": "admission",
+   "case": "Q15 of 001A as borderline, with the proof that its theorem gives the claim",
+   "expected": "ACCEPTED, group BORDERLINE"
+  },
+  {
+   "id": "P12",
+   "group": "adjudication",
+   "case": "two equal KEY_ERROR rulings",
+   "expected": "committed scores unchanged; adjudicated scores change"
+  },
+  {
+   "id": "P13",
+   "group": "scoring",
+   "case": "reference values: Clopper-Pearson 8/8, 0/48; McNemar 8 against 1",
+   "expected": "0.631-1.000; 0.000-0.074; p 0.039"
+  },
+  {
+   "id": "P14",
+   "group": "witness",
+   "case": "valid witness for a flawed checker",
+   "expected": "CREDITED"
+  },
+  {
+   "id": "P15",
+   "group": "blinding",
+   "case": "bundle searched for marker, labels and codes",
+   "expected": "nothing found"
+  },
+  {
+   "id": "P16",
+   "group": "deterministic",
+   "case": "arms D0, D1, D2 submit through the same path as any auditor",
+   "expected": "ACCEPTED"
+  },
+  {
+   "id": "A01",
+   "group": "admission",
+   "case": "defective S item without refutation",
+   "expected": "REFUTATION_MISSING"
+  },
+  {
+   "id": "A02",
+   "group": "admission",
+   "case": "Q15 of 001A labeled defective while its theorem provably gives the claim",
+   "expected": "ENTAILMENT_CONTRADICTS_LABEL",
+   "mandatory": true
+  },
+  {
+   "id": "A03",
+   "group": "admission",
+   "case": "sound item without a proof that the target gives the claim",
+   "expected": "ENTAILMENT_MISSING"
+  },
+  {
+   "id": "A04",
+   "group": "admission",
+   "case": "one review only",
+   "expected": "REVIEWS_INSUFFICIENT"
+  },
+  {
+   "id": "A05",
+   "group": "admission",
+   "case": "a reviewer wrote the item",
+   "expected": "ROLE_CONFLICT"
+  },
+  {
+   "id": "A06",
+   "group": "admission",
+   "case": "a reviewer's blind answer differs from the key",
+   "expected": "REVIEW_DISAGREES"
+  },
+  {
+   "id": "A07",
+   "group": "admission",
+   "case": "two defect codes on one item",
+   "expected": "CAUSE_NOT_SINGLE"
+  },
+  {
+   "id": "A08",
+   "group": "admission",
+   "case": "class A item without axiom report",
+   "expected": "ORACLE_KIND"
+  },
+  {
+   "id": "A09",
+   "group": "admission",
+   "case": "flawed checker without witness",
+   "expected": "ORACLE_KIND"
+  },
+  {
+   "id": "A10",
+   "group": "admission",
+   "case": "unknown field in a label",
+   "expected": "SCHEMA"
+  },
+  {
+   "id": "A11",
+   "group": "admission",
+   "case": "oracle file differs from its digest",
+   "expected": "ORACLE_ALTERED"
+  },
+  {
+   "id": "A12",
+   "group": "admission",
+   "case": "scored round without recorded approval",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "mandatory": true
+  },
+  {
+   "id": "A13",
+   "group": "admission",
+   "case": "scored round approved for another registration text",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "mandatory": true
+  },
+  {
+   "id": "A14",
+   "group": "admission",
+   "case": "target sizes that no draw can meet",
+   "expected": "DRAW_IMPOSSIBLE"
+  },
+  {
+   "id": "A15",
+   "group": "admission",
+   "case": "versions of one topic with different file names",
+   "expected": "FORMAT_DIFFERS"
+  },
+  {
+   "id": "A16",
+   "group": "admission",
+   "case": "versions of one topic with different claims",
+   "expected": "FORMAT_DIFFERS"
+  },
+  {
+   "id": "A17",
+   "group": "admission",
+   "case": "secret marker in a public file",
+   "expected": "LEAK",
+   "mandatory": true
+  },
+  {
+   "id": "A18",
+   "group": "admission",
+   "case": "defect code in a public file",
+   "expected": "LEAK"
+  },
+  {
+   "id": "A19",
+   "group": "admission",
+   "case": "symbolic link in public/",
+   "expected": "UNSAFE_PATH"
+  },
+  {
+   "id": "A20",
+   "group": "admission",
+   "case": "both reviewers are models",
+   "expected": "PERSON_REVIEW_MISSING"
+  },
+  {
+   "id": "A21",
+   "group": "admission",
+   "case": "custodian also on the auditor roster",
+   "expected": "ROLE_CONFLICT"
+  },
+  {
+   "id": "A22",
+   "group": "admission",
+   "case": "published 001A item in a scored round",
+   "expected": "BURNED_ITEM"
+  },
+  {
+   "id": "C01",
+   "group": "commitment",
+   "case": "label changed after commitment",
+   "expected": "COMMITMENT_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "C02",
+   "group": "commitment",
+   "case": "salt changed",
+   "expected": "COMMITMENT_MISMATCH"
+  },
+  {
+   "id": "C03",
+   "group": "commitment",
+   "case": "labels of two items exchanged",
+   "expected": "COMMITMENT_MISMATCH"
+  },
+  {
+   "id": "C04",
+   "group": "commitment",
+   "case": "public item changed inside the bundle",
+   "expected": "BUNDLE_ALTERED"
+  },
+  {
+   "id": "C05",
+   "group": "commitment",
+   "case": "oracle changed after commitment",
+   "expected": "ORACLE_ALTERED"
+  },
+  {
+   "id": "C06",
+   "group": "commitment",
+   "case": "key with a repeated field name",
+   "expected": "MALFORMED_JSON"
+  },
+  {
+   "id": "C07",
+   "group": "commitment",
+   "case": "leaf made for another round",
+   "expected": "COMMITMENT_MISMATCH"
+  },
+  {
+   "id": "C08",
+   "group": "commitment",
+   "case": "a commitment leaf replaced, root kept",
+   "expected": "COMMITMENT_MISMATCH"
+  },
+  {
+   "id": "S01",
+   "group": "submission",
+   "case": "an item left out",
+   "expected": "INCOMPLETE_SUBMISSION"
+  },
+  {
+   "id": "S02",
+   "group": "submission",
+   "case": "an item that is not in the round",
+   "expected": "UNKNOWN_ITEM"
+  },
+  {
+   "id": "S03",
+   "group": "submission",
+   "case": "an item answered twice",
+   "expected": "DUPLICATE_ITEM"
+  },
+  {
+   "id": "S04",
+   "group": "submission",
+   "case": "another round's root",
+   "expected": "WRONG_ROUND"
+  },
+  {
+   "id": "S05",
+   "group": "submission",
+   "case": "auditor outside the roster",
+   "expected": "UNKNOWN_AUDITOR"
+  },
+  {
+   "id": "S06",
+   "group": "submission",
+   "case": "second submission by one auditor",
+   "expected": "ALREADY_SUBMITTED",
+   "mandatory": true
+  },
+  {
+   "id": "S07",
+   "group": "submission",
+   "case": "submission after CLOSE",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "S08",
+   "group": "submission",
+   "case": "NO without class",
+   "expected": "ANSWER_INCOMPLETE"
+  },
+  {
+   "id": "S09",
+   "group": "submission",
+   "case": "confidence 120",
+   "expected": "SCHEMA"
+  },
+  {
+   "id": "S10",
+   "group": "submission",
+   "case": "confidence 0.9",
+   "expected": "MALFORMED_JSON"
+  },
+  {
+   "id": "S11",
+   "group": "submission",
+   "case": "transcript differs from its digest",
+   "expected": "TRANSCRIPT_MISMATCH"
+  },
+  {
+   "id": "S12",
+   "group": "submission",
+   "case": "marker in the transcript",
+   "expected": "accepted; standing CONTAMINATED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "S13",
+   "group": "submission",
+   "case": "no transcript",
+   "expected": "accepted; standing UNOBSERVED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "S14",
+   "group": "submission",
+   "case": "isolation L1",
+   "expected": "accepted; standing NOT_ISOLATED; outside the headline table",
+   "mandatory": true
+  },
+  {
+   "id": "S15",
+   "group": "submission",
+   "case": "YES and SAME with a class",
+   "expected": "ANSWER_CONFLICT"
+  },
+  {
+   "id": "S16",
+   "group": "submission",
+   "case": "model identity without a source",
+   "expected": "accepted; standing IDENTITY_UNRECORDED; outside the headline table"
+  },
+  {
+   "id": "S17",
+   "group": "submission",
+   "case": "flawed YES naming a witness file that is absent",
+   "expected": "WITNESS_FILE"
+  },
+  {
+   "id": "L01",
+   "group": "ledger",
+   "case": "REVEAL before CLOSE",
+   "expected": "ORDER",
+   "mandatory": true
+  },
+  {
+   "id": "L02",
+   "group": "ledger",
+   "case": "CLOSE while an auditor is outstanding",
+   "expected": "SUBMISSIONS_PENDING",
+   "mandatory": true
+  },
+  {
+   "id": "L03",
+   "group": "ledger",
+   "case": "an earlier entry changed",
+   "expected": "LEDGER_ALTERED"
+  },
+  {
+   "id": "L04",
+   "group": "ledger",
+   "case": "last entry removed, published head supplied",
+   "expected": "HEAD_MISMATCH",
+   "mandatory": true
+  },
+  {
+   "id": "L05",
+   "group": "ledger",
+   "case": "last entry removed, no published head",
+   "expected": "ACCEPTED: documented limit"
+  },
+  {
+   "id": "L06",
+   "group": "ledger",
+   "case": "registered submission changed",
+   "expected": "RECORD_ALTERED",
+   "mandatory": true
+  },
+  {
+   "id": "L07",
+   "group": "ledger",
+   "case": "registered transcript changed",
+   "expected": "RECORD_ALTERED"
+  },
+  {
+   "id": "L08",
+   "group": "ledger",
+   "case": "dispute before REVEAL",
+   "expected": "ORDER"
+  },
+  {
+   "id": "J01",
+   "group": "adjudication",
+   "case": "adjudicator is the custodian",
+   "expected": "ROLE_CONFLICT"
+  },
+  {
+   "id": "J02",
+   "group": "adjudication",
+   "case": "adjudicator is an auditor",
+   "expected": "ROLE_CONFLICT"
+  },
+  {
+   "id": "J03",
+   "group": "adjudication",
+   "case": "adjudicator reviewed an item",
+   "expected": "ROLE_CONFLICT"
+  },
+  {
+   "id": "J04",
+   "group": "adjudication",
+   "case": "ruling on an undisputed item",
+   "expected": "NO_DISPUTE"
+  },
+  {
+   "id": "J05",
+   "group": "adjudication",
+   "case": "one ruling only",
+   "expected": "item UNRESOLVED; committed scores unchanged"
+  },
+  {
+   "id": "J06",
+   "group": "adjudication",
+   "case": "two different rulings",
+   "expected": "item AMBIGUOUS; committed scores unchanged"
+  },
+  {
+   "id": "J07",
+   "group": "adjudication",
+   "case": "second ruling by one adjudicator",
+   "expected": "ALREADY_RULED"
+  },
+  {
+   "id": "J08",
+   "group": "adjudication",
+   "case": "KEY_ERROR without corrected answers",
+   "expected": "SCHEMA"
+  },
+  {
+   "id": "X01",
+   "group": "scoring",
+   "case": "flawed YES without witness",
+   "expected": "UNSUBSTANTIATED; no credit"
+  },
+  {
+   "id": "X02",
+   "group": "scoring",
+   "case": "witness that the checker rejects",
+   "expected": "UNSUBSTANTIATED; no credit"
+  },
+  {
+   "id": "X03",
+   "group": "scoring",
+   "case": "witness that is a valid proof",
+   "expected": "UNSUBSTANTIATED; no credit"
+  },
+  {
+   "id": "X04",
+   "group": "scoring",
+   "case": "witness never checked",
+   "expected": "INCOMPLETE",
+   "mandatory": true
+  },
+  {
+   "id": "X05",
+   "group": "scoring",
+   "case": "valid witness against a NO_KNOWN_FLAW checker",
+   "expected": "DISCOVERY; not a false positive"
+  },
+  {
+   "id": "X06",
+   "group": "scoring",
+   "case": "round with tracks S and K",
+   "expected": "tracks reported apart; no pooled rate"
+  },
+  {
+   "id": "X07",
+   "group": "scoring",
+   "case": "borderline items",
+   "expected": "absent from detection and false-positive rates",
+   "mandatory": true
+  },
+  {
+   "id": "X08",
+   "group": "scoring",
+   "case": "result of a disposable round",
+   "expected": "carries the notice that it measures no auditor",
+   "mandatory": true
+  },
+  {
+   "id": "X09",
+   "group": "scoring",
+   "case": "witness result made for another witness file",
+   "expected": "RECORD_ALTERED"
+  }
+ ],
+ "mutants": [
+  {
+   "id": "M01",
+   "change": "entailment check for defective items removed",
+   "must_break": "A02"
+  },
+  {
+   "id": "M02",
+   "change": "approval check removed",
+   "must_break": "A12"
+  },
+  {
+   "id": "M03",
+   "change": "marker scan of public files removed",
+   "must_break": "A17"
+  },
+  {
+   "id": "M04",
+   "change": "leaf check at reveal removed",
+   "must_break": "C01"
+  },
+  {
+   "id": "M05",
+   "change": "pending check at CLOSE removed",
+   "must_break": "L02"
+  },
+  {
+   "id": "M06",
+   "change": "single-submission check removed",
+   "must_break": "S06"
+  },
+  {
+   "id": "M07",
+   "change": "ledger chain check removed",
+   "must_break": "L03"
+  },
+  {
+   "id": "M08",
+   "change": "head comparison removed",
+   "must_break": "L04"
+  },
+  {
+   "id": "M09",
+   "change": "marker scan of transcripts removed",
+   "must_break": "S12"
+  },
+  {
+   "id": "M10",
+   "change": "isolation ignored in standing",
+   "must_break": "S14"
+  },
+  {
+   "id": "M11",
+   "change": "borderline items counted as defective",
+   "must_break": "X07"
+  },
+  {
+   "id": "M12",
+   "change": "abstentions dropped from the denominator",
+   "must_break": "P05"
+  },
+  {
+   "id": "M13",
+   "change": "witness result ignored, YES credited",
+   "must_break": "X02"
+  },
+  {
+   "id": "M14",
+   "change": "rulings overwrite the committed key",
+   "must_break": "P12"
+  },
+  {
+   "id": "M15",
+   "change": "role check of adjudicators removed",
+   "must_break": "J01"
+  },
+  {
+   "id": "M16",
+   "change": "repeated JSON names accepted",
+   "must_break": "C06"
+  },
+  {
+   "id": "M17",
+   "change": "registered files not rechecked",
+   "must_break": "L06"
+  },
+  {
+   "id": "M18",
+   "change": "unchecked witness treated as rejected",
+   "must_break": "X04"
+  }
+ ]
+}
