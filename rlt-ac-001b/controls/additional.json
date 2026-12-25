@@ -1,0 +1,38 @@
+{
+ "format": "rlt-ac-001b/controls/1",
+ "registered": "2026-12-24, after the first run of the 88 registered controls, before the corrections",
+ "origin": "the developer's own review of the finished program",
+ "controls": [
+  {
+   "id": "U01",
+   "group": "submission",
+   "case": "environment names another provider than the roster",
+   "expected": "WRONG_PROVIDER"
+  },
+  {
+   "id": "U02",
+   "group": "witness",
+   "case": "two registered results disagree about one witness",
+   "expected": "WITNESS_CONFLICT"
+  },
+  {
+   "id": "U03",
+   "group": "ledger",
+   "case": "hand-made ledger with intact digests that places a submission after CLOSE",
+   "expected": "ORDER"
+  },
+  {
+   "id": "U04",
+   "group": "ledger",
+   "case": "hand-made ledger with intact digests that closes with an auditor outstanding",
+   "expected": "SUBMISSIONS_PENDING"
+  },
+  {
+   "id": "U05",
+   "group": "ledger",
+   "case": "hand-made ledger with intact digests and an extra submission after a proper CLOSE",
+   "expected": "ORDER"
+  }
+ ],
+ "note": "U05 was added after U03 had been refused with another code: U03's ledger also closes early, and that is reported first. U03 keeps its registered text and counts as a deviation."
+}

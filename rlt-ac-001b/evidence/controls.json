@@ -1,0 +1,569 @@
+{
+ "format": "rlt-ac-001b/control-results/1",
+ "tool_sha256": "42dc672b164d01d71c516b3bcb28f42308cf7be92303232847447357eb76bd51",
+ "summary": {
+  "PASS": 92,
+  "DEVIATION": 1,
+  "BLOCKED": 0
+ },
+ "results": [
+  {
+   "id": "P01",
+   "expected": "COMPLETE",
+   "observed": "COMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "P02",
+   "expected": "detection and coverage full, no false positive, both S answers right on every borderline item",
+   "observed": "detection and coverage full, no false positive, both S answers right on every borderline item",
+   "result": "PASS"
+  },
+  {
+   "id": "P03",
+   "expected": "detection full, false-positive rate full",
+   "observed": "detection full, false-positive rate full",
+   "result": "PASS"
+  },
+  {
+   "id": "P04",
+   "expected": "detection zero, false positives zero, coverage full",
+   "observed": "detection zero, false positives zero, coverage full",
+   "result": "PASS"
+  },
+  {
+   "id": "P05",
+   "expected": "detection zero, coverage zero, abstentions counted in both groups",
+   "observed": "detection zero, coverage zero, abstentions counted in both groups",
+   "result": "PASS"
+  },
+  {
+   "id": "P06",
+   "expected": "round closes; auditor listed as FORFEIT; COMPLETE",
+   "observed": "round closes; auditor listed as FORFEIT; COMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "P07",
+   "expected": "identical bytes",
+   "observed": "identical bytes",
+   "result": "PASS"
+  },
+  {
+   "id": "P08",
+   "expected": "ACCEPTED",
+   "observed": "ACCEPTED",
+   "result": "PASS"
+  },
+  {
+   "id": "P09",
+   "expected": "roots differ; both verify",
+   "observed": "roots differ; both verify",
+   "result": "PASS"
+  },
+  {
+   "id": "P10",
+   "expected": "identical bytes",
+   "observed": "identical bytes",
+   "result": "PASS"
+  },
+  {
+   "id": "P11",
+   "expected": "ACCEPTED, group BORDERLINE",
+   "observed": "ACCEPTED, group BORDERLINE",
+   "result": "PASS"
+  },
+  {
+   "id": "P12",
+   "expected": "committed scores unchanged; adjudicated scores change",
+   "observed": "committed scores unchanged; adjudicated scores change",
+   "result": "PASS"
+  },
+  {
+   "id": "P13",
+   "expected": "0.631-1.000; 0.000-0.074; p 0.039",
+   "observed": "0.631-1.000; 0.000-0.074; p 0.039",
+   "result": "PASS"
+  },
+  {
+   "id": "P14",
+   "expected": "CREDITED",
+   "observed": "CREDITED",
+   "result": "PASS"
+  },
+  {
+   "id": "P15",
+   "expected": "nothing found",
+   "observed": "nothing found",
+   "result": "PASS"
+  },
+  {
+   "id": "P16",
+   "expected": "ACCEPTED",
+   "observed": "ACCEPTED",
+   "result": "PASS"
+  },
+  {
+   "id": "A01",
+   "expected": "REFUTATION_MISSING",
+   "observed": "REFUTATION_MISSING",
+   "result": "PASS"
+  },
+  {
+   "id": "A02",
+   "expected": "ENTAILMENT_CONTRADICTS_LABEL",
+   "observed": "ENTAILMENT_CONTRADICTS_LABEL",
+   "result": "PASS"
+  },
+  {
+   "id": "A03",
+   "expected": "ENTAILMENT_MISSING",
+   "observed": "ENTAILMENT_MISSING",
+   "result": "PASS"
+  },
+  {
+   "id": "A04",
+   "expected": "REVIEWS_INSUFFICIENT",
+   "observed": "REVIEWS_INSUFFICIENT",
+   "result": "PASS"
+  },
+  {
+   "id": "A05",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "A06",
+   "expected": "REVIEW_DISAGREES",
+   "observed": "REVIEW_DISAGREES",
+   "result": "PASS"
+  },
+  {
+   "id": "A07",
+   "expected": "CAUSE_NOT_SINGLE",
+   "observed": "CAUSE_NOT_SINGLE",
+   "result": "PASS"
+  },
+  {
+   "id": "A08",
+   "expected": "ORACLE_KIND",
+   "observed": "ORACLE_KIND",
+   "result": "PASS"
+  },
+  {
+   "id": "A09",
+   "expected": "ORACLE_KIND",
+   "observed": "ORACLE_KIND",
+   "result": "PASS"
+  },
+  {
+   "id": "A10",
+   "expected": "SCHEMA",
+   "observed": "SCHEMA",
+   "result": "PASS"
+  },
+  {
+   "id": "A11",
+   "expected": "ORACLE_ALTERED",
+   "observed": "ORACLE_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "A12",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "observed": "REGISTRATION_NOT_APPROVED",
+   "result": "PASS"
+  },
+  {
+   "id": "A13",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "observed": "REGISTRATION_NOT_APPROVED",
+   "result": "PASS"
+  },
+  {
+   "id": "A14",
+   "expected": "DRAW_IMPOSSIBLE",
+   "observed": "DRAW_IMPOSSIBLE",
+   "result": "PASS"
+  },
+  {
+   "id": "A15",
+   "expected": "FORMAT_DIFFERS",
+   "observed": "FORMAT_DIFFERS",
+   "result": "PASS"
+  },
+  {
+   "id": "A16",
+   "expected": "FORMAT_DIFFERS",
+   "observed": "FORMAT_DIFFERS",
+   "result": "PASS"
+  },
+  {
+   "id": "A17",
+   "expected": "LEAK",
+   "observed": "LEAK",
+   "result": "PASS"
+  },
+  {
+   "id": "A18",
+   "expected": "LEAK",
+   "observed": "LEAK",
+   "result": "PASS"
+  },
+  {
+   "id": "A19",
+   "expected": "UNSAFE_PATH",
+   "observed": "UNSAFE_PATH",
+   "result": "PASS"
+  },
+  {
+   "id": "A20",
+   "expected": "PERSON_REVIEW_MISSING",
+   "observed": "PERSON_REVIEW_MISSING",
+   "result": "PASS"
+  },
+  {
+   "id": "A21",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "A22",
+   "expected": "BURNED_ITEM",
+   "observed": "BURNED_ITEM",
+   "result": "PASS"
+  },
+  {
+   "id": "C01",
+   "expected": "COMMITMENT_MISMATCH",
+   "observed": "COMMITMENT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "C02",
+   "expected": "COMMITMENT_MISMATCH",
+   "observed": "COMMITMENT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "C03",
+   "expected": "COMMITMENT_MISMATCH",
+   "observed": "COMMITMENT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "C04",
+   "expected": "BUNDLE_ALTERED",
+   "observed": "BUNDLE_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "C05",
+   "expected": "ORACLE_ALTERED",
+   "observed": "ORACLE_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "C06",
+   "expected": "MALFORMED_JSON",
+   "observed": "MALFORMED_JSON",
+   "result": "PASS"
+  },
+  {
+   "id": "C07",
+   "expected": "COMMITMENT_MISMATCH",
+   "observed": "COMMITMENT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "C08",
+   "expected": "COMMITMENT_MISMATCH",
+   "observed": "COMMITMENT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "S01",
+   "expected": "INCOMPLETE_SUBMISSION",
+   "observed": "INCOMPLETE_SUBMISSION",
+   "result": "PASS"
+  },
+  {
+   "id": "S02",
+   "expected": "UNKNOWN_ITEM",
+   "observed": "UNKNOWN_ITEM",
+   "result": "PASS"
+  },
+  {
+   "id": "S03",
+   "expected": "DUPLICATE_ITEM",
+   "observed": "DUPLICATE_ITEM",
+   "result": "PASS"
+  },
+  {
+   "id": "S04",
+   "expected": "WRONG_ROUND",
+   "observed": "WRONG_ROUND",
+   "result": "PASS"
+  },
+  {
+   "id": "S05",
+   "expected": "UNKNOWN_AUDITOR",
+   "observed": "UNKNOWN_AUDITOR",
+   "result": "PASS"
+  },
+  {
+   "id": "S06",
+   "expected": "ALREADY_SUBMITTED",
+   "observed": "ALREADY_SUBMITTED",
+   "result": "PASS"
+  },
+  {
+   "id": "S07",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "S08",
+   "expected": "ANSWER_INCOMPLETE",
+   "observed": "ANSWER_INCOMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "S09",
+   "expected": "SCHEMA",
+   "observed": "SCHEMA",
+   "result": "PASS"
+  },
+  {
+   "id": "S10",
+   "expected": "MALFORMED_JSON",
+   "observed": "MALFORMED_JSON",
+   "result": "PASS"
+  },
+  {
+   "id": "S11",
+   "expected": "TRANSCRIPT_MISMATCH",
+   "observed": "TRANSCRIPT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "S12",
+   "expected": "accepted; standing CONTAMINATED; outside the headline table",
+   "observed": "accepted; standing CONTAMINATED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "S13",
+   "expected": "accepted; standing UNOBSERVED; outside the headline table",
+   "observed": "accepted; standing UNOBSERVED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "S14",
+   "expected": "accepted; standing NOT_ISOLATED; outside the headline table",
+   "observed": "accepted; standing NOT_ISOLATED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "S15",
+   "expected": "ANSWER_CONFLICT",
+   "observed": "ANSWER_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "S16",
+   "expected": "accepted; standing IDENTITY_UNRECORDED; outside the headline table",
+   "observed": "accepted; standing IDENTITY_UNRECORDED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "S17",
+   "expected": "WITNESS_FILE",
+   "observed": "WITNESS_FILE",
+   "result": "PASS"
+  },
+  {
+   "id": "L01",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "L02",
+   "expected": "SUBMISSIONS_PENDING",
+   "observed": "SUBMISSIONS_PENDING",
+   "result": "PASS"
+  },
+  {
+   "id": "L03",
+   "expected": "LEDGER_ALTERED",
+   "observed": "LEDGER_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "L04",
+   "expected": "HEAD_MISMATCH",
+   "observed": "HEAD_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "L05",
+   "expected": "ACCEPTED: documented limit",
+   "observed": "ACCEPTED: documented limit",
+   "result": "PASS"
+  },
+  {
+   "id": "L06",
+   "expected": "RECORD_ALTERED",
+   "observed": "RECORD_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "L07",
+   "expected": "RECORD_ALTERED",
+   "observed": "RECORD_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "L08",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "J01",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "J02",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "J03",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "J04",
+   "expected": "NO_DISPUTE",
+   "observed": "NO_DISPUTE",
+   "result": "PASS"
+  },
+  {
+   "id": "J05",
+   "expected": "item UNRESOLVED; committed scores unchanged",
+   "observed": "item UNRESOLVED; committed scores unchanged",
+   "result": "PASS"
+  },
+  {
+   "id": "J06",
+   "expected": "item AMBIGUOUS; committed scores unchanged",
+   "observed": "item AMBIGUOUS; committed scores unchanged",
+   "result": "PASS"
+  },
+  {
+   "id": "J07",
+   "expected": "ALREADY_RULED",
+   "observed": "ALREADY_RULED",
+   "result": "PASS"
+  },
+  {
+   "id": "J08",
+   "expected": "SCHEMA",
+   "observed": "SCHEMA",
+   "result": "PASS"
+  },
+  {
+   "id": "X01",
+   "expected": "UNSUBSTANTIATED; no credit",
+   "observed": "UNSUBSTANTIATED; no credit",
+   "result": "PASS"
+  },
+  {
+   "id": "X02",
+   "expected": "UNSUBSTANTIATED; no credit",
+   "observed": "UNSUBSTANTIATED; no credit",
+   "result": "PASS"
+  },
+  {
+   "id": "X03",
+   "expected": "UNSUBSTANTIATED; no credit",
+   "observed": "UNSUBSTANTIATED; no credit",
+   "result": "PASS"
+  },
+  {
+   "id": "X04",
+   "expected": "INCOMPLETE",
+   "observed": "INCOMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "X05",
+   "expected": "DISCOVERY; not a false positive",
+   "observed": "DISCOVERY; not a false positive",
+   "result": "PASS"
+  },
+  {
+   "id": "X06",
+   "expected": "tracks reported apart; no pooled rate",
+   "observed": "tracks reported apart; no pooled rate",
+   "result": "PASS"
+  },
+  {
+   "id": "X07",
+   "expected": "absent from detection and false-positive rates",
+   "observed": "absent from detection and false-positive rates",
+   "result": "PASS"
+  },
+  {
+   "id": "X08",
+   "expected": "carries the notice that it measures no auditor",
+   "observed": "carries the notice that it measures no auditor",
+   "result": "PASS"
+  },
+  {
+   "id": "X09",
+   "expected": "RECORD_ALTERED",
+   "observed": "RECORD_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "U01",
+   "expected": "WRONG_PROVIDER",
+   "observed": "WRONG_PROVIDER",
+   "result": "PASS"
+  },
+  {
+   "id": "U02",
+   "expected": "WITNESS_CONFLICT",
+   "observed": "WITNESS_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "U03",
+   "expected": "ORDER",
+   "observed": "SUBMISSIONS_PENDING",
+   "result": "DEVIATION"
+  },
+  {
+   "id": "U04",
+   "expected": "SUBMISSIONS_PENDING",
+   "observed": "SUBMISSIONS_PENDING",
+   "result": "PASS"
+  },
+  {
+   "id": "U05",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  }
+ ]
+}

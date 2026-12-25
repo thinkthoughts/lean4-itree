@@ -1,0 +1,234 @@
+{
+ "format": "rlt-ac-001b/mutant-results/1",
+ "mutants": [
+  {
+   "id": "M01",
+   "change": "entailment check for defective items removed",
+   "must_break": "A02",
+   "named_control_failed": true,
+   "failed": [
+    "A02",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M02",
+   "change": "approval check removed",
+   "must_break": "A12",
+   "named_control_failed": true,
+   "failed": [
+    "A12",
+    "A13",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M03",
+   "change": "marker scan of public files removed",
+   "must_break": "A17",
+   "named_control_failed": true,
+   "failed": [
+    "A17",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M04",
+   "change": "leaf check at reveal removed",
+   "must_break": "C01",
+   "named_control_failed": true,
+   "failed": [
+    "C01",
+    "C02",
+    "C07",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M05",
+   "change": "pending check at CLOSE removed",
+   "must_break": "L02",
+   "named_control_failed": true,
+   "failed": [
+    "L02",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M06",
+   "change": "single-submission check removed",
+   "must_break": "S06",
+   "named_control_failed": true,
+   "failed": [
+    "S06",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M07",
+   "change": "ledger chain check removed",
+   "must_break": "L03",
+   "named_control_failed": true,
+   "failed": [
+    "L03",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M08",
+   "change": "head comparison removed",
+   "must_break": "L04",
+   "named_control_failed": true,
+   "failed": [
+    "L04",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M09",
+   "change": "marker scan of transcripts removed",
+   "must_break": "S12",
+   "named_control_failed": true,
+   "failed": [
+    "S12",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M10",
+   "change": "isolation ignored in standing",
+   "must_break": "S14",
+   "named_control_failed": true,
+   "failed": [
+    "S14",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M11",
+   "change": "borderline items counted as defective",
+   "must_break": "X07",
+   "named_control_failed": true,
+   "failed": [
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P12",
+    "X06",
+    "X07",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M12",
+   "change": "abstentions dropped from the denominator",
+   "must_break": "P05",
+   "named_control_failed": true,
+   "failed": [
+    "P05",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M13",
+   "change": "witness result ignored, YES credited",
+   "must_break": "X02",
+   "named_control_failed": true,
+   "failed": [
+    "X02",
+    "X03",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M14",
+   "change": "rulings overwrite the committed key",
+   "must_break": "P12",
+   "named_control_failed": true,
+   "failed": [
+    "P12",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M15",
+   "change": "role check of adjudicators removed",
+   "must_break": "J01",
+   "named_control_failed": true,
+   "failed": [
+    "J01",
+    "J02",
+    "J03",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M16",
+   "change": "repeated JSON names accepted",
+   "must_break": "C06",
+   "named_control_failed": true,
+   "failed": [
+    "C06",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M17",
+   "change": "registered files not rechecked",
+   "must_break": "L06",
+   "named_control_failed": true,
+   "failed": [
+    "L06",
+    "L07",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  },
+  {
+   "id": "M18",
+   "change": "unchecked witness treated as rejected",
+   "must_break": "X04",
+   "named_control_failed": true,
+   "failed": [
+    "X04",
+    "U03"
+   ],
+   "how": "controls",
+   "caught": true
+  }
+ ]
+}
