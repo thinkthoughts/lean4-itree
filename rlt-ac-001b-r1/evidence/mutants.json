@@ -1,0 +1,335 @@
+{
+ "format": "rlt-ac-001b-r1/mutant-results/1",
+ "known_deviations": [
+  "R07"
+ ],
+ "mutants": [
+  {
+   "id": "M01",
+   "change": "second random number allowed",
+   "must_break": "D03",
+   "named_control_failed": true,
+   "failed": [
+    "D03"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M02",
+   "change": "pool digests not compared before packing",
+   "must_break": "D04",
+   "named_control_failed": true,
+   "failed": [
+    "D04",
+    "D12"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M03",
+   "change": "pool membership not checked",
+   "must_break": "D07",
+   "named_control_failed": true,
+   "failed": [
+    "D07"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M04",
+   "change": "selection not repeated at the reveal",
+   "must_break": "D08",
+   "named_control_failed": true,
+   "failed": [
+    "D08"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M05",
+   "change": "order not checked",
+   "must_break": "D09",
+   "named_control_failed": true,
+   "failed": [
+    "D09"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M06",
+   "change": "missing pool entries ignored",
+   "must_break": "D11",
+   "named_control_failed": true,
+   "failed": [
+    "D11"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M07",
+   "change": "cell not compared with certificates",
+   "must_break": "D13",
+   "named_control_failed": true,
+   "failed": [
+    "D13"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M08",
+   "change": "undecided entailment accepted",
+   "must_break": "G02",
+   "named_control_failed": true,
+   "failed": [
+    "G02"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M09",
+   "change": "shared certificate files accepted",
+   "must_break": "G04",
+   "named_control_failed": true,
+   "failed": [
+    "G04"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M10",
+   "change": "axioms not compared with the policy",
+   "must_break": "G07",
+   "named_control_failed": true,
+   "failed": [
+    "G07",
+    "G08"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M11",
+   "change": "transcript digest not compared",
+   "must_break": "G11",
+   "named_control_failed": true,
+   "failed": [
+    "G11"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M12",
+   "change": "entered class trusted",
+   "must_break": "G10",
+   "named_control_failed": true,
+   "failed": [
+    "G10"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M13",
+   "change": "balance not checked",
+   "must_break": "H02",
+   "named_control_failed": true,
+   "failed": [
+    "H02"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M14",
+   "change": "model independence accepted",
+   "must_break": "H08",
+   "named_control_failed": true,
+   "failed": [
+    "H08"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M15",
+   "change": "registrar conflict ignored",
+   "must_break": "H12",
+   "named_control_failed": true,
+   "failed": [
+    "H12"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M16",
+   "change": "empty transcript counts as observed",
+   "must_break": "T02",
+   "named_control_failed": true,
+   "failed": [
+    "T02"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M17",
+   "change": "operator statement counts as verified",
+   "must_break": "T03",
+   "named_control_failed": true,
+   "failed": [
+    "T03"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M18",
+   "change": "later incidents ignored",
+   "must_break": "T07",
+   "named_control_failed": true,
+   "failed": [
+    "T07"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M19",
+   "change": "abstentions leave the denominator",
+   "must_break": "F06",
+   "named_control_failed": true,
+   "failed": [
+    "F06"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M20",
+   "change": "program confidence accepted",
+   "must_break": "F05",
+   "named_control_failed": true,
+   "failed": [
+    "F05"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M21",
+   "change": "shortened ledger accepted against anchors",
+   "must_break": "E01",
+   "named_control_failed": true,
+   "failed": [
+    "E01"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M22",
+   "change": "anchor digests not compared",
+   "must_break": "E07",
+   "named_control_failed": true,
+   "failed": [
+    "E02",
+    "E07"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M23",
+   "change": "POOL anchor date ignored",
+   "must_break": "E09",
+   "named_control_failed": true,
+   "failed": [
+    "E09"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M24",
+   "change": "only the first broken ledger rule reported",
+   "must_break": "E10",
+   "named_control_failed": true,
+   "failed": [
+    "E10"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M25",
+   "change": "missing anchors still COMPLETE",
+   "must_break": "E03",
+   "named_control_failed": true,
+   "failed": [
+    "E03"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M26",
+   "change": "approval not checked",
+   "must_break": "B06",
+   "named_control_failed": true,
+   "failed": [
+    "B06",
+    "B07"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M27",
+   "change": "selection depends on folder order instead of digests",
+   "must_break": "R01",
+   "named_control_failed": true,
+   "failed": [
+    "R01",
+    "R04",
+    "R10",
+    "R11"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M28",
+   "change": "unfilled roles accepted",
+   "must_break": "H10",
+   "named_control_failed": true,
+   "failed": [
+    "H10"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M29",
+   "change": "responsible persons left out of role conflicts",
+   "must_break": "H16",
+   "named_control_failed": true,
+   "failed": [
+    "H16"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M30",
+   "change": "pool freedom not checked",
+   "must_break": "R11",
+   "named_control_failed": true,
+   "failed": [
+    "R11"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M31",
+   "change": "model name not looked up in the metadata",
+   "must_break": "T12",
+   "named_control_failed": true,
+   "failed": [
+    "T12"
+   ],
+   "how": "controls"
+  },
+  {
+   "id": "M32",
+   "change": "anchor before the random number not required",
+   "must_break": "E13",
+   "named_control_failed": true,
+   "failed": [
+    "E13"
+   ],
+   "how": "controls"
+  }
+ ]
+}

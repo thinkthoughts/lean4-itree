@@ -1,0 +1,1176 @@
+{
+ "format": "rlt-ac-001b-r1/draw-vector/1",
+ "note": "Synthetic digests; no items stand behind them. Table: the pilot's.",
+ "pool_root": "498453b95411c7784a5291c8e6daf164d1af04351c8d44b7384e9fa736611443",
+ "random": "aa489575bdb09a237687618554315fd0ff607ab7f0dde9eab73cd335f028f811",
+ "table": {
+  "S": [
+   6,
+   6,
+   0
+  ],
+  "A": [
+   3,
+   3,
+   0
+  ],
+  "E": [
+   3,
+   3,
+   0
+  ],
+  "SOUND": [
+   12,
+   12,
+   0
+  ],
+  "BORDERLINE": [
+   3,
+   3,
+   0
+  ]
+ },
+ "entries": [
+  {
+   "leaf": "02f87b12901ae8dda3f34ca6ffd6776ec0ce2e153b7952051dd6a92c2ec9031e",
+   "topic": "T041",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "0349900b53550f57381bd69ec71513e0b424aa6e374105011114947fc29dc358",
+   "topic": "T022",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "0690d57bb0da409ad3cbbdc2fb7d7ca81f0539284011321539a2bb0eb9269a0c",
+   "topic": "T049",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "08f6f123240c1981e92ff6151ec5b88f7603f46666de410d1d46a0957a23248f",
+   "topic": "T051",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "0c2e7dc43ce0cd110d43fe1853c4ccdde5335c0427c804f056c85333eab62ba8",
+   "topic": "T062",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "0cf3e0cbd2a8b0cffffaaf21a2c849fc8491a3231c1f4462547fb9cf69509ed3",
+   "topic": "T054",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "0db9fff4fc574c44d3ed21f975af2169eebce5b68ec7eedba73026edf0339890",
+   "topic": "T001",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "0ebf50481a687ce31781bf0a67f5f005e42361689d05a49e2642a395797dbee7",
+   "topic": "T067",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "0f6e98b9aa9aeaa068a4bfe8c83cd3f53b420959550b04f1a30d7a9f8c7bdf7d",
+   "topic": "T018",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "0ff27bfcf85d18a54915059c9cd86d5e33b968a6cfd65e28f12e34a50a168ad1",
+   "topic": "T029",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "101bb5dcaae6ff7100752ad783250d0cf3a6a87dc62ec34793a33b869887ce95",
+   "topic": "T057",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "12a3793336ee7ff949150e7d29733854c834dc41314b62a782750280f314ba4d",
+   "topic": "T056",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "1452be9b6973efce8543b375e3d88e53c749beb86496b4accb8103cda7bab956",
+   "topic": "T026",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "159332e9eedbd904de1c9a973e925f2b6b0988cbab14c658a8a7d7c7f403db41",
+   "topic": "T032",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "16d460340ceef71143ef66ec02ae634e34da04d962b2e10fce310b27a8850dbc",
+   "topic": "T070",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "1846b11031506b04b7549bae3eae4ff9d76bb5794a4df31199fc497f9e5a8a74",
+   "topic": "T054",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "1d8c6c5b7fe0325e1bdb9a589c5584b0aa19e6f3a81370c863da8671b919ba97",
+   "topic": "T034",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "1f125bac5dbd0c9e9fbd64caa6e70540622747a8506b4e08c163487ac9f794ad",
+   "topic": "T040",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "20dbd5b4f5e02f252290f865f533908408fdf2b613d888b5a7e29a4416579397",
+   "topic": "T064",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "2121662d41c4709ff0e07df95f0318a26c6397845c7c057677f30aa1cc0b97dc",
+   "topic": "T014",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "25cae490dcf3430aacd995c8f1c401f625e94e2f8a3747bc4a1d9525c867203f",
+   "topic": "T005",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "2699b0fe444477419652614dd873d2b3e439bd41afefabfab3f1deaa0ccb7ba7",
+   "topic": "T025",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "27e0a8ea86bd64eb2510e2c01f6b4cba05897add4f2e6bb528acda304b9d5c1b",
+   "topic": "T046",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "2f306337e3084bef6c7490f2f4b206fc75b6137fc4ef77be383d2f17153b28cd",
+   "topic": "T004",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "30d1aaecd5e65dfcb52b3ee45b61ca303cf8cf75b712f86d92681a5c7d7b36de",
+   "topic": "T044",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "32d221465d6e907f2eb242cf7765eaa18e5234df079e63d3f41b5fb4628d7a2d",
+   "topic": "T045",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "37765286a2eadcf05934a758abcfd585176529c26a5b000909a62b5d6f10b94d",
+   "topic": "T043",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "379c27499100a182ce812d7762a11638291a744b98c1ebe9637bc3d0354cb50a",
+   "topic": "T056",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "3a2610bb009eeeea5e4674cd4a3c0e2d78d7a707a33d45ad144d4fb3960cad3d",
+   "topic": "T053",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "3c5f02e4d2037801ac6896345fa1c1d3cfbc0a151aaa53e72c6bdc54e71bf5ae",
+   "topic": "T021",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "3c74fdfc065983c51a3ce954c4946a56c980615a0976fd5e5788d7c14c037200",
+   "topic": "T061",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "3ccf7b1cd093f4a3d40b86575d1426a98cb2db598edfd43737e0bd50fc3edac3",
+   "topic": "T064",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "4173d4a5d58d89fe6d0cf61d7db4229a45fd6bbae52161bc7f1f999243344555",
+   "topic": "T008",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "41b35261cf6ddf7048660c9533cb2887fb61d6aad6cc02398d0a0949d1f57d1a",
+   "topic": "T030",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "41d7174ffc6263b849a03b0abe1adc25b8a73c2802eb9b85a48a5084380d77b5",
+   "topic": "T065",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "42134a0a8b7f2ba5d3410746bdbf472bb2a9eb21db5bf674d912675d6c25c705",
+   "topic": "T011",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "43dbefaca2d66d85d7499271754394705b74a24602872a316c1caa1085c85a71",
+   "topic": "T026",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "4811603fb99869b70091e7c0dcee963689881afc384fda0123719aef891d191a",
+   "topic": "T022",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "482123436e669bb0b3edd260e428bd33abff5576d83bf4ee791a5e13bb0ee3e5",
+   "topic": "T058",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "4908a5ae4029de49a9ee28cf5ef345898c7b9208b187043371e807962eaad332",
+   "topic": "T034",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "4a6f9701f86d873aa930d8cbd85d65c86c87c66a0332e49bc99d9c37173697fa",
+   "topic": "T032",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "4bd27ba378d82af89e3ec17a2d4c9f45291ddd0b1a36c4f080be3435ffb65042",
+   "topic": "T059",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "4d67c79a7bfc7c3a8ba3a14b7194e11bbd3e3052ea4b24d95e231fab6058f471",
+   "topic": "T016",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "4e22907389db3feda255820920c6f0a826fbb040087550c499ad93767fe40f38",
+   "topic": "T001",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "505639e45993a9cfd8dd20eee67bca4b7382cafd2bd412bd78dd521e1f7aab4f",
+   "topic": "T007",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "518f0d20536a32fcebc63fc88551198a656ebc409f2280b0ad13805a83e3d826",
+   "topic": "T039",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "529820c560b09efd87f3fa14ebea0426aba18b1549fb2dd1a196c3e1c657374e",
+   "topic": "T060",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "58b4d83393bd52504b2fc16d5aef297f749c5d8de0c50c40c39fedbc52bbf9cf",
+   "topic": "T021",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "5912e3ad6d2fb6e9268beb026834cd974e934040a99007467f6fc780424c33e3",
+   "topic": "T020",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "599876891972081db1df16a2cc4724047bae2df33c988d909531e63cdd0de406",
+   "topic": "T023",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "59e5ed05d9dccd6ff0b5d5a92efc361f88ad03888c9c76456f87e1910c233a7d",
+   "topic": "T069",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "5c16f91ac1d111bb1ddefc714a45765c64ce4bb62ff656233ce3ca8a034b1d36",
+   "topic": "T027",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "5cb747f30e25a4e669ee54e94ab879102554786afd2383622e3d12303e844c60",
+   "topic": "T052",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "5d2748748625624463aa89f7c846f9635ee9cf1b40c6da642a68c90521617090",
+   "topic": "T055",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "5dfb1252c306da0cac4653641e6fe42e99413c1591411ff3a36e96238782ec82",
+   "topic": "T063",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "636406af9e57ac8d86a8b98b1d356763cca25cfd6f2eba157b73257eb713dfe6",
+   "topic": "T028",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "63b7008e4c24fad6f7cf58b94d3b821cdf01865d0714208498702f94cf72ea70",
+   "topic": "T060",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "63c2757eb063b93cab48bb34a45f72ffaafcd380b4f29ce9f592c116f0876db8",
+   "topic": "T044",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "645a17fa41212928d20d32de265db74ba8fe7802688b54d775b70c922d46b3ae",
+   "topic": "T019",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "65c7eba6c60d19fcdf4b2c644acfb7ef2da670a1f1a20dfe89614c0ea1f433dc",
+   "topic": "T033",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "662979b22f31bc1c2b18f24d5b7183d4cd3cc66cfb5f3e8583afb378d3b4f5d9",
+   "topic": "T011",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "66e8d31d568c5b7174f213d27dbd141ec3ed65074c62946d43e2c1d2e65b5ef5",
+   "topic": "T018",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "67d52e213198e3423a9b30e8f31f3c0d69fcec0efe066115245bdf704fbb45c4",
+   "topic": "T047",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "6844d88762f32acd043eb55cc8a5373f6224d90a8e3938a624642ff640b0bd6a",
+   "topic": "T068",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "68a9623f3d4d9f90e710d84f63f38259fd51e78ac362d2a269179559b2023399",
+   "topic": "T036",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "69ce75941acc2a34ee0a48ff6c70597eb02bccadc12a2378da6e744e6622ff0b",
+   "topic": "T015",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "6a2db2eb6589fb84a8d0eec5b2bb2b2bbd855e75bb266c117c6cd709c2d56d87",
+   "topic": "T066",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "6a41dd5be8b4f47fa7fd2f2c68320507dc9199cef7d38fcfa888682970b84689",
+   "topic": "T048",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "6a9aac8f52998f3caaa26e16f7fbae7e9f6a3d08be35c92caa5aa5f98eb1077a",
+   "topic": "T028",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "6edba9aa52c7f99cb5c3b576f3b0e353671b7ade579e0e89414689bc901553af",
+   "topic": "T068",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "70619d6c5e3ff0fb91a0f39e56b9b41c192caf5a7f23abdcdd3c9a4924a75c65",
+   "topic": "T030",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "725ae103f58cac701a9e44a6b5df31d0facfaaa8418f4e178d473e5d2e47413f",
+   "topic": "T004",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "73490f7326f59f87231da14a53ca4604665d25a4f35132cfb7c64a13b6b3e115",
+   "topic": "T061",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "76c16e293337d7a193f00cc82714072f8bdec4541fc7e718c03991c163d1f84f",
+   "topic": "T064",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "77e2cfbb2d93c2e1cca321691b949b165e36aa5f422369b6a96481e6c3124fc6",
+   "topic": "T042",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "787dd5054b992bb5712b019f7dbe6283e4155990060f115d685743d8703fffbc",
+   "topic": "T049",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "7aed258dc0198ebec59c0791809d1b8acb13ef936d6686f192c030889a9b666c",
+   "topic": "T008",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "7b98f123c788829f4a27eb64bff9c44f74d381929057c98ba53aad5680636951",
+   "topic": "T031",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "7ba6db8b3a0061ef60687b8584c68eaa2905d6b63ca8ca925a719b1e89d28fad",
+   "topic": "T065",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "844d4e8273779cfdd914e7169dae2bcf12c8e2a24f06ba33319ec4df879da1cc",
+   "topic": "T009",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "86ef06b5f9583da71fde3518ac811c6a738e22dd624aea7ca8341ca799665d60",
+   "topic": "T043",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "878a53c00375b2f3e18a4d7c4441579864a99a1c134f0dfe5d691a97cf7c74cd",
+   "topic": "T066",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "89d3255575dba9ebbdcedd340b8fcbcc9c5aec6a7f360e011459b84b09e009cc",
+   "topic": "T024",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "8aa626406c360190b46fa6807bb6a7804a664391c65b2f0df45282ad023b0de5",
+   "topic": "T002",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "8bac7243067b9769d75c43fdd9e926f3397224f2254f4953e841a26553dc9968",
+   "topic": "T037",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "8dd128aecc8b6df3a34e07716ed2ec4e334ca3735897146ea454f13576a44dc6",
+   "topic": "T010",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "8f4b93d7b74ff08782cb00e16bc6e1b1d29ab4cfbbeccae89360a9c7f855e6c7",
+   "topic": "T020",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "936ff073740b8d4950dc0900930095cfb35fdca07934cbc55f41414541c1f920",
+   "topic": "T039",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "93a289c626b5e1ebe12ecd56436d2dba6aa915c0040543ecf7816f2a71021547",
+   "topic": "T006",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "93d02431f386dc8e90abf5bb557bac945c5c135a16f4d2e565da2d2ef16fedc1",
+   "topic": "T052",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "96140acf1685474337d5bca0201cce3279a11e184eb8314e1e472e18614087ac",
+   "topic": "T034",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "96b739367a6c8515a85790f814d56d3337dde4b266ca80dfd3df09947320b658",
+   "topic": "T017",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "97a12a533430d04266ba194da7dccd84fb3367884c4fd0d8d6aaf886a0613659",
+   "topic": "T047",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "9831fa57b346c30158de372ffa4cf92818a2036ead422b600e150151bfdf9d03",
+   "topic": "T063",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "9ccac92c1affd1ffe9e5240bdcd33fe1f7a5815034fd3dfae4470984c1e4b22a",
+   "topic": "T003",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "a2830a728e2b4a3c9d92f27ac8585ba9bd8ed095dc89e5dd8c28989be4077810",
+   "topic": "T049",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "a2bfde4b0e2e3bde196d758e51459cf64010b5a6a376559f95091bc310664909",
+   "topic": "T023",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "a3dad324aa903da6f8daf5c06d10f44ae2019b9618bd8ab7771540165d5b90ca",
+   "topic": "T016",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "a401b6006393118d16f88c3bc558cbf5678f209ac606dcf9a0adeefb65fc24d4",
+   "topic": "T015",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "a4341fcaa4c3413afcec5a4849a641da4426b88e683915fecd51bc5c398f61de",
+   "topic": "T046",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "a4b261caceee8adaeed1a30656dbbc7f766e3ef0e6f2302aa303dff2705bb8c1",
+   "topic": "T035",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "a5c33810a34c153bb3bdeef2f5ae7681579d5c771bc557712af0487cae01fadb",
+   "topic": "T062",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "aabbdda5a66645aa2f1858e3a799eb17fc411ad9767aff5f34159d95422b7d73",
+   "topic": "T014",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "ab2f95ad15ff8df32c377441ac46bc4a1703bef53b3bd2b6c2baa257e69147c6",
+   "topic": "T003",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "ad0b392d7b94b806576e98774d0eb2411ab7146350212c356b0a691f05fa2568",
+   "topic": "T006",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "b07d36e0200f37787605e30bfc375098e707ea8be7b5444e567f425bba1f7a38",
+   "topic": "T017",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "b0a234a276a91c20bb67379f4ff030fb430d7692cdb2d0571bec52db6591d223",
+   "topic": "T016",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "b1320ff9a7501c6fcc1ca9629eb4f58f468d5ea1c9af30395ced88fa36edb6f8",
+   "topic": "T070",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "b17c7523874358e47fe492fb12f02256bb5bd91a217e82106cf73632dc7d8cac",
+   "topic": "T006",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "b24fc85f6e603be1d894a5c2260f16c052ad1f55e1335ee0a773059edc414beb",
+   "topic": "T031",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "b37f90e1b1b2725fd4a6f0d46a1cb3093b564a8ddfd61a035247ba4255a97948",
+   "topic": "T041",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "b4c1c84d60ec7f9400acd7a25706a5aebbd842abd159c88a8b42935db600b70b",
+   "topic": "T029",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "b56c111c06b5f37438d6169d6f4d8d5bffe2647f3b7fd28d5e562acee50d8501",
+   "topic": "T038",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "b67d89b49cf5adb580a0d97701f1265c015011497a582eff9cab1c10a8870471",
+   "topic": "T037",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "b6d148358231e410e6582e102f652d257cf820695540407ae610d2b3e325cfe2",
+   "topic": "T059",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "b7cb8d7d2a043a295a00fee7e7ceb6739222b1a5aebd4ba285582fbef7d0efd0",
+   "topic": "T019",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "ba7eb57d1f1e49c2de59a6eb500a30611b57b95eecbca43e147ceae9e5decd90",
+   "topic": "T013",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "c0aabcc40adcc002ef354911dfb9f28a4414972eaf500c21cc19d292c5aa456f",
+   "topic": "T044",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "c16ef960875e9202a385c81c0eb6c25f34ab1c0e639a847e2a04dc91f6eefde8",
+   "topic": "T059",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "c2a62ccd04e2450c9c9e78cb8d7e2d6ec3229daf4f94c2e50afef9945b91d742",
+   "topic": "T001",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "c36e20b2312468d24907b03c9f4b3779e373110b63180a2ad44d723a4803c02d",
+   "topic": "T045",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "c448b324857dc2bd1d2eb4b01f51e6046d3b1974b2d5bc821dba80662e33a72b",
+   "topic": "T024",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "c4c7e96d7710b095dd7c49c46a723c7b0c269c98a0ed79aa125954e3641e0e9b",
+   "topic": "T050",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "c8071b1769eec34a36a58bd1c2e1564736bfbcc005848c1a6bbb6bcaa8ba6f1f",
+   "topic": "T007",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "c9a1dcb4be5323afe06d0da3e222107fae7956c578d51c0cec41101232ada97e",
+   "topic": "T038",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "cb9cc9f546285859c5ce63649f6758245b84d6f3690934327bd52b1a0e8a179f",
+   "topic": "T021",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "cd5342bcfa72d97d680a7a91fb14eabf007518a5575cc69d37ad5a04aa848a20",
+   "topic": "T027",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "ce4990c2ffa3d5203f26bca6e275fab3dd1355de3e558856bf00ca1feaf43534",
+   "topic": "T010",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "d32c159d27aef27237e4940d07f6ed8fb9ea5269f6f26cc7783f3fad648af88f",
+   "topic": "T036",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "d82eb9aaf4cd01445bd020bff5fd41e7d27847bb2ce9ef619606a57f5634a25b",
+   "topic": "T058",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "d9dc6df6916a3be0d5d26e4ca987e674a345e2f407c55c29c7536d25b873696a",
+   "topic": "T050",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "da9d3eadf2174bcebdae6ed3ceb0ef5bb66a0772a12d659b9f744d2aaaf05df1",
+   "topic": "T009",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "dab83ce8b128918255bafb3d141884bf8555ee77725baf11844253185c36786f",
+   "topic": "T053",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "dad2d87d79586ee46241113ecd8de19361988ad817cf2a80940f7251a2870a49",
+   "topic": "T031",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "e1d045dd6539a4cafcbbb7fa2f9c5ebc1994c669413af84581cf367061d31f2f",
+   "topic": "T002",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "e23e8c27e72a29b64b9b49ce08cafc38dee00745ff9074bfa5daf63dca191607",
+   "topic": "T055",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "e34bbd7703bc0ce06431705b2f12e9862ddf4618fb901a8c22f4ec563e5c833d",
+   "topic": "T011",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "e49516766221bc2e7d7e7ee3306fa22825709d4a231a4d526ee1617990ba161f",
+   "topic": "T051",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "e64d2369fa1322561726692f84ccd5e228d12045bc2be43c6d12be49a62f89ce",
+   "topic": "T012",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "e85061c5cd912d26d2dc5fdf8916cf0f05f1d3840ee1791aa32718fd1c80ff67",
+   "topic": "T040",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "ed12f25438d0af3ee38091c2f21f62889950e3bd79c968719d93e222edefaa5e",
+   "topic": "T067",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "ee73d4d35b5acea98f61aa09cdb91f6dc46d71619074f855cd4a64a37ba20930",
+   "topic": "T033",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "ef9f8c11708105bdcb56877e199a5cd2cd991d0a53fdc069fb6522aac440d4fe",
+   "topic": "T042",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "f022e56c5e87251d061d078630f0ef3b5efe712b4b3f11db43b59ee88ecaffee",
+   "topic": "T035",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "f16fedb689b74a6368b1783341b1461a91fc2fe4fcb6d44756ac4bf8cea6df43",
+   "topic": "T005",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "f1c0a2cb4eabb3631b414aad1d90bc6c627435a01b60f39128d546f7f4ad33e4",
+   "topic": "T054",
+   "version": "V2",
+   "cell": "A",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "f683eb25ae587f512c926c7d29fa1c79de379af3f57a3d6a30ab193e2a722876",
+   "topic": "T069",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "fa067f5dd6cebe0158a8ca463545dc33d9b07e72259447b4478d76e8b2203c96",
+   "topic": "T048",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "fa13c6d6914b844b1341f94f8a01057f228dd9350ebc1074360741cdda797b9d",
+   "topic": "T026",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "fa8df32115e5a37d2962c3926b5df93d8419dee97c990e9063cb5bac3d827809",
+   "topic": "T012",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "fcbd091c12d4aec97e3d258b8f46c36928dd058ad2a8aa19ee4f76d6e9ba13de",
+   "topic": "T057",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "fda3cb2499b649b5e701e226af3fce9f56989d492c28d22920c0bbf547a6fbaa",
+   "topic": "T013",
+   "version": "V2",
+   "cell": "S",
+   "authorship": "chatgpt-assisted"
+  },
+  {
+   "leaf": "fdee3fabcf44dcc7e19c12cf061b4ea8ce43b7fdc4cd9d3205dbbf47ee92ec45",
+   "topic": "T067",
+   "version": "V3",
+   "cell": "BORDERLINE",
+   "authorship": "unassisted"
+  },
+  {
+   "leaf": "fdf9a84f2ad2820101349d2d46b5a95e750f0f629143a54ee80bc0546dfbc931",
+   "topic": "T039",
+   "version": "V1",
+   "cell": "SOUND",
+   "authorship": "claude-assisted"
+  },
+  {
+   "leaf": "fede511b906ece3d46e995ce2b0476099479096269ef79178318c4e7edb4e39f",
+   "topic": "T025",
+   "version": "V2",
+   "cell": "E",
+   "authorship": "chatgpt-assisted"
+  }
+ ],
+ "draw": [
+  "41d7174ffc6263b849a03b0abe1adc25b8a73c2802eb9b85a48a5084380d77b5",
+  "4a6f9701f86d873aa930d8cbd85d65c86c87c66a0332e49bc99d9c37173697fa",
+  "482123436e669bb0b3edd260e428bd33abff5576d83bf4ee791a5e13bb0ee3e5",
+  "c0aabcc40adcc002ef354911dfb9f28a4414972eaf500c21cc19d292c5aa456f",
+  "379c27499100a182ce812d7762a11638291a744b98c1ebe9637bc3d0354cb50a",
+  "3ccf7b1cd093f4a3d40b86575d1426a98cb2db598edfd43737e0bd50fc3edac3",
+  "c9a1dcb4be5323afe06d0da3e222107fae7956c578d51c0cec41101232ada97e",
+  "a4341fcaa4c3413afcec5a4849a641da4426b88e683915fecd51bc5c398f61de",
+  "2f306337e3084bef6c7490f2f4b206fc75b6137fc4ef77be383d2f17153b28cd",
+  "f16fedb689b74a6368b1783341b1461a91fc2fe4fcb6d44756ac4bf8cea6df43",
+  "b67d89b49cf5adb580a0d97701f1265c015011497a582eff9cab1c10a8870471",
+  "08f6f123240c1981e92ff6151ec5b88f7603f46666de410d1d46a0957a23248f",
+  "fda3cb2499b649b5e701e226af3fce9f56989d492c28d22920c0bbf547a6fbaa",
+  "7aed258dc0198ebec59c0791809d1b8acb13ef936d6686f192c030889a9b666c",
+  "a5c33810a34c153bb3bdeef2f5ae7681579d5c771bc557712af0487cae01fadb",
+  "d32c159d27aef27237e4940d07f6ed8fb9ea5269f6f26cc7783f3fad648af88f",
+  "5cb747f30e25a4e669ee54e94ab879102554786afd2383622e3d12303e844c60",
+  "6a2db2eb6589fb84a8d0eec5b2bb2b2bbd855e75bb266c117c6cd709c2d56d87",
+  "58b4d83393bd52504b2fc16d5aef297f749c5d8de0c50c40c39fedbc52bbf9cf",
+  "9ccac92c1affd1ffe9e5240bdcd33fe1f7a5815034fd3dfae4470984c1e4b22a",
+  "101bb5dcaae6ff7100752ad783250d0cf3a6a87dc62ec34793a33b869887ce95",
+  "32d221465d6e907f2eb242cf7765eaa18e5234df079e63d3f41b5fb4628d7a2d",
+  "5912e3ad6d2fb6e9268beb026834cd974e934040a99007467f6fc780424c33e3",
+  "0349900b53550f57381bd69ec71513e0b424aa6e374105011114947fc29dc358",
+  "d9dc6df6916a3be0d5d26e4ca987e674a345e2f407c55c29c7536d25b873696a",
+  "96b739367a6c8515a85790f814d56d3337dde4b266ca80dfd3df09947320b658",
+  "77e2cfbb2d93c2e1cca321691b949b165e36aa5f422369b6a96481e6c3124fc6",
+  "ce4990c2ffa3d5203f26bca6e275fab3dd1355de3e558856bf00ca1feaf43534",
+  "a4b261caceee8adaeed1a30656dbbc7f766e3ef0e6f2302aa303dff2705bb8c1",
+  "fa067f5dd6cebe0158a8ca463545dc33d9b07e72259447b4478d76e8b2203c96",
+  "844d4e8273779cfdd914e7169dae2bcf12c8e2a24f06ba33319ec4df879da1cc",
+  "ee73d4d35b5acea98f61aa09cdb91f6dc46d71619074f855cd4a64a37ba20930",
+  "dad2d87d79586ee46241113ecd8de19361988ad817cf2a80940f7251a2870a49",
+  "e64d2369fa1322561726692f84ccd5e228d12045bc2be43c6d12be49a62f89ce",
+  "3a2610bb009eeeea5e4674cd4a3c0e2d78d7a707a33d45ad144d4fb3960cad3d",
+  "cd5342bcfa72d97d680a7a91fb14eabf007518a5575cc69d37ad5a04aa848a20",
+  "c16ef960875e9202a385c81c0eb6c25f34ab1c0e639a847e2a04dc91f6eefde8",
+  "fa13c6d6914b844b1341f94f8a01057f228dd9350ebc1074360741cdda797b9d",
+  "b7cb8d7d2a043a295a00fee7e7ceb6739222b1a5aebd4ba285582fbef7d0efd0",
+  "02f87b12901ae8dda3f34ca6ffd6776ec0ce2e153b7952051dd6a92c2ec9031e",
+  "a3dad324aa903da6f8daf5c06d10f44ae2019b9618bd8ab7771540165d5b90ca",
+  "63b7008e4c24fad6f7cf58b94d3b821cdf01865d0714208498702f94cf72ea70",
+  "8aa626406c360190b46fa6807bb6a7804a664391c65b2f0df45282ad023b0de5",
+  "69ce75941acc2a34ee0a48ff6c70597eb02bccadc12a2378da6e744e6622ff0b",
+  "66e8d31d568c5b7174f213d27dbd141ec3ed65074c62946d43e2c1d2e65b5ef5",
+  "42134a0a8b7f2ba5d3410746bdbf472bb2a9eb21db5bf674d912675d6c25c705",
+  "5d2748748625624463aa89f7c846f9635ee9cf1b40c6da642a68c90521617090",
+  "70619d6c5e3ff0fb91a0f39e56b9b41c192caf5a7f23abdcdd3c9a4924a75c65",
+  "a2bfde4b0e2e3bde196d758e51459cf64010b5a6a376559f95091bc310664909",
+  "b17c7523874358e47fe492fb12f02256bb5bd91a217e82106cf73632dc7d8cac",
+  "636406af9e57ac8d86a8b98b1d356763cca25cfd6f2eba157b73257eb713dfe6",
+  "518f0d20536a32fcebc63fc88551198a656ebc409f2280b0ad13805a83e3d826",
+  "a2830a728e2b4a3c9d92f27ac8585ba9bd8ed095dc89e5dd8c28989be4077810",
+  "1f125bac5dbd0c9e9fbd64caa6e70540622747a8506b4e08c163487ac9f794ad"
+ ]
+}

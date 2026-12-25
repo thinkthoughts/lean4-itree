@@ -35,6 +35,8 @@ For attempt t = 0, 1, 2, …, 9999, with no topic used at the start of an attemp
 
 The first successful attempt is the draw.
 
+**Freedom.** At the commitment the program repeats the selection for the 600 trial numbers `sha256("accal/trial/2\n" + i)`, i = 0 … 599, used as seeds, and lists the versions that none of them selects. A scored pool with such versions is refused.
+
 ## Order
 
 Selected items are sorted by `sha256("accal/order/2\n" + seed + "\n" + leaf)`, ascending, and named `Q01`, `Q02`, …. This step needs no secret, so anybody can check it when the round opens.

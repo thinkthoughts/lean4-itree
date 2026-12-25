@@ -1,0 +1,70 @@
+{
+ "format": "rlt-ac-001b-r1/controls/1",
+ "registered": "2026-12-24, after the first run of the 119 registered controls, before the corrections",
+ "origin": "result of R07 and the developer's own review",
+ "controls": [
+  {
+   "id": "R10",
+   "group": "2 serialization and reproduction",
+   "case": "pool with no spare topics: versions that no random number can select",
+   "expected": "reported at the commitment: 8 undrawable versions"
+  },
+  {
+   "id": "R11",
+   "group": "2 serialization and reproduction",
+   "case": "scored pool of the pilot's size without spare topics; the same with spares",
+   "expected": "POOL_TOO_TIGHT; ACCEPTED",
+   "mandatory": true
+  },
+  {
+   "id": "H16",
+   "group": "4 authorship and dependence",
+   "case": "model reviewer for whom the custodian answers",
+   "expected": "ROLE_CONFLICT",
+   "mandatory": true
+  },
+  {
+   "id": "H17",
+   "group": "4 authorship and dependence",
+   "case": "model reviewer for whom the other reviewer answers",
+   "expected": "REVIEWS_NOT_SEPARATE",
+   "mandatory": true
+  },
+  {
+   "id": "T12",
+   "group": "5 observation, identity, isolation",
+   "case": "response metadata that never name the stated model",
+   "expected": "IDENTITY_EVIDENCE",
+   "mandatory": true
+  },
+  {
+   "id": "E13",
+   "group": "7 anchors and ledger",
+   "case": "scored round: random number while POOL is unanchored; then with its anchor",
+   "expected": "ANCHOR_REQUIRED; ACCEPTED",
+   "mandatory": true
+  }
+ ],
+ "mutants": [
+  {
+   "id": "M29",
+   "change": "responsible persons left out of role conflicts",
+   "must_break": "H16"
+  },
+  {
+   "id": "M30",
+   "change": "pool freedom not checked",
+   "must_break": "R11"
+  },
+  {
+   "id": "M31",
+   "change": "model name not looked up in the metadata",
+   "must_break": "T12"
+  },
+  {
+   "id": "M32",
+   "change": "anchor before the random number not required",
+   "must_break": "E13"
+  }
+ ]
+}

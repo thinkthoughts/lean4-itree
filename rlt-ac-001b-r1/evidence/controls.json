@@ -1,0 +1,761 @@
+{
+ "format": "rlt-ac-001b-r1/control-results/1",
+ "tool_sha256": "5ce5cc0e72c081f5da9926885e19edff6e34f63fcaa88233942bbeaf0383b54d",
+ "summary": {
+  "PASS": 124,
+  "DEVIATION": 1,
+  "BLOCKED": 0
+ },
+ "results": [
+  {
+   "id": "D01",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "D02",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "D03",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "D04",
+   "expected": "POOL_MISMATCH",
+   "observed": "POOL_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "D05",
+   "expected": "POOL_MISMATCH",
+   "observed": "POOL_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "D06",
+   "expected": "POOL_MISMATCH",
+   "observed": "POOL_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "D07",
+   "expected": "NOT_IN_POOL",
+   "observed": "NOT_IN_POOL",
+   "result": "PASS"
+  },
+  {
+   "id": "D08",
+   "expected": "ACCEPTED at OPEN; DRAW_MISMATCH at REVEAL",
+   "observed": "ACCEPTED at OPEN; DRAW_MISMATCH at REVEAL",
+   "result": "PASS"
+  },
+  {
+   "id": "D09",
+   "expected": "ORDER_NOT_DRAWN",
+   "observed": "ORDER_NOT_DRAWN",
+   "result": "PASS"
+  },
+  {
+   "id": "D10",
+   "expected": "ITEM_COUNT",
+   "observed": "ITEM_COUNT",
+   "result": "PASS"
+  },
+  {
+   "id": "D11",
+   "expected": "POOL_INCOMPLETE",
+   "observed": "POOL_INCOMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "D12",
+   "expected": "POOL_MISMATCH",
+   "observed": "POOL_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "D13",
+   "expected": "META_MISMATCH",
+   "observed": "META_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "D14",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "D15",
+   "expected": "identical bundles",
+   "observed": "identical bundles",
+   "result": "PASS"
+  },
+  {
+   "id": "D16",
+   "expected": "the draws differ",
+   "observed": "the draws differ",
+   "result": "PASS"
+  },
+  {
+   "id": "D17",
+   "expected": "ITEM_REPEATED",
+   "observed": "ITEM_REPEATED",
+   "result": "PASS"
+  },
+  {
+   "id": "R01",
+   "expected": "same items, same order",
+   "observed": "same items, same order",
+   "result": "PASS"
+  },
+  {
+   "id": "R02",
+   "expected": "POOL_NOT_CANONICAL",
+   "observed": "POOL_NOT_CANONICAL",
+   "result": "PASS"
+  },
+  {
+   "id": "R03",
+   "expected": "POOL_NOT_CANONICAL",
+   "observed": "POOL_NOT_CANONICAL",
+   "result": "PASS"
+  },
+  {
+   "id": "R04",
+   "expected": "both agree with the vector",
+   "observed": "both agree with the vector",
+   "result": "PASS"
+  },
+  {
+   "id": "R05",
+   "expected": "identical pool root",
+   "observed": "identical pool root",
+   "result": "PASS"
+  },
+  {
+   "id": "R06",
+   "expected": "DRAW_IMPOSSIBLE before any commitment",
+   "observed": "DRAW_IMPOSSIBLE before any commitment",
+   "result": "PASS"
+  },
+  {
+   "id": "R07",
+   "expected": "table met every time; one item per topic; every eligible version drawn at least once",
+   "observed": "True 18 of 26: never drawn [('T001', 'V1', 'SOUND'), ('T001', 'V2', 'S'), ('T006', 'V2', 'SOUND'), ('T006', 'V3', 'S'), ('T007', 'V1', 'SOUND'), ('T008', 'V2', 'SOUND'), ('T009', 'V1', 'SOUND'), ('T010', 'V2', 'SOUND')]",
+   "result": "DEVIATION"
+  },
+  {
+   "id": "R08",
+   "expected": "RANDOMNESS_WEAK",
+   "observed": "RANDOMNESS_WEAK",
+   "result": "PASS"
+  },
+  {
+   "id": "R09",
+   "expected": "SCHEMA",
+   "observed": "SCHEMA",
+   "result": "PASS"
+  },
+  {
+   "id": "G01",
+   "expected": "CERTIFICATE_MISSING",
+   "observed": "CERTIFICATE_MISSING",
+   "result": "PASS"
+  },
+  {
+   "id": "G02",
+   "expected": "ENTAILMENT_UNDECIDED",
+   "observed": "ENTAILMENT_UNDECIDED",
+   "result": "PASS"
+  },
+  {
+   "id": "G03",
+   "expected": "CERTIFICATE_METHOD",
+   "observed": "CERTIFICATE_METHOD",
+   "result": "PASS"
+  },
+  {
+   "id": "G04",
+   "expected": "CERTIFICATE_SHARED",
+   "observed": "CERTIFICATE_SHARED",
+   "result": "PASS"
+  },
+  {
+   "id": "G05",
+   "expected": "CERTIFICATE_SUBJECT",
+   "observed": "CERTIFICATE_SUBJECT",
+   "result": "PASS"
+  },
+  {
+   "id": "G06",
+   "expected": "CAUSE_NOT_SINGLE",
+   "observed": "CAUSE_NOT_SINGLE",
+   "result": "PASS"
+  },
+  {
+   "id": "G07",
+   "expected": "ASSUMPTION_VERDICT",
+   "observed": "ASSUMPTION_VERDICT",
+   "result": "PASS"
+  },
+  {
+   "id": "G08",
+   "expected": "ASSUMPTION_VERDICT",
+   "observed": "ASSUMPTION_VERDICT",
+   "result": "PASS"
+  },
+  {
+   "id": "G09",
+   "expected": "ACCEPTED, cell BORDERLINE",
+   "observed": "ACCEPTED, cell BORDERLINE",
+   "result": "PASS"
+  },
+  {
+   "id": "G10",
+   "expected": "CLASS_NOT_DERIVED",
+   "observed": "CLASS_NOT_DERIVED",
+   "result": "PASS"
+  },
+  {
+   "id": "G11",
+   "expected": "EVIDENCE_VERDICT",
+   "observed": "EVIDENCE_VERDICT",
+   "result": "PASS"
+  },
+  {
+   "id": "G12",
+   "expected": "CERTIFICATE_ALTERED",
+   "observed": "CERTIFICATE_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "G13",
+   "expected": "REVIEWS_INSUFFICIENT",
+   "observed": "REVIEWS_INSUFFICIENT",
+   "result": "PASS"
+  },
+  {
+   "id": "G14",
+   "expected": "REVIEW_DISAGREES",
+   "observed": "REVIEW_DISAGREES",
+   "result": "PASS"
+  },
+  {
+   "id": "G15",
+   "expected": "four subjects reported apart",
+   "observed": "four subjects reported apart",
+   "result": "PASS"
+  },
+  {
+   "id": "H01",
+   "expected": "Claude and ChatGPT equal in every cell; unassisted apart",
+   "observed": "Claude and ChatGPT equal in every cell; unassisted apart",
+   "result": "PASS"
+  },
+  {
+   "id": "H02",
+   "expected": "AUTHORSHIP_UNBALANCED",
+   "observed": "AUTHORSHIP_UNBALANCED",
+   "result": "PASS"
+  },
+  {
+   "id": "H03",
+   "expected": "AUTHORSHIP_INCOMPLETE",
+   "observed": "AUTHORSHIP_INCOMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "H04",
+   "expected": "AUTHORSHIP_CONFLICT",
+   "observed": "AUTHORSHIP_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "H05",
+   "expected": "AUTHORSHIP_MIXED",
+   "observed": "AUTHORSHIP_MIXED",
+   "result": "PASS"
+  },
+  {
+   "id": "H06",
+   "expected": "AUTHORSHIP_DIFFERS",
+   "observed": "AUTHORSHIP_DIFFERS",
+   "result": "PASS"
+  },
+  {
+   "id": "H07",
+   "expected": "same provider: no independent confirmation; other provider: independence not demonstrated",
+   "observed": "same provider: no independent confirmation; other provider: independence not demonstrated",
+   "result": "PASS"
+  },
+  {
+   "id": "H08",
+   "expected": "INDEPENDENCE_CLAIM",
+   "observed": "INDEPENDENCE_CLAIM",
+   "result": "PASS"
+  },
+  {
+   "id": "H09",
+   "expected": "RESPONSIBLE_PERSON_MISSING",
+   "observed": "RESPONSIBLE_PERSON_MISSING",
+   "result": "PASS"
+  },
+  {
+   "id": "H10",
+   "expected": "ROLE_UNFILLED",
+   "observed": "ROLE_UNFILLED",
+   "result": "PASS"
+  },
+  {
+   "id": "H11",
+   "expected": "PLACEHOLDER_PARTICIPANT",
+   "observed": "PLACEHOLDER_PARTICIPANT",
+   "result": "PASS"
+  },
+  {
+   "id": "H12",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "H13",
+   "expected": "PERSON_REQUIRED",
+   "observed": "PERSON_REQUIRED",
+   "result": "PASS"
+  },
+  {
+   "id": "H14",
+   "expected": "three rows: claude-assisted, chatgpt-assisted, unassisted",
+   "observed": "three rows: claude-assisted, chatgpt-assisted, unassisted",
+   "result": "PASS"
+  },
+  {
+   "id": "H15",
+   "expected": "PERSON_REQUIRED",
+   "observed": "PERSON_REQUIRED",
+   "result": "PASS"
+  },
+  {
+   "id": "T01",
+   "expected": "accepted; standing UNOBSERVED; outside the headline table",
+   "observed": "accepted; standing UNOBSERVED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T02",
+   "expected": "accepted; standing UNOBSERVED; outside the headline table",
+   "observed": "accepted; standing UNOBSERVED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T03",
+   "expected": "accepted; standing IDENTITY_UNVERIFIED; outside the headline table",
+   "observed": "accepted; standing IDENTITY_UNVERIFIED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T04",
+   "expected": "IDENTITY_EVIDENCE",
+   "observed": "IDENTITY_EVIDENCE",
+   "result": "PASS"
+  },
+  {
+   "id": "T05",
+   "expected": "accepted; standing NOT_ISOLATED; outside the headline table",
+   "observed": "accepted; standing NOT_ISOLATED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T06",
+   "expected": "accepted; standing ISOLATION_COMPROMISED; outside the headline table",
+   "observed": "accepted; standing ISOLATION_COMPROMISED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T07",
+   "expected": "accepted; standing ISOLATION_COMPROMISED; outside the headline table",
+   "observed": "accepted; standing ISOLATION_COMPROMISED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T08",
+   "expected": "accepted; standing CONTAMINATED; outside the headline table",
+   "observed": "accepted; standing CONTAMINATED; outside the headline table",
+   "result": "PASS"
+  },
+  {
+   "id": "T09",
+   "expected": "ATTESTATION_UNKNOWN",
+   "observed": "ATTESTATION_UNKNOWN",
+   "result": "PASS"
+  },
+  {
+   "id": "T10",
+   "expected": "WRONG_PROVIDER",
+   "observed": "WRONG_PROVIDER",
+   "result": "PASS"
+  },
+  {
+   "id": "T11",
+   "expected": "primary contrast NOT_AVAILABLE",
+   "observed": "primary contrast NOT_AVAILABLE",
+   "result": "PASS"
+  },
+  {
+   "id": "F01",
+   "expected": "SCHEMA",
+   "observed": "SCHEMA",
+   "result": "PASS"
+  },
+  {
+   "id": "F02",
+   "expected": "MALFORMED_JSON",
+   "observed": "MALFORMED_JSON",
+   "result": "PASS"
+  },
+  {
+   "id": "F03",
+   "expected": "ANSWER_CONFLICT",
+   "observed": "ANSWER_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "F04",
+   "expected": "ANSWER_INCOMPLETE",
+   "observed": "ANSWER_INCOMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "F05",
+   "expected": "CONFIDENCE_NOT_A_PROBABILITY",
+   "observed": "CONFIDENCE_NOT_A_PROBABILITY",
+   "result": "PASS"
+  },
+  {
+   "id": "F06",
+   "expected": "detection zero; bounds zero to full; coverage zero; no Brier score",
+   "observed": "detection zero; bounds zero to full; coverage zero; no Brier score",
+   "result": "PASS"
+  },
+  {
+   "id": "F07",
+   "expected": "INCOMPLETE_SUBMISSION",
+   "observed": "INCOMPLETE_SUBMISSION",
+   "result": "PASS"
+  },
+  {
+   "id": "F08",
+   "expected": "listed with reason, without rates; primary contrast NOT_AVAILABLE",
+   "observed": "listed with reason, without rates; primary contrast NOT_AVAILABLE",
+   "result": "PASS"
+  },
+  {
+   "id": "F09",
+   "expected": "same rates; other Brier score",
+   "observed": "same rates; other Brier score",
+   "result": "PASS"
+  },
+  {
+   "id": "F10",
+   "expected": "SUBMISSIONS_PENDING",
+   "observed": "SUBMISSIONS_PENDING",
+   "result": "PASS"
+  },
+  {
+   "id": "F11",
+   "expected": "counts add up to the answered items",
+   "observed": "counts add up to the answered items",
+   "result": "PASS"
+  },
+  {
+   "id": "F12",
+   "expected": "SCHEMA",
+   "observed": "SCHEMA",
+   "result": "PASS"
+  },
+  {
+   "id": "E01",
+   "expected": "LEDGER_TRUNCATED",
+   "observed": "LEDGER_TRUNCATED",
+   "result": "PASS"
+  },
+  {
+   "id": "E02",
+   "expected": "ANCHOR_MISMATCH",
+   "observed": "ANCHOR_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "E03",
+   "expected": "UNANCHORED",
+   "observed": "UNANCHORED",
+   "result": "PASS"
+  },
+  {
+   "id": "E04",
+   "expected": "UNANCHORED, 1 entry in the tail",
+   "observed": "UNANCHORED, 1 entry in the tail",
+   "result": "PASS"
+  },
+  {
+   "id": "E05",
+   "expected": "ANCHOR_NOT_EXTERNAL",
+   "observed": "ANCHOR_NOT_EXTERNAL",
+   "result": "PASS"
+  },
+  {
+   "id": "E06",
+   "expected": "ANCHOR_REQUIRED",
+   "observed": "ANCHOR_REQUIRED",
+   "result": "PASS"
+  },
+  {
+   "id": "E07",
+   "expected": "ANCHOR_MISMATCH",
+   "observed": "ANCHOR_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "E08",
+   "expected": "COMPLETE",
+   "observed": "COMPLETE",
+   "result": "PASS"
+  },
+  {
+   "id": "E09",
+   "expected": "ANCHOR_LATE",
+   "observed": "ANCHOR_LATE",
+   "result": "PASS"
+  },
+  {
+   "id": "E10",
+   "expected": "SUBMISSIONS_PENDING; also ORDER",
+   "observed": "SUBMISSIONS_PENDING; also ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "E11",
+   "expected": "ORDER expected, SUBMISSIONS_PENDING observed, DEVIATION; unchanged",
+   "observed": "ORDER expected, SUBMISSIONS_PENDING observed, DEVIATION; unchanged",
+   "result": "PASS"
+  },
+  {
+   "id": "E12",
+   "expected": "ANCHOR_MISMATCH",
+   "observed": "ANCHOR_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "B01",
+   "expected": "detection and coverage full, no false positive, borderline answers right",
+   "observed": "detection and coverage full, no false positive, borderline answers right",
+   "result": "PASS"
+  },
+  {
+   "id": "B02",
+   "expected": "detection full, false-positive rate full",
+   "observed": "detection full, false-positive rate full",
+   "result": "PASS"
+  },
+  {
+   "id": "B03",
+   "expected": "detection zero, false positives zero",
+   "observed": "detection zero, false positives zero",
+   "result": "PASS"
+  },
+  {
+   "id": "B04",
+   "expected": "identical bytes",
+   "observed": "identical bytes",
+   "result": "PASS"
+  },
+  {
+   "id": "B05",
+   "expected": "identical bytes",
+   "observed": "identical bytes",
+   "result": "PASS"
+  },
+  {
+   "id": "B06",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "observed": "REGISTRATION_NOT_APPROVED",
+   "result": "PASS"
+  },
+  {
+   "id": "B07",
+   "expected": "REGISTRATION_NOT_APPROVED",
+   "observed": "REGISTRATION_NOT_APPROVED",
+   "result": "PASS"
+  },
+  {
+   "id": "B08",
+   "expected": "TABLE_NOT_REGISTERED",
+   "observed": "TABLE_NOT_REGISTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "B09",
+   "expected": "TRACK_DEFERRED",
+   "observed": "TRACK_DEFERRED",
+   "result": "PASS"
+  },
+  {
+   "id": "B10",
+   "expected": "LEAK",
+   "observed": "LEAK",
+   "result": "PASS"
+  },
+  {
+   "id": "B11",
+   "expected": "LEAK",
+   "observed": "LEAK",
+   "result": "PASS"
+  },
+  {
+   "id": "B12",
+   "expected": "UNSAFE_PATH",
+   "observed": "UNSAFE_PATH",
+   "result": "PASS"
+  },
+  {
+   "id": "B13",
+   "expected": "FORMAT_DIFFERS",
+   "observed": "FORMAT_DIFFERS",
+   "result": "PASS"
+  },
+  {
+   "id": "B14",
+   "expected": "COMMITMENT_MISMATCH",
+   "observed": "COMMITMENT_MISMATCH",
+   "result": "PASS"
+  },
+  {
+   "id": "B15",
+   "expected": "MALFORMED_JSON",
+   "observed": "MALFORMED_JSON",
+   "result": "PASS"
+  },
+  {
+   "id": "B16",
+   "expected": "ALREADY_SUBMITTED",
+   "observed": "ALREADY_SUBMITTED",
+   "result": "PASS"
+  },
+  {
+   "id": "B17",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "B18",
+   "expected": "ORDER",
+   "observed": "ORDER",
+   "result": "PASS"
+  },
+  {
+   "id": "B19",
+   "expected": "RECORD_ALTERED",
+   "observed": "RECORD_ALTERED",
+   "result": "PASS"
+  },
+  {
+   "id": "B20",
+   "expected": "committed scores unchanged; adjudicated scores change",
+   "observed": "committed scores unchanged; adjudicated scores change",
+   "result": "PASS"
+  },
+  {
+   "id": "B21",
+   "expected": "UNRESOLVED; committed scores unchanged",
+   "observed": "UNRESOLVED; committed scores unchanged",
+   "result": "PASS"
+  },
+  {
+   "id": "B22",
+   "expected": "AMBIGUOUS; committed scores unchanged",
+   "observed": "AMBIGUOUS; committed scores unchanged",
+   "result": "PASS"
+  },
+  {
+   "id": "B23",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "B24",
+   "expected": "NO_DISPUTE",
+   "observed": "NO_DISPUTE",
+   "result": "PASS"
+  },
+  {
+   "id": "B25",
+   "expected": "carries the notice that it measures no auditor",
+   "observed": "carries the notice that it measures no auditor",
+   "result": "PASS"
+  },
+  {
+   "id": "B26",
+   "expected": "BURNED_ITEM",
+   "observed": "BURNED_ITEM",
+   "result": "PASS"
+  },
+  {
+   "id": "B27",
+   "expected": "ACCEPTED",
+   "observed": "ACCEPTED",
+   "result": "PASS"
+  },
+  {
+   "id": "B28",
+   "expected": "nothing found",
+   "observed": "nothing found",
+   "result": "PASS"
+  },
+  {
+   "id": "R10",
+   "expected": "reported at the commitment: 8 undrawable versions",
+   "observed": "reported at the commitment: 8 undrawable versions",
+   "result": "PASS"
+  },
+  {
+   "id": "R11",
+   "expected": "POOL_TOO_TIGHT; ACCEPTED",
+   "observed": "POOL_TOO_TIGHT; ACCEPTED",
+   "result": "PASS"
+  },
+  {
+   "id": "H16",
+   "expected": "ROLE_CONFLICT",
+   "observed": "ROLE_CONFLICT",
+   "result": "PASS"
+  },
+  {
+   "id": "H17",
+   "expected": "REVIEWS_NOT_SEPARATE",
+   "observed": "REVIEWS_NOT_SEPARATE",
+   "result": "PASS"
+  },
+  {
+   "id": "T12",
+   "expected": "IDENTITY_EVIDENCE",
+   "observed": "IDENTITY_EVIDENCE",
+   "result": "PASS"
+  },
+  {
+   "id": "E13",
+   "expected": "ANCHOR_REQUIRED; ACCEPTED",
+   "observed": "ANCHOR_REQUIRED; ACCEPTED",
+   "result": "PASS"
+  }
+ ]
+}

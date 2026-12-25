@@ -17,7 +17,7 @@ The auditors are the subject of the study and hold no role. Who operates the Cla
 
 ## Smallest group
 
-**Five persons and one further reviewer:** Dan as registrar; a custodian; a person as reviewer; two adjudicators. The second reviewer may be a person or a model session with a responsible person. Dan may also be host. The custodian may also be an author of either kind.
+**Six persons:** Dan as registrar; a custodian; two for the item reviews; two adjudicators. One of the two reviewers may be a model session, and then the second person is the one who answers for it. That person holds the role in every respect. Dan may also be host. The custodian may also be an author of either kind.
 
 | Together in one person | |
 |---|---|
@@ -26,6 +26,7 @@ The auditors are the subject of the study and hold no role. Who operates the Cla
 | registrar and reviewer or author | **excluded:** knowing labels, they could choose the random number |
 | host and custodian, reviewer or author | **excluded:** the auditor's surroundings would hold the key |
 | adjudicator and anything else | **excluded** |
+| one person behind both item reviews | **excluded** |
 
 ## What is recorded for each holder
 

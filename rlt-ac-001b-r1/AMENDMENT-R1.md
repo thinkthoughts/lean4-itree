@@ -1,6 +1,6 @@
 # RLT-AC-001B-R1 · Amendment to the auditor calibration
 
-2026-12-24. State: **REGISTERED FOR REVIEW.** It amends [RLT-AC-001B](../rlt-ac-001b/REGISTRATION.md), which was never approved as it stood. The sealed 001B folder keeps its Git tree `f276224d070de4dacdf26618dfbd0b7912d6aead`, and 001A keeps `faa1e54a05aa391f5eb154f3958e0489a5624dc9`. Where the texts differ, this one applies. Approving R1 means approving the SHA-256 of this file; the files it names are bound by `SHA256SUMS`.
+2026-12-25, revision 2. State: **REGISTERED FOR REVIEW.** It amends [RLT-AC-001B](../rlt-ac-001b/REGISTRATION.md), which was never approved as it stood. The sealed 001B folder keeps its Git tree `f276224d070de4dacdf26618dfbd0b7912d6aead`, and 001A keeps `faa1e54a05aa391f5eb154f3958e0489a5624dc9`. Where the texts differ, this one applies. Approving R1 means approving the SHA-256 of this file; the files it names are bound by `SHA256SUMS`.
 
 ## Dan's decisions
 
@@ -26,15 +26,21 @@
 | Sound | 12 | 12 | 0 | 24 |
 | Borderline | 3 | 3 | 0 | 6 |
 
-The pool needs at least 27 topics from each kind of assistance; 33 leave the draw some freedom. Unassisted items may replace equal numbers from both columns, by changing this table before approval. An item assisted by both is inadmissible, since it balances nothing.
+The pool needs at least 27 topics from each kind of assistance. Q6 asks for more. Unassisted items may replace equal numbers from both columns, by changing this table before approval. An item assisted by both is inadmissible, since it balances nothing.
 
 **Q2. The registrar reviews no items and writes none.** Somebody who knows labels could choose the random number to suit them. The registrar may also be the host.
 
-**Q3. Model identity counts as verified** only with response metadata from the provider, saved as a file. A run in a chat window without such data is reported outside the headline table.
+**Q3. Model identity counts as verified** only with response metadata from the provider, saved as a file that names the model. A run in a chat window without such data is reported outside the headline table.
 
 **Q4. Forfeits are never replaced.** If a primary run is missing or unqualified, the primary contrast is `NOT_AVAILABLE`.
 
 **Q5. Adjudicators are persons.** A model may help them; the person signs.
+
+**Q6. The pool needs spare topics.** If the pool has just as many topics of a sort as the table asks for, their role is fixed before the draw, and the random number decides nothing about them. A scored pool is refused, `POOL_TOO_TIGHT`, while any version stays unselected by 600 fixed trial numbers. **Recommended for each kind of assistance: 33 topics, among them 6 with an A defect, 6 with an E defect and 6 with a borderline version.**
+
+**Q7. Who answers for a model holds its role.** The responsible person counts in every exclusion, and one person cannot stand behind both item reviews.
+
+**Q8. In a scored round the random number is refused until `POOL` is anchored.** Otherwise a forgotten anchor would spoil the round at its end.
 
 ## What the pilot can show
 
@@ -116,6 +122,10 @@ The registrar keeps `anchors.json` **outside the round's folder, where the custo
 | **R8** | an independent person reproduces R1 to R7 |
 
 Developer results **measure no auditor**.
+
+## Revisions
+
+Revision 1 was committed at `cb2f32279e35` before any code. Revision 2 adds Q6 to Q8, the naming rule in Q3 and this section, after the first test run and a review by the developer. Six controls and four mutants for them stand in `controls/additional.json`; the 119 registered ones keep their text.
 
 ## Stop line
 
